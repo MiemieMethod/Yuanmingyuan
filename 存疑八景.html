@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><link rel="icon" href="data:,"><title>存疑八景 · 圆明三园</title>
+<style>
+:root{--green:#183d34;--paper:#f8f6ec;--red:#933b26;--ink:#1d322c;--line:#cfcbb9;--serif:STSong,SimSun,"Songti SC",serif}*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:16px/1.74 "Microsoft YaHei","PingFang SC",sans-serif;margin:0}main,.banner{width:min(1340px,94%);margin:auto}
+header{background:var(--green);color:#fbf6e5}.banner{min-height:68px;display:flex;align-items:center;gap:1rem;justify-content:space-between}h1,h2,h3{font-family:var(--serif);margin:0}h1{font-size:26px;letter-spacing:.18em}h2{font-size:clamp(24px,2.1vw,32px);font-weight:600;line-height:1.4}h3{color:var(--red);font-size:19px;letter-spacing:.1em}
+a{color:var(--red);text-underline-offset:.24em}header a{color:inherit;text-decoration:none;font-size:15px}a:hover{text-decoration:underline}
+button{font:inherit;color:inherit;border:1px solid var(--line);background:transparent;cursor:pointer;padding:.36em .8em}button:hover,button[aria-current=true]{background:var(--green);color:white}button:focus-visible,a:focus-visible{outline:3px solid #c85d23;outline-offset:3px}nav{display:grid;grid-template-columns:repeat(8,1fr);margin:22px 0 26px;gap:.35em}nav button{text-align:left;font-size:15px;line-height:1.5;white-space:nowrap;padding:.58em .55em}nav small{display:block;font-size:11px;opacity:.77;font-family:system-ui;margin-bottom:1px;letter-spacing:.1em}.reading{display:grid;gap:clamp(26px,3.1vw,54px);grid-template-columns:1.43fr 1fr;align-items:start}.plate{min-width:0;position:sticky;top:18px}figure{margin:0}figure img{display:block;width:100%;height:auto;background:#e8e1ca;cursor:zoom-in}figcaption,.quiet,.folio{color:#52625b;font-size:14px}figcaption{padding:10px 0}.controls{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:14px}.controls button{padding:.28em .8em}#photos{display:flex;gap:6px;flex-wrap:wrap}.folio{color:var(--red);letter-spacing:.12em;margin-bottom:.55rem}.essay p{margin:.5em 0 1.15em;text-align:justify}.essay h2,.essay section{padding-bottom:1rem}.essay h2{border-bottom:1px solid var(--line);margin-bottom:1rem}.sources{border-top:1px solid var(--line);padding-top:16px}.sources p{margin:8px 0 12px;font-size:14px}.sources a{font-weight:600;text-decoration:none}.sources span{display:block}.go{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:16px 0 10px;border-top:1px solid var(--line);margin-top:15px;font-size:15px}.go code{font:14px Consolas,monospace;user-select:all}.go button{color:var(--paper);background:var(--red);border:0}.go button:hover{background:var(--green)}footer{margin:26px 0;border-top:1px solid var(--line);padding:14px 0;font-size:14px;color:#52625b}#status{color:var(--red)}#status:empty{display:none}.nextprev{display:flex;gap:.35em}
+@media(max-width:1080px){nav{grid-template-columns:repeat(4,1fr);margin:16px 0 20px}.reading{grid-template-columns:1.1fr 1fr}.essay{font-size:15px}}
+@media(max-width:800px){.reading{display:block}.plate{position:static;margin-bottom:22px}nav small{display:none}.banner{min-height:58px}nav button{text-align:center;font-size:14px;padding:.52em .1em}main,.banner{width:92%}.folio{font-size:13px}}
+@media(max-width:460px){nav{grid-template-columns:repeat(2,1fr);gap:4px}nav button{font-size:14px;text-align:left;padding:.28em .45em}nav small{display:inline;margin-right:7px}header a{font-size:13px}h1{font-size:23px}.controls{font-size:13px}.go{font-size:14px}.go code{font-size:13px}}
+</style></head>
+<body><header><div class="banner"><h1>存疑八景</h1><a href="index.html">圆明三园　回到总图 ↗</a></div></header>
+<main><nav id="tabs" aria-label="选景"></nav><div class="reading"><div class="plate">
+<figure><a id="full" target="_blank" rel="noopener"><img id="photo" alt=""></a><figcaption id="caption"></figcaption></figure>
+<div class="controls"><div id="photos"></div><div class="nextprev"><button id="prev">← 上景</button><button id="next">下景 →</button></div></div>
+<div class="go"><button id="copy">复制到访指令</button><code id="cmd"></code><a id="visit">全景及原卷 ↗</a></div><div id="status" aria-live="polite"></div><div class="quiet" id="xy"></div></div>
+<article class="essay" aria-live="polite"><div id="folio" class="folio"></div><h2 id="question"></h2>
+<h3>原件能说明什么</h3><p id="known"></p><h3>复原如何取舍</h3><p id="inference"></p><h3>在园中看</h3><p id="look"></p>
+<section class="sources"><h3>对读原卷</h3><div id="sources"></div></section></article></div>
+<footer>八处的形制、位置或年代尚有疑问。图像取自本次复原模型，不能作史料使用。点图可看原大，左右方向键换景。点书名查看卷页索引和关联景物。</footer></main>
+<script src="舆图.js"></script><script>
+"use strict";
+const cases=[{"no":70,"question":"晚图上的曲尺形小院，是转香帆拆改后留下的吗？","known":"样式雷图上，南屋下方的横题从右向左读作“轉香帆”，书中释文却写作“转湘帆”。南屋与北面的“平畴交远风”各五间，隔院相对。大院西北另有小院，北屋三间，西屋两间。据书中考证，《长春园全图准底》绘于道光十五年之后、咸丰八年之前。图上仍见曲尺形小院，已不见那座大院。","inference":"早图上两院各有院墙，不能把晚图中的小院直接认作大院的残余。模型依晚图保留西北小院，在大院旧址只做岸坡和小径。两种写法不足以证明曾经改名，拆改年份也无从确定。","look":"从两丛山石之间向南望湖，再往西北走进小院，看看北屋和西屋怎样围出一个院角。","sources":[{"id":3,"page":72,"note":"图33样式雷排架071-1号，可辨南屋横题、南北两屋开间及西北小院。"},{"id":3,"page":70,"note":"图33释文写作“转湘帆”，说明底图所绘为乾隆中期格局。"},{"id":0,"page":220,"note":"图91泽兰堂与狮子林之间，可辨曲尺形小院，未见南北两屋相对的大院。"},{"id":0,"page":221,"note":"图91断代依据包括泽兰堂改建格局及与咸丰八年样2517图的比较。"}]},{"no":93,"question":"绮春园的“别有洞天”，旧图能证明桥头有一条穿山石洞吗？","known":"样式雷图把“别有洞天”四字标在澄心堂岛西侧的长堤北端。题签旁画着一排三间房，一座短桥从堤头向东通往岛上。这道土堤原是两园之间的围墙基础，合园后拆墙留堤，仍把畅和堂和澄心堂两片水面隔开。《圆明园四十景》所绘、旧称“秀清村”的同名景在福海东南，见第 054 站。","inference":"道光二十八年改准底将长屋画在桥轴以北。模型把南北向的三间房放在这个位置，未据图断定曾经迁建。图中没画穿山洞道，也看不出桥孔的形状。石洞和洞顶的天隙依地势安排。","look":"由桥东端向西望，过桥后沿草岸进堤上的三间房。沿原路返回，绕过东桥头的栏柱再向北进洞。详查 G1145 可看另外两张旧图的页序。","sources":[{"id":3,"page":193,"note":"图107，样式雷档案099-1号，堤头题签、三间房与通往澄心堂岛的桥。"},{"id":6,"page":117,"note":"《绮春园概貌》说明两园合并后撤墙留堤，分隔两片水面。"},{"id":2,"page":139,"note":"“别有洞天”条记福海东南同名景的位置及旧名秀清村。"},{"id":570,"page":186,"note":"“澄心堂”条引嘉庆咏南湖水关的诗句。"}]},{"no":94,"question":"道光年间既已拟拆云漪馆，为什么咸丰十年还有建筑幸存？","known":"《圆明园的故事》叙述嘉庆十九年园景时，已列出云漪馆。道光二十八年四月二十一日的「改准底」是改建设计定稿。研究者对照旧图与改图，读出拆除云漪馆、改造周边土山、在西南角添建方亭三项安排。《昔日的夏宫圆明园》记载，咸丰十年北岸云漪馆尚有部分建筑未毁。","inference":"两说未必冲突。设计定稿不能证明工程已全部照办，幸存的建筑也未必包括正殿。模型依据北岸五间两卷殿的记述保留云漪馆，又按改图添亭。方亭何时建成、是否曾与馆并存，仍待考证。","look":"向北看云漪馆敞开的前厅，再沿石径往西南找四柱方亭。别把它与凌虚亭混淆，凌虚亭在澄心堂西南对岸。","sources":[{"id":152,"page":10,"note":"《圆明园的故事》右栏叙嘉庆十九年园景，云漪馆与凌虚亭分列。"},{"id":0,"page":222,"note":"图92，样式雷086-4，图名注明道光二十八年四月二十一日改准底。"},{"id":0,"page":223,"note":"样097-2旧图与样086-4定稿对读，图说第七项列拆馆、改山、添方亭。"},{"id":570,"page":186,"note":"《澄心堂》条记北岸殿宇及凌虚亭方位，页下「现状」只说云漪馆部分建筑幸存。"}]},{"no":136,"question":"送乾隆登上蓬岛瑶台的画舫，能认作船目里的“飞云楼船”吗？","known":"乾隆《蓬岛瑶台》写春水解冻后乘舟直抵镜中阁，诗中还注明这里是蓬岛瑶台的南门。《四十景图》也画出阁前通向水面的台阶。园中船目分列龙船和飞云楼船。至于端午的龙舟，乾隆在《端阳日作》的诗注里说，御苑龙舟列队行进，并不争先夺标。","inference":"诗中没有点出画舫的船名，船目也没画出船样。阁前台阶能帮我们辨认登岛处，却不能说明哪艘船常泊于此。为便于登船眺望，模型将龙首和楼舱合在一艘游舟上，桨数、船身尺度和岛西南的停泊位置均属推想。","look":"从前甲板抬头看金色龙首，再沿南舷红栏向西走，找一找桨列间的短梯和船尾的上层舱楼。","sources":[{"id":5,"page":131,"note":"图110下引乾隆《蓬岛瑶台》，诗及自注点明乘舟抵达南门镜中阁。"},{"id":5,"page":275,"note":"图242《四十景图》局部，可见镜中阁前临水台阶。"},{"id":6,"page":38,"note":"本页据《大清会典》列园中船目，龙船、飞云楼船各列一项。"},{"id":5,"page":274,"note":"“端午龙舟”节末引《端阳日作》自注，说明御苑龙舟列队而行。"}]},{"no":137,"question":"“卧游书室”是飞云楼船上循梯可达的一间书房吗？","known":"蔡申之《圆明园景物记略》据《大清会典》列举园中船只，“卧游书室”和“飞云楼船”各占一项，中间还隔着“载月舫”。清人《福海泛舟图》画了一艘带舱的大船，旁有三只小舟。《圆明园的故事》提到的“云梯”，通往蓬岛瑶台上畅襟楼的二楼。","inference":"船名不能证明飞云楼船上设有读书处，画中也辨不出船名和舱内楼梯。这里借两个船名想象舟中读书、登高望湖的情景，在船尾设上舱，安放书架和案几，用折梯连通上下舱。“望楼”是导览用名。","look":"从北廊朝南进舱，先向右看西壁的书架和案几。再往东绕过坐榻，低头看木梯怎样折向下舱。","sources":[{"id":6,"page":38,"note":"《名家眼中的圆明园》书页32，蔡申之据《大清会典》分列船名。"},{"id":570,"page":90,"note":"《昔日的夏宫圆明园》书页81，右上《福海泛舟图》可辨一大三小四只船。"},{"id":152,"page":129,"note":"《圆明园的故事》书页162，“蓬岛瑶台”条左栏末段记畅襟楼的云梯。"}]},{"no":148,"question":"长春园狮子林的山洞，原来就能直通云林石室楼下吗？","known":"长春园请苏州匠师叠山，布局却与苏州狮子林有别。承德文园狮子林是后来另仿的一处。《名家眼中的圆明园》把长春园叠山分为三组。书中说第二组从清淑斋后延至曲桥，洞壑相通。第三组在延景楼西北，东北留有谷口，可到云林石室。据《样式房图档研究》，石室是两层小楼，叠石伸入东次间，供人登楼。","inference":"谷口可达石室，并未说明这段路全在山腹中，更没说山洞通到哪一层。为了让人比较穿山和登楼两种走法，模型把北支洞接到石室下层，另沿山坡铺石阶登楼。洞顶天隙和岔道位置都属推演。","look":"朝东走过头顶透光处，左转进北支洞，看山路怎样接到石室下层。再从楼上东边一间回望，找找从山坡接进来的石阶。","sources":[{"id":5,"page":236,"note":"引《题文园狮子林十六景》，辨苏州、长春园与承德三处的仿建关系。"},{"id":6,"page":99,"note":"《狮子林》分述三组峰石，洞壑相通说的是清淑斋后至曲桥一组。"},{"id":6,"page":100,"note":"《狮子林》续页记第三组叠山东北留谷口，可达云林石室。"},{"id":3,"page":91,"note":"据样072-3-1说明云林石室有两层，叠石引入东次间作登楼梯段。"}]},{"no":167,"question":"能从石匾照片和留存地点，认定藻园的“翠照”和“綺交”原来各在哪座门上吗？","known":"把《昔日的夏宫——圆明园》中两张摄于 2004 年的石匾照片转过半圈，再看“照”字，底下四点连成一道波纹。两匾都从右向左读，分别是“翠照”和“綺交”，图注均称乾隆御笔。该书记载两匾留存在藻园东北角。《圆明园的故事》则记载两匾已收入圆明园管理处库房。","inference":"现有照片没有拍到石匾嵌在原墙上的样子。《圆明园的故事》配图中的瓶形门在故宫建福宫，只供比照，旁边的藻园门也是复建照。模型参照两匾的留存方位，暂取池北白墙，圆洞门的形状和两匾的东西次序均属推拟。","look":"从池北白墙下先看西门的“翠照”，再向东找“綺交”。两额都从右向左读，字口按资料 152 页 70 两张原石照片的明暗转绘，框形、朝向与色调推定。可在匾额图录里放大第 006 和 007 幅。","sources":[{"id":152,"page":70,"note":"印本第84页图1、2可辨两额字形、读向和御笔题注"},{"id":570,"page":50,"note":"印本第41页右列两匾照片均标2004年摄，字形倒置"},{"id":570,"page":49,"note":"印本第40页末记两方石匾留存在藻园东北角"},{"id":152,"page":71,"note":"印本第85页图1、2分列建福宫实例和复建藻园门，页末记两匾入库"}]},{"no":168,"question":"藻园两列长房之间的水汊，能认定是御舟停泊的地方吗？","known":"刘阳《昔日的夏宫圆明园》记载，皇帝常乘船来藻园，园中设有船坞，藻园门东另有进水闸。道光二十年《内围河道》用黄绿色表示水面。循着这片颜色，可见西院东侧有条狭汊，北接宽阔河面，南端收住。对照咸丰末《圆明园全图》，两列南北向的长房恰好分列狭汊两侧。","inference":"这两幅图能辨出水汊的走向，图上却看不清这里是否标作船坞，也无从确定御舟泊在哪一岸。狭汊北口通河，来船容易靠近长房，模型据此安排从北面入坞。船棚、东廊上层和登岸石阶均为推拟。","look":"站在南端木栈桥上向北看，左右两道石阶相对伸入水中。视线穿过船棚，就能看见汊口外的宽水面。","sources":[{"id":570,"page":49,"note":"《藻园》记乘船来园、园内船坞和藻园门东的进水闸。"},{"id":0,"page":212,"note":"《内围河道》样1196释文，考定道光二十年，水面着黄绿色。"},{"id":0,"page":213,"note":"图88样1196西南角，西院东侧狭汊北通河道，进水闸在另一支。"},{"id":0,"page":217,"note":"图90样1203西南角，两列长房之间向北开口。断代见本卷第215页。"}]}];
+const $=k=>document.getElementById(k),garden=window.GARDEN, sites=Object.fromEntries(garden.pts.map(p=>[p.no,p])), works=Object.fromEntries(garden.works.map(w=>[w.no,w]));
+let active=0,points=[],photos=[];
+function item(tag,txt){const el=document.createElement(tag);el.textContent=txt;return el}
+function showPhoto(i){
+ let f=photos[i],name='图册/'+f.file;
+ $('photo').alt=f.caption;$('photo').src=name;$('full').href=name;$('caption').textContent=f.caption;
+ Array.from($('photos').children).forEach((e,j)=>e.setAttribute('aria-current',j===i?'true':'false'))
+}
+function select(z){let i=(z+cases.length)%cases.length;location.hash=cases[i].no}
+function rebuild(){
+ active=Math.max(0,cases.findIndex(c=>c.no===Number(location.hash.slice(1))));
+ let row=cases[active],s=sites[row.no];
+ points.forEach((b,j)=>b.setAttribute('aria-current',active===j?'true':'false'));
+ document.title=s.name+' · 存疑八景';$('status').textContent='';
+ $('folio').textContent='第 '+String(row.no).padStart(3,'0')+' 站　/　'+s.name;
+ for(let key of ['known','look','question','inference'])$(key).textContent=row[key];
+ $('visit').href='index.html#main-'+s.no;
+ $('cmd').textContent=s.cmd;
+ $('xy').textContent='落脚处　X '+(s.x+.5)+'　 Y '+s.y+'　 Z '+(s.z+.5);
+ $('sources').replaceChildren();
+ row.sources.forEach(r=>{
+   let w=works[r.id],p=item('p',''),a=item('a','资料 '+r.id+'　'+w.title+(r.page>0?'　文件页 '+r.page:'')+' ↗');
+   a.href=w.href+(r.page>0?'#page='+r.page:'');a.title=w.file;a.target='_blank';a.rel='noopener noreferrer';
+   p.append(a,item('span',r.note));$('sources').append(p);
+ });
+ photos=s.photos;$('photos').replaceChildren();
+ photos.forEach((f,j)=>{if(photos.length>1){let b=item('button','视点 '+(j+1));b.onclick=()=>showPhoto(j);b.title=f.caption;$('photos').append(b)}});
+ showPhoto(0)
+}
+cases.forEach((c,i)=>{let n=sites[c.no],b=item('button',n.name.replace('绮春园·',''));b.prepend(item('small',String(n.no).padStart(3,'0')));b.onclick=()=>select(i);b.title=n.name;points.push(b);$('tabs').append(b)});
+$('next').onclick=()=>select(active+1);$('prev').onclick=()=>select(active-1);
+$('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText($('cmd').textContent);$('status').textContent='已复制到访指令。'}
+ catch{let r=document.createRange(),s=getSelection();r.selectNodeContents($('cmd'));s.removeAllRanges();s.addRange(r);$('status').textContent='已选中指令，请手动复制。'}
+};
+window.addEventListener('keydown',e=>{if(e.altKey||e.metaKey||e.ctrlKey)return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();select(active+(e.key==='ArrowRight'?1:-1))}});
+window.addEventListener('hashchange',rebuild);rebuild()
+</script></body></html>

@@ -1,0 +1,85 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>三园八线 · 近看院落</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f5eb;color:#1f3a31;font:15px/1.74 "Microsoft YaHei","PingFang SC",sans-serif;--line:#d8d2bc;--green:#163d34;--red:#903522;--serif:"Songti SC",STSong,SimSun,serif}main,header>section{width:min(1480px,93%);margin:auto}header{color:#fcf6df;background:var(--green)}
+header>section,nav,.info,.meta,.line,.links{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:9px}header>section{padding:14px 0}
+.brand{font:25px/1.4 var(--serif);letter-spacing:.06em}
+button,select{border:1px solid #48665a;color:inherit;background:none;font:inherit;cursor:pointer;min-height:38px;padding:4px 13px;border-radius:4px}nav select,nav button{background:#244c42;border-color:#799082}nav select{max-width:260px}nav button:hover,nav select:hover{background:#385b50}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #b08a44;outline-offset:2px}
+a{color:inherit;text-decoration:none;border-bottom:1px solid #c9ac75}a:hover{color:var(--red)}header a:hover{color:#fff}
+h1,h2,p,figure{margin:0}h1{font:clamp(26px,2.4vw,41px)/1.45 var(--serif);margin-bottom:9px}h2{font:22px/1.4 var(--serif);margin:5px 0 12px}
+.summary{display:grid;grid-template-columns:1fr min(43%,550px);gap:clamp(18px,4vw,88px);align-items:center;padding:24px 0}
+.intro{font-size:16px;max-width:670px}.line{justify-content:flex-start;margin-top:14px}.k{font-size:13px;letter-spacing:.1em;color:var(--red);margin-bottom:7px}.primary{background:var(--green);color:#fff8da}.primary:hover{background:#365b4b}.mini{font-size:13px;color:#616e65}
+.map{position:relative;overflow:hidden;isolation:isolate;height:207px;border:1px solid #d0c4a9;background:#cfcdaf}
+.map img{position:absolute;display:block;max-width:none}.pin{position:absolute;z-index:2;min-height:28px;width:28px;height:28px;border-radius:50%;background:#8b331b;box-shadow:0 1px 7px #2e2616b8;border:2px solid #fff2cf;transform:translate(-50%,-50%);color:white;padding:0;font:600 16px Georgia,serif}.pin.active{background:#152f29;outline:3px solid #f2bd67}.pin span{display:none}.north,.note{position:absolute;background:#19372ee0;color:#fff4d6;z-index:3;font-size:12px;letter-spacing:.04em;padding:2px 8px}.north{top:6px;right:6px}.note{bottom:6px;left:7px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.1vw,38px)}
+article{border-top:2px solid #2b5144;padding-top:9px;min-width:0;scroll-margin:20px}
+article.active{border-color:#a34929}.meta,.links{font-size:13px}.meta span{color:var(--red);letter-spacing:.05em}.links{margin:10px 0}
+.art{border:0;display:block;background:#ded8c4;position:relative}.art img{width:100%;display:block;aspect-ratio:1.6;object-fit:cover}.art:after{content:'↗';position:absolute;bottom:8px;right:8px;background:#173329de;color:#f3edce;text-align:center;font-size:15px;width:28px;height:28px;border-radius:50%}
+.desc{margin:11px 0 8px}.source{border-top:1px solid var(--line);padding-top:8px;font-size:13px;color:#5d665a}.limit{color:#87452f;font-size:13px;padding-top:4px}
+footer{padding:14px 0 26px;margin-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:9px;border-top:1px solid var(--line);font-size:13px}#msg{position:fixed;z-index:5;color:#faefd3;background:#183b34;left:50%;bottom:18px;transform:translateX(-50%);max-width:93%;padding:7px 20px;border-radius:5px;text-align:center;user-select:text}#msg:empty{display:none}
+@media(max-width:920px){.cards{grid-template-columns:1fr}article{max-width:650px;width:100%;margin:auto}.summary{gap:18px}.brand{font-size:22px}h1{font-size:24px}.intro{font-size:15px}header>section{justify-content:center}}
+@media(max-width:670px){.summary{display:block;padding:17px 0}.map{height:210px;margin-top:13px}main,header>section{width:92%}.brand{width:100%;text-align:center}nav{width:100%;gap:4px;flex-wrap:nowrap}nav select{flex:1;min-width:0;padding:4px}nav button{font-size:14px;padding-inline:7px}#msg{width:max-content}}
+@media print{header,nav,.line,.links button,#msg,.art:after{display:none}.cards{display:block}article{break-inside:avoid}.map{print-color-adjust:exact}}
+</style></head>
+<body><header><section>
+<div class="brand">三园八线 · 近看院落</div>
+<nav aria-label="游线"><button id="back">← 上一线</button><select id="routes" aria-label="八条游线"></select><button id="next">下一线 →</button></nav>
+<a href="index.html">三园漫游 ↗</a></section></header>
+<main><section class="summary">
+<div><p id="counter" class="k"></p><h1 id="name"></h1><p id="intro" class="intro"></p>
+<div class="line"><button id="take" class="primary">复制本线指令</button><a class="mini" href="三园八线.csv" download>下载坐标与图证</a></div></div>
+<div id="plan" class="map" role="group" aria-label="在平面图选择站位"><img alt="方块模型平面图" src="底图/形胜.webp"><span class="north">北 ↑</span><span id="sc" class="note"></span></div></section>
+<section id="cards" class="cards"></section><footer><span>点击地图上的数字定位看点。图示为站位，楼层见 Y 值。各点由指令抵达，未指定步行路线。</span><span>返回游戏输入 <code>/function ymy:walk</code>　·　<a href="双本对读.html">双本对读 ↗</a></span></footer></main>
+<div id="msg" role="status"></div><script>
+const all=[{"title": "保和太和殿与富春楼", "intro": "从保和太和殿西次间的书格看起，穿过明间，到东次间看仙楼下的宝座床。再循殿后游廊向北，往富春楼前的西天井赏石。", "steps": [{"id": 1134, "look": "向西略偏北看，沿墙的书格分为上下两层，立框隔出宽窄不同的格子。右手北窗旁露出一张铺蓝褥的宝座床。", "source": "资料 1 文件页 62–63，图30样002-17，西次间后部两壁有通长书格，三张宝座床错开陈放。", "limit": "图上未记藏书名目，书格分层与褥色为推定。", "name": "西次间书格", "key": "walk/r1_1", "o": 1, "parent": 6, "place": [1530, 71, 2335, 102.5, -8.5]}, {"id": 1135, "look": "面向北，仙楼红栏下的飞罩悬在床前，两旁各有一道小门。留意床后的槛窗，窗的另一面还设有一张床。", "source": "资料 1 文件页 63，图30样002-17，两面宝座床以槛窗相隔。资料 5 文件页 40，图26可辨飞罩两旁的小门。", "limit": "此处只见南面一床，罩口的曲线与木色为推定。", "name": "仙楼下两面宝座床", "key": "walk/r1_2", "o": 2, "parent": 6, "place": [1572, 71, 2346, 180.0, -5.0]}, {"id": 1133, "look": "从西天井向西略偏南看，左边是保和太和殿后廊。一峰从低石间挺起，右侧另有一组山石，远处廊柱相连。", "source": "资料 1 文件页 36、39，图12样002-12，平台游廊连接殿楼，廊两侧院中分列山石。", "limit": "平面图可辨石组位置，峰高、孔洞和廊边铺石仅能推拟。", "name": "富春楼前东西天井", "key": "walk/r1_3", "o": 3, "parent": 6, "place": [1536, 69, 2314, 84.8, -6.0]}], "no": 1, "key": "walk/r1"}, {"title": "上下天光登楼", "intro": "从东梢间向上，穿过明间西缝的碧纱橱，再看万字炕。请在木梯两头留意真假门口，还可以顺外廊看侧窗。", "steps": [{"id": 1137, "look": "梯子藏在东梢间。落地罩后有两个门面，从东面登梯。走到楼上，再从北侧方口绕出。", "source": "资料 1 文件页 169–170，图 84、七号真假门口和八号落地罩。", "limit": "门色、栏高和转折梯的踏步数按方块尺度推定。", "name": "上下天光东梢间楼梯", "key": "walk/r2_1", "o": 1, "parent": 15, "place": [1247, 71, 1637, 0.0, -3.6]}, {"id": 1138, "look": "明间西边以十扇碧纱橱分隔。中央留出口，两侧各有四扇可见，边上另收一扇。", "source": "资料 1 文件页 168、171，图 83 与二号碧纱橱十扇的记载相合。", "limit": "两扇的收法、纱色和横档高度没有照样可循。", "name": "上下天光楼上碧纱橱", "key": "walk/r2_2", "o": 2, "parent": 15, "place": [1223, 80, 1639, 58.0, -6.8]}, {"id": 1139, "look": "向西转入栏杆罩。炕面沿三边接在一起，中部留空。可沿足踏回到前窗边，再向外看湖。", "source": "资料 1 文件页 168、171，图 83 和一号栏杆罩、万字炕记录。", "limit": "炕面折角、足踏长度和铺陈颜色参照室内尺度推定。", "name": "上下天光楼上万字炕", "key": "walk/r2_3", "o": 3, "parent": 15, "place": [1209, 80, 1644, 90.0, -3.1]}], "no": 2, "key": "walk/r2"}, {"title": "清净地牌楼与妙证无声殿", "intro": "月地云居又名清净地。从山门回望桥头的四柱牌楼，再进院看方殿。绕到殿后，试从另一面认出门内的金色供像。", "steps": [{"id": 1132, "look": "从山门前向南望，四根朱柱把牌楼分成三间。中间的屋檐高出两侧，檐下正好框住桥头的朱栏。", "source": "资料 2 文件页 34，图9《清净地全样》在桥与山门间绘四柱。资料 5 文件页 155，图132可辨夹杆石。", "limit": "牌楼或为后添，柱距、檐高和彩画颜色均为推拟。", "name": "清净地门前牌楼", "key": "walk/r3_1", "o": 1, "parent": 21, "place": [380, 69, 1433, 0.0, -16.6]}, {"id": 260, "look": "入山门向北看，两重绿檐下悬着“妙证无声”匾。循正中石阶向殿里望，三尊金色供像横排在朱柱之间。", "source": "资料 2 文件页 35，图9释文记入山门直对重檐攒尖大殿，匾题“妙证无声”。", "limit": "匾文有据，书体和金饰未能确考。", "name": "妙证无声殿", "key": "walk/r3_2", "o": 2, "parent": 21, "place": [380, 69, 1390, 180.0, -22.1]}, {"id": 257, "look": "从殿后向南望，门洞里正对着中央供像的背影，两旁隔窗各露出一抹金色。登阶进后门，可近看像座旁的灯火。", "source": "资料 2 文件页 34，图9样019-1绘出方殿柱网，殿后两旁各有一座八角殿，未画供像。", "limit": "供像的数目、形制与座次均为推拟，无从辨明尊名。", "name": "月地云居", "key": "walk/r3_3", "o": 3, "parent": 21, "place": [380, 69, 1300, 0.0, -21.5]}], "no": 3, "key": "walk/r3"}, {"title": "多稼如云南桥与田塍", "intro": "乾隆年间的画里，白石桥边是一片荷塘。道光、咸丰年间，南面的荷塘改作稻田。循田塍走上南桥，再转向东院，看屋宇如何临田而建。", "steps": [{"id": 1129, "look": "顺着田塍向北望，两旁的庄稼一片金黄。横埂那边有一道窄水沟，尽头是白石桥，左手露出小亭的飞檐。", "source": "资料 4 文件页 325，图4-2-3下方正文记多稼如云南部荷塘改作稻田。", "limit": "以麦株代稻，田塍的宽度和每畦的行数尚难考定。", "name": "南桥外田塍", "key": "walk/r4_1", "o": 1, "parent": 37, "place": [1116, 69, 511, 180.0, 3.5]}, {"id": 1127, "look": "走到桥上，沿白石栏杆向北看。芰荷香三间前殿的檐角微微翘起，正中悬着匾额，门洞里还能看见后殿的石阶。", "source": "资料 152 文件页 88，记芰荷香为三间前殿。资料 5 文件页 95，图81可见拱桥与檐角。", "limit": "芰荷香也有后殿一说，此处依据前殿的记载。", "name": "芰荷香", "key": "walk/r4_2", "o": 2, "parent": 37, "place": [1116, 74, 456, 180.0, -2.5]}, {"id": 1128, "look": "过桥向东，在湛绿室的石阶前面北而立。两盏灯分悬在青绿色檐柱旁，透过敞开的门洞，可见垂下的枝叶。", "source": "资料 6 文件页 34，记湛绿室在正宇东稍南。资料 0 文件页 217，样1203可见东侧房屋。", "limit": "房名据方位比定，檐柱设色和灯具样式均为推拟。", "name": "湛绿室", "key": "walk/r4_3", "o": 3, "parent": 37, "place": [1155, 69, 421, 180.0, -12.7]}], "no": 4, "key": "walk/r4"}, {"title": "观澜堂三卷内外", "intro": "从接秀山房的观澜堂入内，先看周廊，沿隔扇到东北角的佛堂，再回西侧看临水的支摘窗与台下石路。", "steps": [{"id": 558, "look": "堂身分作三卷，面阔五间。前后明间各有四扇隔扇，往西端可以辨认相对的座床和后卷的横隔断。", "source": "资料 2 文件页 135–136，表四记述座床、碧纱橱、周廊和支摘窗。", "limit": "坐垫、镶嵌纹样和窗扇的开合据空间推定。", "name": "观澜堂", "key": "walk/r5_1", "o": 1, "parent": 55, "place": [3191, 70, 1654, -101.7, -11.0]}, {"id": 559, "look": "从隔扇后转到后卷东梢间，佛堂安在东北角。看完可退回周廊，绕到西侧临水处。", "source": "资料 2 文件页 137 图 73。文件页 133 另有早期安隐幢的记载。", "limit": "案上烛台为示意，早期安隐幢的位置另记。", "name": "观澜堂后卷佛堂", "key": "walk/r5_2", "o": 2, "parent": 55, "place": [3236, 72, 1636, 180.0, -7.2]}, {"id": 560, "look": "细数西廊的柱列，看支摘窗的上下两层。西侧有一段石路，下到水阶边可以回看窗外的长廊。", "source": "资料 2 文件页 136–137，表四续、图 73 两山柱列与正阶。", "limit": "南北正阶有图，西面水阶及窗扇支起的位置推定。", "name": "观澜堂西廊与水阶", "key": "walk/r5_3", "o": 3, "parent": 55, "place": [3182, 68, 1660, -138.4, -15.5]}], "no": 5, "key": "walk/r5"}, {"title": "狮子林由冈入池", "intro": "从西冈的石隙望亭，再沿北墙找院门。穿过院落去横碧轩北面，一带短屋把岸上小院和阁前游廊接在一起。", "steps": [{"id": 1124, "look": "小石冈沿六角亭西侧转向北面。换一处站位，可从山石错落的空隙中看亭檐。", "source": "资料 3 文件页 87 图 40、资料 5 文件页 237 图 200。", "limit": "石峰高度、孔眼大小和石色为推定。", "name": "狮子林西冈", "key": "walk/r6_1", "o": 1, "parent": 69, "place": [4649, 69, 810, 0.0, -6.1]}, {"id": 1122, "look": "丛芳榭院子北墙开门。站在门口朝院内望，门框以内能见榭的后檐，转身可辨北垣。", "source": "资料 4 文件页 199 图 2-2B-57 第 22 处与资料 5 文件页 237。", "limit": "不同图本留口有别，方门和向内收的门扇为推定。", "name": "丛芳榭北院门", "key": "walk/r6_2", "o": 2, "parent": 69, "place": [4752, 69, 781, 0.0, -11.2]}, {"id": 1123, "look": "沿池往清閟阁去，横碧轩以北有座很短的屋子，收住狭窄小院，东边与阁廊相接。", "source": "资料 3 文件页 88 图 40 的两格短排与资料 5 文件页 237。", "limit": "旧名和用途未详，屋面与步口按窄院补出。", "name": "横碧轩北短屋", "key": "walk/r6_3", "o": 3, "parent": 69, "place": [4793, 69, 809, -176.6, -11.2]}], "no": 6, "key": "walk/r6"}, {"title": "远瀛观三券与后屏", "intro": "从月台南端望去，两头石狮之间的门洞深处透出一点亮光。沿中路进殿，走上圆台，再绕到屏风背后，看看宝座床朝着哪一边。", "steps": [{"id": 800, "look": "面北看，两翼向前伸出，正中三道券门退在后面。月台尽头并排铺着三组低阶，每组各对一道门。", "source": "资料 200 文件页 17，铜版第十四幅《远瀛观正面》可见前伸的两翼和门前三组台阶。", "limit": "黑白铜版不能确定檐瓦和门窗的原色。", "name": "远瀛观", "key": "walk/r7_1", "o": 1, "parent": 80, "place": [4204, 73, 596, 180.0, -22.9]}, {"id": 1125, "look": "走近石狮，两侧券门已被遮去一部分。沿中门两旁的花柱向上看，层层石枋挑出墙面，正中高起一轮圆光。", "source": "资料 200 文件页 17，第十四幅南面三券。资料 152 文件页 226，奥尔默旧照可辨花柱与圆光。", "limit": "旧照中石狮已失，鬃毛和爪部细节只能推拟。", "name": "南面三券与花柱", "key": "walk/r7_2", "o": 2, "parent": 80, "place": [4204, 73, 580, -178.4, -28.8]}, {"id": 1126, "look": "面北看，两柱之间立着后屏，匾上题着「遠瀛觀」。从右手小灯南侧下台，向北穿过落地罩，绕到屏后朝南看宝座床。", "source": "资料 3 文件页 125 至 126，图74上式及释文所记圆台、照壁屏风和面北的宝座床。", "limit": "内檐图存两式，未能确定最终采用哪一式。", "name": "圆台后屏与宝座床", "key": "walk/r7_3", "o": 3, "parent": 80, "place": [4204, 77, 551, -176.2, -10.4]}], "no": 7, "key": "walk/r7"}, {"title": "从东顺山房到敷春堂", "intro": "走进绮春园内宫门，先回望东侧的顺山房，再经颐寿轩北行。看过敷春堂前殿，转入东院，找一找墙边的炉坑。", "steps": [{"id": 1130, "look": "在内宫门里朝南偏东看，四间顺山房共用一道灰瓦檐。两处石阶各通一扇门，中间横排着浅色窗扇。", "source": "资料 3 文件页 157，图90样088-6-1，宫门东侧四间题作「顺山房」，与东邻南房分列。", "limit": "顺山房住户未详，两处门的位置依间架推定。", "name": "内宫门东顺山房", "key": "walk/r8_1", "o": 1, "parent": 85, "place": [3844, 69, 3037, -17.5, -10.3]}, {"id": 835, "look": "沿甬路向北望，正中的石阶直对敷春堂明间。看两旁的窗扇，窗比朱柱退后了一截，檐下便多出一道前廊。", "source": "资料 3 文件页 151–154，图88样086-1，道光二十年准样及图说记载南面前檐窗后移成廊。", "limit": "平面图可见窗的位置，难以确定梁枋彩画的纹样。", "name": "敷春堂", "key": "walk/r8_2", "o": 2, "parent": 85, "place": [3824, 69, 2991, 180.0, -14.4]}, {"id": 1131, "look": "从穿堂东院向东南俯看，前殿后墙外的草地上有一方灰石铺面。中央的深色木盖略高出石面，标出炉坑所在。", "source": "资料 3 文件页 154，图88样086-1，前殿东梢间后檐外的方框内题有「炉坑」二字。", "limit": "石边和木盖为推定，坑深与地下火道走向未详。", "name": "敷春堂炉坑", "key": "walk/r8_3", "o": 3, "parent": 85, "place": [3837, 69, 2935, -36.9, 20.0]}], "no": 8, "key": "walk/r8"}], $=s=>document.getElementById(s), pad=(n,k=2)=>String(n).padStart(k,'0');
+let index=0, timer;
+function copy(r){
+ const text='/function ymy:'+r,info=ok=>{$('msg').textContent=(ok?'已复制  ':'请选中复制  ')+text;clearTimeout(timer);timer=setTimeout(()=>$('msg').textContent='',ok?2500:14000)};
+ function local(){let n=document.createElement('textarea'),ok=false;n.style="position:fixed;left:-4000px";n.value=text;document.body.append(n);n.select();try{ok=document.execCommand('copy')}catch{}n.remove();info(ok)}
+ if(navigator.clipboard?.writeText)navigator.clipboard.writeText(text).then(()=>info(true),local);else local()
+}
+function map(){
+ const plan=$('plan'),img=plan.querySelector('img'),{steps}=all[index],w=plan.clientWidth,h=plan.clientHeight;
+ const xx=steps.map(t=>t.place[0]+.5),zz=steps.map(t=>t.place[2]+.5),
+ minX=Math.min(...xx),maxX=Math.max(...xx),minZ=Math.min(...zz),maxZ=Math.max(...zz);
+ const s=Math.min((w-70)/Math.max(maxX-minX,1),(h-70)/Math.max(maxZ-minZ,1),4.1),
+ x=(w-(minX+maxX)*s)/2,z=(h-(minZ+maxZ)*s)/2;
+ img.style.cssText='left:'+x+'px;top:'+z+'px;width:'+5632*s+'px;height:'+4096*s+'px';
+ $('sc').textContent='图宽约 '+Math.round(w/s/2)+' 米';
+ plan.querySelectorAll('button').forEach(t=>t.remove());
+ steps.forEach((item,j)=>{
+   let b=document.createElement('button');b.className='pin';
+   b.style.left=x+xx[j]*s+'px';b.style.top=z+zz[j]*s+'px';b.textContent=j+1;b.title=item.name;
+   b.setAttribute('aria-label','定位第'+(j+1)+'站 '+item.name);
+   b.onclick=()=>{document.querySelectorAll('.active').forEach(t=>t.classList.remove('active'));b.classList.add('active');const target=$('p'+j);target.classList.add('active');target.scrollIntoView({block:'nearest',behavior:'smooth'})};
+   plan.append(b);
+ });
+}
+function render(){
+ const n=Number(location.hash.slice(1));
+ index=n>0&&n<9&&Number.isInteger(n)?n-1:0;
+ const r=all[index];$('routes').value=r.no;
+ $('counter').textContent='线路 '+pad(r.no)+' / 08　·　三站连看';
+ $('name').textContent=r.title;document.title=r.title+' · 三园八线';
+ $('intro').textContent=r.intro;$('take').title='/function ymy:'+r.key;$('take').onclick=()=>copy(r.key);
+ const f=$('cards');f.replaceChildren();
+ r.steps.forEach((v,i)=>{
+   const art=document.createElement('article'),file='地物/'+pad(v.id,4)+'.webp';
+   art.id='p'+i;
+   art.innerHTML='<div class="meta"><span>第 '+v.o+' 站 · G'+pad(v.id,4)+'</span><a href="index.html#geo-'+v.id+'">原卷定位 ↗</a></div><h2></h2><a class="art" href="'+file+'" target="_blank" rel="noopener"><img alt=""></a><div class="links"><button class="primary">复制到访指令</button><span class="mini">X '+v.place[0]+'　Y '+v.place[1]+'　Z '+v.place[2]+'</span></div><p class="desc"></p><p class="source"></p><p class="limit"></p>';
+   const get=q=>art.querySelector(q);
+   get('h2').textContent=v.name;get('img').src=file;get('img').alt=v.name+'到访视图';get('button').onclick=()=>copy(v.key);get('button').title='/function ymy:'+v.key;
+   get('.desc').textContent=v.look;get('.source').textContent=v.source;get('.limit').textContent=v.limit;
+   f.append(art)
+ });
+ map();
+}
+for(const r of all)$('routes').add(new Option(pad(r.no)+'  '+r.title,r.no));
+$('back').onclick=()=>location.hash=(index+7)%8+1;
+$('next').onclick=()=>location.hash=(index+1)%8+1;
+$('routes').onchange=()=>location.hash=$('routes').value;
+window.addEventListener('hashchange',render);
+window.addEventListener('resize',map);render();
+</script></body></html>

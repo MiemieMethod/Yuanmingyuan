@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>圆明三园 · 山水与宫苑</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Crect fill='%239e321d' x='1' y='1' width='30' height='30' rx='3'/%3E%3Cpath d='M5 5h22v22H5zM8 9h16M9 13h14M12 13l-3 10M19 13v9h5' fill='none' stroke='ivory' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="atlas.css">
+<link rel="stylesheet" href="专题.css">
+<meta name="description" content="在圆明园、长春园与绮春园的焚前格局复原模型中漫游。看图咏与同景方块视图，查考据、步行、舟游与实地坐标。"><style>.edition-link{color:inherit;text-decoration:none}.edition-link:hover,.edition-link:focus{text-decoration:underline}#topicList .edition-go{color:#8c4529;text-decoration:none;font-size:15px;margin-inline:auto 1em}</style></head>
+<body>
+<svg width="0" height="0" class="symbols" aria-hidden="true"><defs>
+<symbol id="find" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="open" viewBox="0 0 24 24"><path d="M9 5H4v15h15v-5M13 4h7v7M20 4 10 14"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="1"/><path d="M15 5V3H3v13h2"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="frame" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+<symbol id="locate" viewBox="0 0 24 24"><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="stack" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1"/></symbol>
+<symbol id="boat" viewBox="0 0 24 24"><path d="M2 13h20l-4 5H6zM6 13V9h12v4M4 9l3-1 5-4 5 4 3 1M2 20q3-1 5 0t5 0q3-1 5 0t5 0"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4 7 4 3 4v14c4 0 6 0 9 2 3-2 5-2 9-2V4c-4 0-6 0-9 2v14"/></symbol>
+<symbol id="join" viewBox="0 0 24 24"><path d="M10 7V4H4v6h3m10 4h3v6h-6v-3M4 4l16 16M14 4h6v6M10 20H4v-6M4 20l16-16"/></symbol>
+</defs></svg>
+<header>
+  <div class="brand"><span class="seal" aria-hidden="true">圓明<br>三園</span><div><h1>圆明三园</h1><div class="sub"><a href="入园.html" class="edition-link">焚前格局复原 · 下载地图 ↗</a></div></div></div>
+  <nav id="sections" aria-label="游览方式">
+   <button data-mode="main" aria-pressed="true">总图</button>
+   <button data-mode="geo">地物</button>
+   <button data-mode="forty">四十景</button>
+   <button data-mode="water"><svg><use href="#boat"/></svg>舟游</button>
+  </nav>
+  <div class="tools">
+    <button id="catalog"><svg><use href="#book"/></svg>文献</button>
+    <a class="on-foot" href="三园寻路图.html">寻路</a> <a class="on-foot" href="三园步行.html">步行</a> <a class="on-foot" href="养雀笼铁花门.html">铁花门</a> <a class="on-foot" href="双鹤斋七额.html">七额</a> <a class="on-foot" href="湖东线法画.html">画街</a> <a class="on-foot" href="三潭印月.html">三潭舟行</a> <a class="on-foot" href="万花阵.html">万花阵</a> <a class="on-foot" href="四华表.html">四华表</a> <a class="on-foot" href="五竹亭.html">五竹亭</a> <a class="on-foot" href="三园戏台.html">三园戏台</a> <a class="on-foot" href="戏场复尺.html">戏场复尺</a> <a class="on-foot" href="海晏堂水钟.html">海晏堂水钟</a> <a class="on-foot" href="福海舟样.html">舟样</a> <a class="on-foot" href="南山茶事.html">茶具</a> <button type="button" id="topicOpen" aria-haspopup="dialog" aria-controls="topicList">专题<span>导览</span></button><button id="manual">入园须知</button>
+  </div>
+</header>
+<main>
+<section id="chart" aria-label="三园舆图">
+ <div id="ruler"><button id="index" title="浏览全部地点"><svg><use href="#list"/></svg>目录</button>
+ <div class="finder"><svg><use href="#find"/></svg><input id="search" placeholder="搜景名、G号或图55" autocapitalize="off" autocomplete="off" aria-label="检索景点、地物或总图编号" aria-controls="matches" aria-expanded="false"><kbd>/</kbd></div>
+ <span class="stretch"></span>
+ <button id="names" aria-pressed="true" title="隐藏或显示图注">图注</button>
+ <button id="layer" aria-pressed="false" title="切换林木图与建筑图"><svg><use href="#stack"/></svg><span>林木</span></button>
+ </div>
+ <div id="matches" hidden></div>
+ <div id="view" tabindex="0" aria-label="三园地图，可拖动、双击放大、使用滚轮或双指缩放">
+   <div id="surface"><img id="plan" draggable="false" alt="从游戏存档地表逐格测得的三园总图" src="底图/林木.jpg"><svg id="river" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg></div>
+   <div id="pins"></div>
+ </div>
+ <div id="compass" aria-label="上北下南">北<svg viewBox="0 0 22 45" aria-hidden="true"><path fill="#973e2c" d="M11 0 1 36l10-9z"/><path fill="#203d32" d="M11 0 21 36l-10-9z"/><path fill="none" stroke="#203d32" d="M11 30v13"/></svg></div>
+ <div id="zoom"><button id="plus" title="放大" aria-label="放大">＋</button><button id="minus" title="缩小" aria-label="缩小">−</button>
+ <button id="loc" title="回到选中位置" aria-label="回到选中位置"><svg><use href="#locate"/></svg></button>
+ <button id="home" title="全园" aria-label="全园"><svg><use href="#frame"/></svg></button></div>
+ <div id="bar"><div id="scale"><span></span><b></b></div><output id="coords">X　·　Z</output></div>
+ <div id="directions"></div>
+</section>
+<aside aria-label="地点说明">
+ <div id="turn"><button id="prev" aria-label="上一景" title="上一景"><svg class="reverse"><use href="#next"/></svg></button><button id="where" title="展开目录"></button><button id="nextBtn" aria-label="下一景" title="下一景"><svg><use href="#next"/></svg></button></div>
+ <article id="card"></article>
+</aside>
+</main>
+<dialog id="dialog"><div id="diatop"><h2 id="diatitle"></h2><button class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button></div><div id="content"></div></dialog>
+<dialog id="lightbox"><button class="dismiss" aria-label="关闭大图"><svg><use href="#close"/></svg></button><div id="light"></div></dialog>
+<dialog id="sphere" aria-labelledby="panName">
+ <canvas id="lens" tabindex="0" aria-label="拖动或按方向键转动视野，按加减号缩放，空格回正"></canvas>
+ <div id="panTitle"><span id="panId"></span><h2 id="panName"></h2><button id="panExit" aria-label="退出全景"><svg><use href="#close"/></svg></button></div>
+ <div id="panMessage" role="status"></div>
+ <div id="panFoot">
+  <output id="panBearing" aria-label="朝向"></output>
+  <div id="panButtons"><button id="panDec" aria-label="缩小全景">−</button><button id="panReset" aria-label="恢复到访朝向">回正</button><button id="panInc" aria-label="放大全景">＋</button></div>
+ </div>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>三园漫游需要启用 JavaScript。</noscript>
+<script src="舆图.js"></script><script src="around.js"></script><script src="atlas.js"></script>
+<!-- topics --><dialog id="topicList" aria-labelledby="topicTitle"><div class="topicTop"><h2 id="topicTitle">三园专题</h2><a href="入园.html" class="edition-go">下载与说明 ↗</a><button type="button" autofocus id="topicClose">关闭 ×</button></div><div class="topicGrid"><section><h3>入园与行路</h3><a href="三园地势.html"><img alt="" loading="lazy" src="地物/0550.webp"><span><b>三园地势</b><small>对照六条山水断面，查看桥下水面与两岸接路</small></span></a><a href="本版校订.html"><img alt="" loading="lazy" src="地物/0193.webp"><span><b>本版校订</b><small>比对前版近景，查增订卷页与步线</small></span></a><a href="三园寻路图.html"><img alt="" loading="lazy" src="地物/1458.webp"><span><b>三园寻路图</b><small>选两处地物或点地图，沿方块查找步行路线</small></span></a><a href="三园步行.html"><img alt="" loading="lazy" src="图册/001.webp"><span><b>三园步行</b><small>看脚位和双向路标</small></span></a><a href="三园八线.html"><img alt="" loading="lazy" src="图册/003.webp"><span><b>三园八线</b><small>从八条短线开始</small></span></a><a href="三段步行.html"><img alt="" loading="lazy" src="图册/027.webp"><span><b>三段步行</b><small>细看桥头、洞门与台阶</small></span></a><a href="泽兰堂北台.html"><img alt="" loading="lazy" src="地物/1214.webp"><span><b>泽兰堂北台</b><small>从泽兰堂殿后辨认北台边沿、两侧游廊和向北的院落次序。</small></span></a><a href="万花阵.html"><img alt="" loading="lazy" src="地物/0782.webp"><span><b>万花阵</b><small>从南门过水入阵，循石墙转到圆亭。对照铜版中的台阶、亭身和回廊。</small></span></a><a href="三潭印月.html"><img alt="" loading="lazy" src="地物/0486.webp"><span><b>三潭印月</b><small>沿水面看三塔的疏密，回望两岸叠石和廊屋。</small></span></a><a href="福海舟样.html"><img alt="" loading="lazy" src="地物/0594.webp"><span><b>福海舟样</b><small>由侧面和甲板平面看篷舟的首尾、窗格与内舱。</small></span></a><a href="存疑八景.html"><img alt="" loading="lazy" src="图册/057.webp"><span><b>存疑八景</b><small>查看尚难定案之处</small></span></a></section><section><h3>戏楼、宫苑与水法</h3><a href="洋门与夹道.html"><img alt="" loading="lazy" src="洋门与夹道/机位/e_view-java.webp"><span><b>洋门与夹道</b><small>在石屏东西两侧观察斜置洋门，再沿墙根看夹道的转折。</small></span></a><a href="方塔与盆树.html"><img alt="" loading="lazy" src="方塔与盆树/机位/e_front-java.webp"><span><b>方塔与盆树</b><small>由池边看石塔轮廓与基座，分辨盆树所在的层次。</small></span></a><a href="阶前双器.html"><img alt="" loading="lazy" src="阶前双器/机位/court-java.webp"><span><b>阶前双器</b><small>从御座前两旁的器座看兽足、双耳与盖顶。</small></span></a><a href="观水法.html"><img alt="" loading="lazy" src="观水法/画面/stair-java.webp"><span><b>观水法</b><small>站在御道上回望五扇石屏。沿扇面台阶上行，查看御座、石栏与两端的角门。</small></span></a><a href="水帘.html"><img alt="" loading="lazy" src="水帘/画面/lion-java.webp"><span><b>水帘</b><small>从御座方向辨认水帘、狮口与池沿，再看停水后的石构。</small></span></a><a href="双塔.html"><img alt="" loading="lazy" src="双塔/画面/main-java.webp"><span><b>双塔</b><small>从水法两侧比较塔身轮廓、喷水位置与塔下的池口。</small></span></a><a href="大水法.html"><img alt="" loading="lazy" src="大水法/图册/wings-java.webp"><span><b>大水法</b><small>从观水法一侧隔池北望远瀛观。大水法和御座后的屏墙在南北两端相向。</small></span></a><a href="谐奇趣.html"><img alt="" loading="lazy" src="谐奇趣/图册/body-java.webp"><span><b>谐奇趣</b><small>先看南池的翻尾石鱼，再转向正楼背后的水法。</small></span></a><a href="兰亭.html"><img alt="" loading="lazy" src="兰亭/图册/garden-day.webp"><span><b>兰亭</b><small>从亭中曲水行觞的刻槽，看到亭外水道和对岸。</small></span></a><a href="大宫门.html"><img alt="" loading="lazy" src="大宫门/hero.webp"><span><b>大宫门</b><small>循御道望宫门，分看月台两侧铜狮的朝向、座毯和足下纹饰。</small></span></a><a href="文源阁.html"><img alt="" loading="lazy" src="文源阁/over.webp"><span><b>文源阁</b><small>从月台向阁内走，分辨楼层、夹层与书架。</small></span></a><a href="水木明瑟.html"><img alt="" loading="lazy" src="水木明瑟/front.webp"><span><b>水木明瑟</b><small>沿水边望入明间，看转轴、长杆与室内扇架的位置关系。</small></span></a><a href="戏场复尺.html"><img alt="" loading="lazy" src="戏场复尺/s11-java.webp"><span><b>戏场复尺</b><small>从演台向后场核看楼层与院落的尺度。</small></span></a><a href="三园戏台.html"><img alt="" loading="lazy" src="三园戏台/景/entire-dusk.webp"><span><b>三园戏台</b><small>登台看上下场门、戏楼与看楼的对应关系。</small></span></a><a href="海晏堂水钟.html"><img alt="" loading="lazy" src="海晏堂水钟/景/high.webp"><span><b>海晏堂水钟</b><small>从西面站在两列石台之间，回看弧梯、跌水与楼身。</small></span></a><a href="五竹亭.html"><img alt="" loading="lazy" src="地物/0786.webp"><span><b>五竹亭</b><small>沿两翼折廊逐亭看柱位，回到水边看五亭如何并列。</small></span></a><a href="四华表.html"><img alt="" loading="lazy" src="地物/0391.webp"><span><b>四华表</b><small>由安佑宫前院远望四柱，再看各面朝向与承盘。</small></span></a><a href="养雀笼铁花门.html"><img alt="" loading="lazy" src="地物/0772.webp"><span><b>养雀笼铁花门</b><small>看旋转门扇与花纹</small></span></a><a href="西水车房.html"><img alt="" loading="lazy" src="地物/0793.webp"><span><b>西水车房</b><small>看轮轴、石槽与提水用具</small></span></a></section><section><h3>书画与器用</h3><a href="资料回查.html"><img alt="" loading="lazy" src="图册/002.webp"><span><b>资料回查</b><small>按书名、景名与原件号回查</small></span></a><a href="双本对读.html"><img alt="" loading="lazy" src="图册/015.webp"><span><b>双本对读</b><small>并看四十景的不同画本</small></span></a><a href="匾额图录.html"><img alt="" loading="lazy" src="地物/0086.webp"><span><b>匾额图录</b><small>查原字、出处与檐下站位</small></span></a><a href="双鹤斋七额.html"><img alt="" loading="lazy" src="地物/0441.webp"><span><b>双鹤斋七额</b><small>循山路与廊下回看各处匾额，题名与模型中的实际挂位分列。</small></span></a><a href="四部归架.html"><img alt="" loading="lazy" src="地物/1244.webp"><span><b>四部归架</b><small>看霞蔚楼书格与书函</small></span></a><a href="湖东线法画.html"><img alt="" loading="lazy" src="地物/0815.webp"><span><b>湖东线法画</b><small>入牌坊后沿街心前行，比较近墙和远处房屋的透视。</small></span></a><a href="南山茶事.html"><img alt="" loading="lazy" src="地物/1236.webp"><span><b>南山茶事</b><small>细看泽兰堂茶具</small></span></a></section></div></dialog><script src="专题.js"></script></body></html>
