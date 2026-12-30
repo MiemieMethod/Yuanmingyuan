@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>阶前双器 · 观水法</title>
+<link rel="stylesheet" href="阶前双器/器物.css"></head>
+<body>
+<header><div class="wrap">
+<div class="brand"><span class="seal" aria-hidden="true">长春<br>园记</span><div><span class="over">西洋楼　/　观水法</span><h1>阶前双器</h1></div></div>
+<nav id="tabs" aria-label="内容"><a href="#model">转看器身</a><a href="#compare">铜版对读</a><a href="#walk">沿阶行走</a><a href="#plates">原图出处</a></nav>
+<nav class="out"><a href="方塔与盆树.html">方塔盆树</a><a href="观水法.html">石屏</a><a href="三园漫游.html#geo-1183">三园总图 ↗</a></nav>
+</div></header>
+<main class="wrap">
+<section id="model" aria-label="旋转与分层">
+<div class="stage">
+<div class="pane" id="live"><canvas id="cast" tabindex="0" aria-label="三维器物。方向键旋转，按住 Shift 平移，加减键缩放。"></canvas><img id="still" hidden alt="">
+<div class="legend"><div id="modelTag"></div><small id="engine">正在读取存档</small></div>
+<div class="tbar" id="tbar"><button id="fit" title="恢复本视图">复位</button><button id="rotate" aria-pressed="false">环看</button><button id="dragMode" aria-pressed="false">平移</button><button id="less" aria-label="缩小">−</button><button id="more" aria-label="放大">＋</button></div>
+<div id="angle"></div></div>
+<div class="caption" id="gesture">拖动旋转，按住 Shift 拖动平移。双指或滚轮缩放，双击复位。</div>
+</div>
+<aside><div class="eyebrow"><span>御道两侧</span><span id="edition"></span></div>
+<div class="flex"><h2 id="modelName"></h2><div class="chips" id="castSide"></div></div>
+<p id="modelNote"></p>
+<div class="controls">
+<div class="flex"><label>单看 <select id="filter" aria-label="显示部位"></select></label><button id="tint" aria-pressed="false">标出部位</button><button id="night" aria-pressed="false">暗底</button></div>
+<label>上下拆分<input id="lift" type="range" min="0" max="120" value="0"><output id="rise"></output></label>
+<label>照明方位<input id="sun" type="range" min="-180" max="180" value="-39"><output id="degrees"></output></label>
+</div>
+<div id="presets" class="tiles"></div>
+<p class="fine" id="figures"></p>
+<div class="links"><a href="#compare">与第十六图对读 ↗</a><a href="#walk">在游戏中看 ↗</a></div>
+</aside></section>
+
+<section id="compare" hidden aria-label="铜版和投影对读">
+<div class="stage"><div class="pane" id="paper">
+<div id="fitFrame"><img id="print" alt=""><img id="tracing" alt=""><svg id="ticks" xmlns="http://www.w3.org/2000/svg"></svg></div>
+<div class="legend"><div id="plotTag"></div><small>第十六图 · 局部</small></div>
+<div class="tbar"><button id="marks" aria-pressed="true">校点</button><button id="original">原刻</button><button id="overlay">叠看</button><button id="projection">投影</button></div>
+</div><div class="caption spread"><span><b class="dot"></b>原图读点　<b class="box"></b>模型投影</span><span id="scale"></span></div></div>
+<aside><div class="eyebrow"><span>铜版第十六图</span><a href="资料回查.html#200">原件 200 ↗</a></div>
+<div class="flex"><h2>沿轮廓校读</h2><div id="plotSide" class="chips"></div></div>
+<div class="chips" id="editions" aria-label="投影版本"></div>
+<label class="slider">叠入模型<input id="alpha" type="range" min="0" max="100" value="46"><output id="opacity"></output></label>
+<div class="flex"><strong id="pointTitle"></strong><div class="pair"><button id="backPoint" aria-label="上一校点">‹</button><button id="nextPoint" aria-label="下一校点">›</button></div></div>
+<div id="macro"><div><canvas id="ink" width="352" height="178"></canvas><small>原刻</small></div><div><canvas id="modelInk" width="352" height="178"></canvas><small>存档</small></div></div>
+<div class="metrics"><span id="dx"></span><span id="dy"></span><span id="delta"></span></div>
+<p id="pointNote"></p>
+<div class="grid" id="points"></div>
+<p class="fine" id="fitNote"></p><details id="trials"><summary>两印本上的 20 个图点</summary><p>固定台脚、器高与朝向，再读两种印本上的束花、盖沿短面与侧吻。两印本同源，能核对构图，不能确定背面的数目。表内为图点距离的均方根，单位为原图像素。</p><table><thead><tr><th>腹与盖</th><th>200</th><th>170</th><th>合计</th></tr></thead><tbody id="scores"></tbody></table><p>末行把腹部五等分，前后各布一对盖面，距正向或背向 39°。束花上移 ⅛ 格，短面和长吻上移 ¹⁄₁₆ 格。背面由正面推补。</p></details>
+<div class="links"><a href="阶前双器/双器量读.csv" download>下载两器校点表 ↓</a><a href="阶前双器/双器绕腹试排.csv" download>六组试排 ↓</a><a href="#plates" id="seeRef">翻看另一印本 ↗</a></div>
+</aside></section>
+
+<section id="walk" hidden aria-label="沿阶行走">
+<div class="stage"><div class="pane" id="view"><img id="scene" alt=""><a id="full" target="_blank" rel="noopener">打开大图 ↗</a></div>
+<div class="caption spread"><span id="pos"></span><span id="target"></span></div>
+<div class="footmap"><div class="flex"><h3>东器至西器</h3><span id="now"></span></div><svg id="walkmap" viewBox="0 0 720 330" role="img" aria-label="左东右西，上南下北。七站步行路线。"></svg><div id="stops"></div>
+<div class="command"><code id="trail">/function yurn:trail</code><button data-copy="trail">复制步线指令</button></div><p class="fine">先到阶前，再显示一次步线。浅蓝粒子标出路径，金色粒子标出停步处。只有执行指令的玩家能看见。</p></div></div>
+<aside><div class="eyebrow"><span>步行 84 格　/　7 站</span><span>Java 1.20.1</span></div>
+<div class="flex"><h2 id="station"></h2><div class="chips" id="stepSide"></div></div>
+<p id="desc"></p>
+<div id="modes" class="chips"></div>
+<div class="command"><code id="cmd"></code><button data-copy="cmd" id="copyCmd">复制定位</button></div>
+<div class="flex"><h3>十二处视角</h3><div class="pair"><button id="last" aria-label="上一处">‹</button><button id="next" aria-label="下一处">›</button></div></div>
+<div class="grid" id="spots"></div>
+<div class="flex"><h3>建筑关系</h3><div class="pair" id="roof"></div></div>
+<p id="limits" class="fine"></p>
+<div class="command"><code id="menu">/function ymy:urn</code><button data-copy="menu">复制目录指令</button></div>
+<p class="fine">进入已开启指令的主世界，按 T 粘贴。可在聊天栏切换东西两侧，也能从双器目录转到石屏或取望远镜。</p>
+<a href="三园步行.html">浏览三园步行路线 ↗</a>
+</aside></section>
+
+<section id="plates" hidden aria-label="原图出处">
+<div class="stage"><div class="pane" id="book"><img id="originalArt" alt=""><div class="tbar"><button id="artFit">全图</button><button id="actual">原大</button><button id="artLess" aria-label="缩小原图">−</button><button id="artMore" aria-label="放大原图">＋</button></div></div>
+<div class="caption spread"><span>双指或滚轮缩放，拖动移图。双击回到全图。</span><a id="download" target="_blank" rel="noopener">打开图版 ↗</a></div></div>
+<aside><div class="eyebrow"><span>七件资料　/　十二幅图</span><span id="plateNo"></span></div>
+<h2 id="title"></h2><p id="paperNote"></p>
+<div id="evidence" class="tiles"></div>
+<h3 id="folio"></h3><p id="filename" class="fine"></p><p id="rect" class="fine"></p>
+<div class="links"><a id="allPages">从原件回查 ↗</a><a href="#compare">返回校点 ↗</a></div>
+</aside></section>
+<footer><span>乾隆朝铜版记录了早期面貌。盖器背面、足的排布及仿铜色为推拟，陈设能否一直沿用到咸丰十年仍待查。</span><a href="本版校订.html">本版校订 ↗</a></footer>
+<noscript>请打开浏览器的 JavaScript。原图和取景图也可在同名文件夹内直接查看。</noscript>
+<p id="message" role="status"></p>
+</main>
+<script src="阶前双器/回读.js"></script><script src="阶前双器/光照.js"></script><script src="阶前双器/投影.js"></script><script src="阶前双器/器物.js"></script>
+</body></html>

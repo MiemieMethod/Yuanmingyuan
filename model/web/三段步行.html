@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>三段步行 · 圆明三园</title>
+<style>
+:root{--ink:#183b31;--red:#933c27;--line:#cecbb8;--serif:STSong,SimSun,"Songti SC",serif}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f7f5e9;font:16px/1.65 "Microsoft YaHei",sans-serif}main,header>div{max-width:1250px;width:92%;margin:auto}
+header{background:#173e34;color:#fff7da}header>div{display:flex;align-items:center;justify-content:space-between;padding:12px 0}h1,h2,h3{font-family:var(--serif);margin:0}h1{font-size:25px;letter-spacing:.15em}h2{font-size:29px}h3{font-size:19px;letter-spacing:.1em}header a{color:inherit;text-decoration:none}a{color:var(--red);text-underline-offset:4px}button{font:inherit;cursor:pointer;color:inherit;background:transparent;border:1px solid var(--line);padding:6px 14px}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #ce7a40;outline-offset:3px}button:hover,button[aria-current=true]{background:var(--ink);color:white}button:disabled{opacity:.45;cursor:default}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:20px 0}nav button{text-align:left;padding-left:18px}nav span{font-family:var(--serif);margin-right:.8em}
+article{display:grid;grid-template-columns:1.48fr 1fr;gap:34px;align-items:start}section{min-width:0}.chart{position:relative;overflow:hidden;border:1px solid #aead9d;background:#acc9a4}svg{display:block;width:100%;height:auto}.cn{position:absolute;top:10px;right:10px;padding:.2em .45em;background:#f7f5e9e3;font:14px var(--serif)}.row{display:flex;gap:.42em;align-items:center;flex-wrap:wrap}#slide{flex:1;accent-color:var(--red);margin:16px 4px;min-width:98px;cursor:ew-resize}kbd,code{font:14px Consolas,monospace}code{user-select:all;white-space:nowrap}.nums{font:15px/2 Consolas,"Microsoft YaHei",monospace;border-block:1px solid var(--line);padding:6px 0;display:flex;flex-wrap:wrap;justify-content:space-between}#action{font-weight:bold;color:var(--red)}.sub{font-size:14px;color:#53695b;margin-top:9px}
+#way{margin:.8rem 0 1.2rem;display:flex;flex-wrap:wrap;gap:6px}#way button,.row button{font-size:14px;padding:5px 9px}.text p{margin:.6rem 0 1.1rem}.text h3,.small{color:var(--red)}.small{font-size:13px;letter-spacing:.12em}.pair{display:grid;grid-template-columns:1fr 1fr;gap:.9em}.pair a{font-size:14px;text-decoration:none;display:block}.pair img{display:block;width:100%;aspect-ratio:1.6;object-fit:cover;margin-bottom:4px}
+footer{border-top:1px solid var(--line);padding:15px 0 26px;margin-top:28px;font-size:14px;color:#516354}
+.times{display:grid;grid-template-columns:1fr;gap:6px}.times>div{display:flex;flex-wrap:wrap;gap:5px 10px;align-items:center}.times a{font-size:14px}.times button{font-size:14px;padding:4px 9px}#state{color:var(--red);font-size:13px}#state:not(:empty){padding:.3em 0}
+@media(max-width:900px){article{display:block}.text{margin-top:23px}nav button{padding:6px;text-align:center;font-size:14px}nav span{display:none}h2{font-size:23px}.cn{font-size:12px}.nums{font-size:14px}header a{font-size:14px}.row button{padding:4px 8px}h1{font-size:22px}main,header>div{width:93%}}
+</style></head>
+<body><header><div><h1>三段步行</h1><a href="三园漫游.html">返回三园总图 ↗</a></div></header>
+<main><nav id="tabs" aria-label="选择线路"></nav><article><section>
+<div class="chart"><svg id="plan" viewBox="0 0 720 348" aria-label="根据模型实测的逐格路线图" role="img"></svg><div class="cn">北 ↑</div></div>
+<div class="row"><button id="back" aria-label="向前一格">−</button><input type="range" id="slide" min="0" value="0" aria-label="沿线路前进"><button id="fwd" aria-label="向后一格">＋</button><button id="reverse">反向走</button></div>
+<div class="nums"><span id="progress"></span><span id="xyz"></span><span id="action"></span></div>
+<div id="way"></div><div class="pair" id="photos"></div></section>
+<section class="text"><div id="count" class="small"></div><h2 id="name"></h2><p id="intro"></p><h3>走法与转角</h3><p id="notes"></p>
+<h3>从游戏中到访</h3><div class="times" id="commands"></div><div id="state" aria-live="polite"></div>
+<p class="sub">单击上图可就近选点。红圈是当前位置。三段都可沿踏步行走。图中所示为脚下方块的整数坐标。游戏中传送到格子正中，X 和 Z 均加 0.5。</p>
+</section></article>
+<footer>依据本次存档逐格检查地面、头顶与高差。方块和台阶均按实际朝向判断。两岸桥头换用顺坡石阶，按前后脚跨越半级的高度复核。线路供游戏步行参考，未据此认定旧园的历史游程。两方石额在墙上的先后及门位、西堤房屋的存续和室内陈设均有推定。</footer></main>
+<script>
+"use strict";
+const data=[{"name":"西堤三间房过桥至洞腰","paths":[[[2659,70,3068],[2659,70,3069],[2659,70,3070],[2660,70,3070],[2661,70,3070],[2662,70,3070],[2663,70,3070],[2664,70,3070],[2665,69,3070],[2665,69,3071],[2665,69,3072],[2665,69,3073],[2665,69,3074],[2665,69,3075],[2665,69,3076],[2665,69,3077],[2665,69,3078],[2666,69,3078],[2667,69,3078],[2668,69,3078],[2669,69,3078],[2670,69,3078],[2671,69,3078],[2672,69,3078],[2673,69,3078],[2674,69,3078],[2675,69,3078],[2676,69,3078],[2677,69,3078],[2678,69,3078],[2678,69,3079],[2678,69,3080],[2679,69,3080],[2680,69,3080],[2681,69,3080],[2682,69,3080],[2683,69,3080],[2684,69,3080],[2685,69,3080],[2686,69,3080],[2687,69,3080],[2688,69,3080],[2689,69,3080],[2690,69,3080],[2691,69,3080],[2692,69,3080],[2693,70,3080],[2694,70,3080],[2695,71,3080],[2696,71,3080],[2697,71,3080],[2698,71,3080],[2699,71,3080],[2700,71,3080],[2701,71,3080],[2702,71,3080],[2703,71,3080],[2704,71,3080],[2705,71,3080],[2706,71,3080],[2707,71,3080],[2708,71,3080],[2709,71,3080],[2710,71,3080],[2711,71,3080],[2712,71,3080],[2713,71,3080],[2714,71,3080],[2715,71,3080],[2716,71,3080],[2717,71,3080],[2718,71,3080],[2719,71,3080],[2720,71,3080],[2721,71,3080],[2722,71,3080],[2723,71,3080],[2724,71,3080],[2725,71,3080],[2726,71,3080],[2727,71,3080],[2728,71,3080],[2729,71,3080],[2730,71,3080],[2731,71,3080],[2732,71,3080],[2733,71,3080],[2734,71,3080],[2735,71,3080],[2736,71,3080],[2737,71,3080],[2738,71,3080],[2739,71,3080],[2740,71,3080],[2741,71,3080],[2742,71,3080],[2743,71,3080],[2744,71,3080],[2745,71,3080],[2746,71,3080],[2747,71,3080],[2748,71,3080],[2749,71,3080],[2750,71,3080],[2751,71,3080],[2752,71,3080],[2753,71,3080],[2754,71,3080],[2755,71,3080],[2756,71,3080],[2757,71,3080],[2758,71,3080],[2759,71,3080],[2760,71,3080],[2761,71,3080],[2762,70,3080],[2763,70,3080],[2764,69,3080],[2764,69,3079],[2764,69,3078],[2765,69,3078],[2765,69,3077],[2765,69,3076],[2765,69,3075],[2765,69,3074],[2765,69,3073],[2765,69,3072],[2764,69,3072],[2764,69,3071],[2764,69,3070],[2764,69,3069],[2764,69,3068],[2764,69,3067],[2764,69,3066],[2764,69,3065],[2764,69,3064],[2764,69,3063],[2764,69,3062],[2764,69,3061],[2764,69,3060],[2764,69,3059],[2764,69,3058],[2764,69,3057],[2764,69,3056],[2764,69,3055],[2764,69,3054],[2764,69,3053],[2764,69,3052]],[[2764,69,3052],[2764,69,3053],[2764,69,3054],[2764,69,3055],[2764,69,3056],[2764,69,3057],[2764,69,3058],[2764,69,3059],[2764,69,3060],[2764,69,3061],[2764,69,3062],[2764,69,3063],[2764,69,3064],[2764,69,3065],[2764,69,3066],[2764,69,3067],[2764,69,3068],[2764,69,3069],[2764,69,3070],[2764,69,3071],[2764,69,3072],[2765,69,3072],[2765,69,3073],[2765,69,3074],[2765,69,3075],[2765,69,3076],[2765,69,3077],[2765,69,3078],[2764,69,3078],[2764,69,3079],[2764,69,3080],[2763,70,3080],[2762,70,3080],[2761,71,3080],[2760,71,3080],[2759,71,3080],[2758,71,3080],[2757,71,3080],[2756,71,3080],[2755,71,3080],[2754,71,3080],[2753,71,3080],[2752,71,3080],[2751,71,3080],[2750,71,3080],[2749,71,3080],[2748,71,3080],[2747,71,3080],[2746,71,3080],[2745,71,3080],[2744,71,3080],[2743,71,3080],[2742,71,3080],[2741,71,3080],[2740,71,3080],[2739,71,3080],[2738,71,3080],[2737,71,3080],[2736,71,3080],[2735,71,3080],[2734,71,3080],[2733,71,3080],[2732,71,3080],[2731,71,3080],[2730,71,3080],[2729,71,3080],[2728,71,3080],[2727,71,3080],[2726,71,3080],[2725,71,3080],[2724,71,3080],[2723,71,3080],[2722,71,3080],[2721,71,3080],[2720,71,3080],[2719,71,3080],[2718,71,3080],[2717,71,3080],[2716,71,3080],[2715,71,3080],[2714,71,3080],[2713,71,3080],[2712,71,3080],[2711,71,3080],[2710,71,3080],[2709,71,3080],[2708,71,3080],[2707,71,3080],[2706,71,3080],[2705,71,3080],[2704,71,3080],[2703,71,3080],[2702,71,3080],[2701,71,3080],[2700,71,3080],[2699,71,3080],[2698,71,3080],[2697,71,3080],[2696,71,3080],[2695,71,3080],[2694,70,3080],[2693,70,3080],[2692,69,3080],[2691,69,3080],[2690,69,3080],[2689,69,3080],[2688,69,3080],[2687,69,3080],[2686,69,3080],[2685,69,3080],[2684,69,3080],[2683,69,3080],[2682,69,3080],[2681,69,3080],[2680,69,3080],[2679,69,3080],[2678,69,3080],[2678,69,3079],[2678,69,3078],[2677,69,3078],[2676,69,3078],[2675,69,3078],[2674,69,3078],[2673,69,3078],[2672,69,3078],[2671,69,3078],[2670,69,3078],[2669,69,3078],[2668,69,3078],[2667,69,3078],[2666,69,3078],[2665,69,3078],[2665,69,3077],[2665,69,3076],[2665,69,3075],[2665,69,3074],[2665,69,3073],[2665,69,3072],[2665,69,3071],[2665,69,3070],[2664,70,3070],[2663,70,3070],[2662,70,3070],[2661,70,3070],[2660,70,3070],[2659,70,3070],[2659,70,3069],[2659,70,3068]]],"steps":[147,147],"rise":[[[2692,69,3080,2693,70,3080],[2694,70,3080,2695,71,3080]],[[2764,69,3080,2763,70,3080],[2762,70,3080,2761,71,3080]]]},{"name":"藻园两洞门","points":[[221,69,2383],[263,69,2385]],"paths":[[[221,69,2383],[221,69,2382],[221,69,2381],[221,69,2380],[221,69,2379],[221,69,2378],[222,69,2378],[223,69,2378],[224,69,2378],[225,69,2378],[226,69,2378],[227,69,2378],[228,69,2378],[229,69,2378],[230,69,2378],[231,69,2378],[232,69,2378],[233,69,2378],[234,69,2378],[235,69,2378],[236,69,2378],[237,69,2378],[238,69,2378],[239,69,2378],[240,69,2378],[241,69,2378],[242,69,2378],[243,69,2378],[244,69,2378],[245,69,2378],[246,69,2378],[247,69,2378],[248,69,2378],[249,69,2378],[250,69,2378],[251,69,2378],[252,69,2378],[253,69,2378],[254,69,2378],[254,69,2379],[255,69,2379],[256,69,2379],[256,69,2380],[257,69,2380],[258,69,2380],[259,69,2380],[259,69,2381],[260,69,2381],[260,69,2382],[261,69,2382],[262,69,2382],[262,69,2383],[262,69,2384],[263,69,2384],[263,69,2385]],[[263,69,2385],[263,69,2384],[263,69,2383],[263,69,2382],[263,69,2381],[263,69,2380],[263,69,2379],[263,69,2378],[262,69,2378],[261,69,2378],[260,69,2378],[259,69,2378],[258,69,2378],[257,69,2378],[256,69,2378],[255,69,2378],[254,69,2378],[253,69,2378],[252,69,2378],[251,69,2378],[250,69,2378],[249,69,2378],[248,69,2378],[247,69,2378],[246,69,2378],[245,69,2378],[244,69,2378],[243,69,2378],[242,69,2378],[241,69,2378],[240,69,2378],[239,69,2378],[238,69,2378],[237,69,2378],[236,69,2378],[235,69,2378],[234,69,2378],[233,69,2378],[232,69,2378],[231,69,2378],[230,69,2378],[229,69,2378],[228,69,2378],[227,69,2378],[227,69,2379],[226,69,2379],[226,69,2380],[226,69,2381],[226,69,2382],[225,69,2382],[224,69,2382],[224,69,2383],[223,69,2383],[222,69,2383],[221,69,2383]]],"errors":[],"steps":[54,54]},{"name":"宝相寺两院","points":[[3992,69,815],[4044,69,815]],"paths":[[[3992,69,815],[3993,69,815],[3994,69,815],[3995,69,815],[3996,69,815],[3997,69,815],[3998,69,815],[3999,69,815],[4000,69,815],[4001,69,815],[4002,69,815],[4003,69,815],[4004,69,815],[4005,69,815],[4006,69,815],[4007,69,815],[4008,69,815],[4009,69,815],[4010,69,815],[4011,69,815],[4012,69,815],[4013,69,815],[4014,69,815],[4015,69,815],[4016,69,815],[4017,69,815],[4018,69,815],[4019,69,815],[4020,69,815],[4021,69,815],[4022,69,815],[4023,69,815],[4024,69,815],[4025,69,815],[4026,69,815],[4027,69,815],[4028,69,815],[4029,69,815],[4030,69,815],[4031,69,815],[4032,69,815],[4033,69,815],[4034,69,815],[4035,69,815],[4036,69,815],[4037,69,815],[4038,69,815],[4039,69,815],[4040,69,815],[4041,69,815],[4042,69,815],[4043,69,815],[4044,69,815]],[[4044,69,815],[4043,69,815],[4042,69,815],[4041,69,815],[4040,69,815],[4039,69,815],[4038,69,815],[4037,69,815],[4036,69,815],[4035,69,815],[4034,69,815],[4033,69,815],[4032,69,815],[4031,69,815],[4030,69,815],[4029,69,815],[4028,69,815],[4027,69,815],[4026,69,815],[4025,69,815],[4024,69,815],[4023,69,815],[4022,69,815],[4021,69,815],[4020,69,815],[4019,69,815],[4018,69,815],[4017,69,815],[4016,69,815],[4015,69,815],[4014,69,815],[4013,69,815],[4012,69,815],[4011,69,815],[4010,69,815],[4009,69,815],[4008,69,815],[4007,69,815],[4006,69,815],[4005,69,815],[4004,69,815],[4003,69,815],[4002,69,815],[4001,69,815],[4000,69,815],[3999,69,815],[3998,69,815],[3997,69,815],[3996,69,815],[3995,69,815],[3994,69,815],[3993,69,815],[3992,69,815]]],"errors":[],"steps":[52,52]}];
+const plan=[
+ {short:"西堤过桥",name:"从西堤三间房到石洞",intro:"先用 G1145 在桥西向西北看三间房，再顺小径到明间。起点在屋内。出东门后沿短径向南再往东，过石桥北转，从石缝的天光下走进洞腰。",notes:["沿 Z 3080 向东，经 X 2693、2695 两道石阶上桥。东桥头下来，先到 X 2764、Z 3078，再向东避开栏柱，沿 X 2765 向北。","从洞腰向南，经洞口向东绕开石栏。回到 Z 3080，向西经 X 2763、2761 两道石阶上桥。过桥后沿草岸走到灰色短径，再向北折。"],way:[[0,"明间"],[29,"看三间房"],[45,"西桥头"],[47,"两级之间"],[101,"桥上"],[115,"东侧台阶"],[117,"东桥头"],[119,"绕石栏"],[127,"洞口"],[147,"洞腰"]],cmd:[["三间房","geo/g1145","geo-1145"],["桥面","geo/g0909","geo-909"],["洞口","s093","main-93"]],pic:[["地物/1145","从桥西看三间房"],["地物/0909","石桥上回望长堤"]]},
+ {short:"藻园石匾",name:"从翠照到綺交",intro:"站在东池北墙前，先从右向左读两字。西边是翠照，东边是綺交。两门之间的这段路沿墙曲折，保持在石铺地和草面上。",notes:["向北贴近西门，再向右顺墙东行。到 X 254 后往东南转，绕到第二道门的南侧，面北抬头。","先沿墙朝西北折回。到 X 254、Z 2378 后向西走，再在西侧门前向南退五格。"],way:[[0,"翠照"],[5,"西门"],[38,"转向东南"],[54,"綺交"]],cmd:[["翠照","tablet/n006","main-167"],["綺交","tablet/n007","main-167"]],pic:[["匾额/006","翠照 · 西门"],["匾额/007","綺交 · 东门"]]},
+ {short:"宝相寺两院",name:"隔着澄光阁看两座三间殿",intro:"西边是云窦，东边是松关。云窦槛窗安玻璃有乾隆二十四年旨令可据。走到院前，再与松关对看。",notes:["自云窦题额前向东走 52 格，保持 Z 815。面北抬头看额，再向北进入院内。","从松关题额前向西直行 52 格。经澄光阁南侧，面北看云窦的两侧槛窗。"],way:[[0,"云窦"],[26,"阁前"],[52,"松关"]],cmd:[["云窦","tablet/n226","geo-1141"],["松关","tablet/n227","geo-1142"]],pic:[["地物/1141","云窦槛窗"],["地物/1142","松关前院"]]}
+];
+let id=0,dir=0,p=[],coords=[],starts=[],x0,z0,k;
+const $=i=>document.getElementById(i),el=(tag,text)=>{let q=document.createElement(tag);q.textContent=text;return q};
+function svg(t,a){let q=document.createElementNS("http://www.w3.org/2000/svg",t);for(let key in a)q.setAttribute(key,a[key]);$('plan').append(q);return q}
+const same=(a,b)=>a.every((x,i)=>x===b[i]),xy=([x,y,z])=>[360+(x-x0)*k,174+(z-z0)*k];
+function choose(i){
+ i=Math.max(0,Math.min(i,p.length-1));$('slide').value=i;
+ let a=p[i],b=p[i+1],[x,y]=coords[i];
+ $('dot').setAttribute('cx',x);$('dot').setAttribute('cy',y);
+ $('progress').textContent=i+' / '+(p.length-1)+' 格';
+ $('xyz').textContent='X '+a[0]+'　Y '+a[1]+'　Z '+a[2];
+ let jump=starts.includes(i);
+ let side=!b?'':b[0]!==a[0]?(b[0]>a[0]?'东':'西'):(b[2]>a[2]?'南':'北');
+ $('action').textContent=b?'向'+side+(jump?'跳上一级':b[1]>a[1]?'上阶':b[1]<a[1]?'下阶':'走'):'已到终点';
+ $('back').disabled=!i;$('fwd').disabled=!b;
+ $('travel').setAttribute('points',coords.slice(0,i+1).join(' '));
+ [...$('way').children].forEach(a=>a.setAttribute('aria-current',Number(a.value)===i?'true':'false'));
+}
+function show(){
+ let d=data[id],t=plan[id];p=d.paths[dir];let last=p.length-1;
+ $('name').textContent=dir?['从石洞回到西堤三间房','从綺交到翠照','由松关经阁前回到云窦'][id]:t.name;
+ $('intro').textContent=dir?['起点在洞腰。用洞口指令到第 093 站，向北入洞二十格到起点，回身向南走。第 093 站位于绮春园。','从东边綺交石额前起步，回到西边翠照石额前。到门前面北，先读右字。','起点在松关题额前。沿两院前的路向西，从东向西辨认松关、澄光阁与云窦。'][id]:t.intro;$('notes').textContent=t.notes[dir];$('state').textContent='';
+ $('slide').max=last;$('count').textContent='第 '+(id+1)+' 段　/　单程 '+last+' 格　/　'+(dir?'返程':'去程');
+ $('reverse').textContent=dir?'看去程':'反向走';
+ [...$('tabs').children].forEach((q,i)=>q.setAttribute('aria-current',i===id?'true':'false'));
+ starts=(d.rise?.[dir]||[]).map(a=>p.findIndex(b=>same(b,a)));
+ $('plan').replaceChildren();
+ let X=p.map(([x])=>x),Z=p.map(a=>a[2]),min=Math.min,max=Math.max;
+ x0=(max(...X)+min(...X))/2;z0=(max(...Z)+min(...Z))/2;
+ k=min(608/(max(...X)-min(...X)+3),250/(max(...Z)-min(...Z)+3));
+ coords=p.map(xy);
+ svg('image',{href:'底图/形胜.webp',x:360-(x0+.5)*k,y:174-(z0+.5)*k,width:5632*k,height:4096*k,opacity:.82,preserveAspectRatio:'none'});
+ for(let [n,c] of [[8,'#fff6dc'],[5,'#21493c']])svg('polyline',{points:coords.join(' '),stroke:c,'stroke-width':n,fill:'none','stroke-linejoin':'round'});
+ svg('polyline',{id:'travel',stroke:'#b33720','stroke-width':5,fill:'none'});
+ $('way').replaceChildren();
+ let way=t.way.map(([s,title])=>[p.findIndex(u=>same(u,d.paths[0][s])),title]).filter(([j])=>j>=0);
+ for(let j of starts)if(!way.some(([q])=>q===j))way.push([j,'起跳']);
+ way.sort((a,b)=>a[0]-b[0]);
+
+ way.forEach(([j,title])=>{let q=el('button',(starts.includes(j)?'▲ ':'')+title);q.value=j;q.onclick=()=>choose(j);$('way').append(q)});
+ for(let [j,lab] of [[0,'起点'],[last,'终点']]){
+   let [x,y]=coords[j];svg('circle',{cx:x,cy:y,r:6,fill:'#173e34',stroke:'white','stroke-width':2});
+   svg('text',{x,y:y+29,'text-anchor':'middle','font-size':17,fill:'#12342c',stroke:'#fff7de','stroke-width':4,'paint-order':'stroke'}).textContent=lab
+ }
+ for(let j of starts){let [x,y]=coords[j];svg('path',{d:'M'+x+' '+(y-7)+'l-5 -12h10Z',fill:'#f6b632',stroke:'#663c13','stroke-width':1.3})}
+ svg('circle',{id:'dot',r:9,fill:'#b5361f',stroke:'#fff7de','stroke-width':3});
+ $('commands').replaceChildren();
+ for(let [place,s,h] of (dir?[...t.cmd].reverse():t.cmd)){
+   let box=el('div',''),cmd='/function ymy:'+s,code=el('code',cmd),a=el('a',place+' ↗'),b=el('button','复制');a.href='三园漫游.html#'+h;
+   b.onclick=async()=>{try{await navigator.clipboard.writeText(cmd);$('state').textContent='已复制 '+place+' 的到访指令。'}catch{let r=document.createRange();r.selectNodeContents(code);getSelection().removeAllRanges();getSelection().addRange(r);$('state').textContent='已选中，请手动复制。'}};
+   box.append(a,code,b);$('commands').append(box)
+ }
+ $('photos').replaceChildren();
+ for(let [src,caption]of (dir?[...t.pic].reverse():t.pic)){
+    let a=el('a',caption+' ↗'),pic=el('img','');a.href=src+'.webp';a.target='_blank';a.rel='noopener';pic.src=a.href;pic.alt=caption;a.prepend(pic);$('photos').append(a)
+ }
+ choose(0);
+}
+plan.forEach((q,i)=>{let b=el('button',q.short);b.prepend(el('span','〇'+(i+1)));b.onclick=()=>{location.hash=String(i+1)};$('tabs').append(b)});
+function init(){dir=0;id=({'#1':0,'#2':1,'#3':2})[location.hash]??0;show()}
+window.addEventListener('hashchange',init);
+$('plan').addEventListener('click',e=>{
+ let v=$('plan').getBoundingClientRect(),x=(e.clientX-v.left)*720/v.width,y=(e.clientY-v.top)*348/v.height;
+ let ds=coords.map(([a,b])=>Math.hypot(a-x,b-y));choose(ds.indexOf(Math.min(...ds)))
+});
+$('slide').oninput=e=>choose(+e.target.value);
+$('back').onclick=()=>choose(+$('slide').value-1);
+$('fwd').onclick=()=>choose(+$('slide').value+1);
+$('reverse').onclick=()=>{dir=1-dir;show()};
+init()
+</script></body></html>

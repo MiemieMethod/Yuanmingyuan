@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>圆明三园 · 山水与宫苑</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Crect fill='%239e321d' x='1' y='1' width='30' height='30' rx='3'/%3E%3Cpath d='M5 5h22v22H5zM8 9h16M9 13h14M12 13l-3 10M19 13v9h5' fill='none' stroke='ivory' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="atlas.css">
+</head>
+<body>
+<svg width="0" height="0" class="symbols" aria-hidden="true"><defs>
+<symbol id="find" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="open" viewBox="0 0 24 24"><path d="M9 5H4v15h15v-5M13 4h7v7M20 4 10 14"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="1"/><path d="M15 5V3H3v13h2"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="frame" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+<symbol id="locate" viewBox="0 0 24 24"><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="stack" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1"/></symbol>
+<symbol id="boat" viewBox="0 0 24 24"><path d="M2 13h20l-4 5H6zM6 13V9h12v4M4 9l3-1 5-4 5 4 3 1M2 20q3-1 5 0t5 0q3-1 5 0t5 0"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4 7 4 3 4v14c4 0 6 0 9 2 3-2 5-2 9-2V4c-4 0-6 0-9 2v14"/></symbol>
+<symbol id="join" viewBox="0 0 24 24"><path d="M10 7V4H4v6h3m10 4h3v6h-6v-3M4 4l16 16M14 4h6v6M10 20H4v-6M4 20l16-16"/></symbol>
+</defs></svg>
+<header>
+  <div class="brand"><span class="seal" aria-hidden="true">圓明<br>三園</span><div><h1>圆明三园</h1><div class="sub">清代宫苑 · 焚前格局复原</div></div></div>
+  <nav id="sections" aria-label="游览方式">
+   <button data-mode="main" aria-pressed="true">总图</button>
+   <button data-mode="geo">地物</button>
+   <button data-mode="forty">四十景</button>
+   <button data-mode="water"><svg><use href="#boat"/></svg>舟游</button>
+  </nav>
+  <div class="tools">
+    <button id="catalog"><svg><use href="#book"/></svg>文献</button>
+    <button id="manual">入园须知</button>
+  </div>
+</header>
+<main>
+<section id="chart" aria-label="三园舆图">
+ <div id="ruler"><button id="index" title="浏览全部地点"><svg><use href="#list"/></svg>目录</button>
+ <div class="finder"><svg><use href="#find"/></svg><input id="search" placeholder="搜景名、G号或图55" autocapitalize="off" autocomplete="off" aria-label="检索景点、地物或总图编号" aria-controls="matches" aria-expanded="false"><kbd>/</kbd></div>
+ <span class="stretch"></span>
+ <button id="names" aria-pressed="true" title="隐藏或显示图注">图注</button>
+ <button id="layer" aria-pressed="false" title="切换林木图与建筑图"><svg><use href="#stack"/></svg><span>林木</span></button>
+ </div>
+ <div id="matches" hidden></div>
+ <div id="view" tabindex="0" aria-label="三园地图，可拖动、双击放大、使用滚轮或双指缩放">
+   <div id="surface"><img id="plan" draggable="false" alt="从游戏存档地表逐格测得的三园总图" src="底图/林木.jpg"><svg id="river" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg></div>
+   <div id="pins"></div>
+ </div>
+ <div id="compass" aria-label="上北下南">北<svg viewBox="0 0 22 45" aria-hidden="true"><path fill="#973e2c" d="M11 0 1 36l10-9z"/><path fill="#203d32" d="M11 0 21 36l-10-9z"/><path fill="none" stroke="#203d32" d="M11 30v13"/></svg></div>
+ <div id="zoom"><button id="plus" title="放大" aria-label="放大">＋</button><button id="minus" title="缩小" aria-label="缩小">−</button>
+ <button id="loc" title="回到选中位置" aria-label="回到选中位置"><svg><use href="#locate"/></svg></button>
+ <button id="home" title="全园" aria-label="全园"><svg><use href="#frame"/></svg></button></div>
+ <div id="bar"><div id="scale"><span></span><b></b></div><output id="coords">X　·　Z</output></div>
+ <div id="directions"></div>
+</section>
+<aside aria-label="地点说明">
+ <div id="turn"><button id="prev" aria-label="上一景" title="上一景"><svg class="reverse"><use href="#next"/></svg></button><button id="where" title="展开目录"></button><button id="nextBtn" aria-label="下一景" title="下一景"><svg><use href="#next"/></svg></button></div>
+ <article id="card"></article>
+</aside>
+</main>
+<dialog id="dialog"><div id="diatop"><h2 id="diatitle"></h2><button class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button></div><div id="content"></div></dialog>
+<dialog id="lightbox"><button class="dismiss" aria-label="关闭大图"><svg><use href="#close"/></svg></button><div id="light"></div></dialog>
+<dialog id="sphere" aria-labelledby="panName">
+ <canvas id="lens" tabindex="0" aria-label="拖动或按方向键转动视野，按加减号缩放，空格回正"></canvas>
+ <div id="panTitle"><span id="panId"></span><h2 id="panName"></h2><button id="panExit" aria-label="退出全景"><svg><use href="#close"/></svg></button></div>
+ <div id="panMessage" role="status"></div>
+ <div id="panFoot">
+  <output id="panBearing" aria-label="朝向"></output>
+  <div id="panButtons"><button id="panDec" aria-label="缩小全景">−</button><button id="panReset" aria-label="恢复到访朝向">回正</button><button id="panInc" aria-label="放大全景">＋</button></div>
+ </div>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>离线导览需要允许本地 JavaScript。也可直接查看随附的《游览坐标.csv》和《逐景资料定位.csv》。</noscript>
+<script src="舆图.js"></script><script src="around.js"></script><script src="atlas.js"></script>
+</body></html>

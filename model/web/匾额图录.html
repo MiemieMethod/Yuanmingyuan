@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>匾额图录 · 圆明三园</title>
+<style>
+:root{--ink:#1f3735;--tone:#82613c;--paper:#f6f1e6;--rule:#d4c9b4;--jade:#143e39;--rust:#933e2c;--serif:"Source Han Serif SC","Songti SC","SimSun",serif;--kai:KaiTi,STKaiti,var(--serif)}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#eee8da;font:14px/1.65 "Microsoft YaHei UI",sans-serif}button,a,input,select{color:inherit;font:inherit}button,a{cursor:pointer}a{text-decoration:none}a:hover{text-decoration:underline}button,select{border:1px solid var(--rule);background:transparent;border-radius:4px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c79f62;outline-offset:1px}button{padding:.46em .86em}button:hover{background:#ebdfc9}header{background:var(--jade);color:#fff8e6;padding:0 max(3vw,22px);display:flex;align-items:center;height:72px;gap:14px}header a{display:flex;align-items:center;gap:9px;padding:4px 0;color:#f6e9c8}header a::before{content:'‹';font:24px var(--kai)}.sign{margin-left:auto;background:#983e2b;border:1px solid #deb991;box-shadow:inset 0 0 0 2px #963d2b,inset 0 0 0 3px #e0bc8a;display:grid;place-content:center;text-align:center;width:38px;height:39px;color:#fff1ca;font:16px/1 var(--kai)}h1{font:500 25px/1.2 var(--serif);margin:0;letter-spacing:3px}header small{font-size:13px;color:#e4d3af;letter-spacing:.08em;margin-left:auto}main{max-width:1620px;display:grid;gap:clamp(18px,2vw,34px);grid-template-columns:minmax(0,1.7fr) minmax(325px,1fr);margin:auto;padding:24px 3vw}
+#sheet,#shelf{background:var(--paper);border:1px solid var(--rule);border-radius:6px}
+#shelf{order:2;display:flex;flex-direction:column;min-width:0;position:sticky;top:18px;height:calc(100dvh - 119px);min-height:460px;max-height:1150px;overflow:hidden}
+#sheet{order:1;align-self:start;min-width:0;overflow:hidden}
+section{padding:18px 24px}.split{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.spacer{flex:1}h2{font:500 clamp(25px,2.1vw,36px)/1.35 var(--kai);letter-spacing:2px;margin:0}.num{font:600 12px/1.6 Georgia,serif;letter-spacing:.1em;color:var(--rust);border:1px solid #cb9e7d;border-radius:2px;background:#f5ebda;padding:2px 7px}.top{padding:16px 23px}.top button{border-radius:50%;padding:0;height:36px;width:36px;color:var(--tone);font:23px/32px Georgia}
+figure{margin:0;background:#1e2e30;position:relative}figure img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}figure a{display:block}figcaption{position:absolute;bottom:12px;left:16px;color:#fffaeb;padding:3px 10px;background:#102824d6;border:1px solid #b2a4868f;font-size:12px;border-radius:3px;pointer-events:none}.board{display:flex;align-items:center;justify-content:center;padding:18px 12px;border-bottom:1px solid var(--rule);background:#e5dece;min-height:115px}.board img{object-fit:contain;max-height:116px;max-width:98%;height:auto;width:auto;filter:drop-shadow(0 4px 4px #41260e33)}
+.info{font-size:15px}.info p{margin:7px 0;overflow-wrap:anywhere}.info small,.muted,.foot{color:#6e6a5e;font-size:13px}.meta{display:flex;flex-wrap:wrap;gap:5px 13px;align-items:center;color:#664421}.meta b{font-weight:500;font-family:var(--serif);font-size:18px}.meta i{font-style:normal;color:#756951;font-size:13px}#warning{color:var(--rust);font-size:14px}#near{color:#19615c;text-decoration:underline;text-underline-offset:3px}.command{margin-top:16px;display:flex;gap:10px;align-items:center}.command button{background:var(--jade);color:#fff9e6;border-color:var(--jade);white-space:nowrap}.command button:hover{background:#21655c}.command input{flex:1;min-width:0;color:#344f48;font:13px Consolas,monospace;border:1px solid var(--rule);background:#ede7d9;border-radius:3px;padding:11px}
+.cols{padding:18px 18px 12px;border-bottom:1px solid var(--rule)}.cols h3{font:600 20px var(--serif);margin:0 0 11px}#counter{font-size:13px;color:var(--tone);margin-left:auto}.filter{display:flex;gap:8px}.filter input{min-width:0;flex:1;border:1px solid var(--rule);border-radius:4px;background:#fffdf7;padding:9px 12px}.filter select{min-width:93px;padding:0 4px;background:var(--paper)}.quick{padding-top:12px;display:flex;flex-wrap:wrap;gap:5px 7px}.quick button{padding:4px 10px;border-radius:20px;font-size:13px}.quick [aria-pressed=true]{background:var(--jade);border-color:var(--jade);color:var(--paper)}
+#list{grid-auto-rows:minmax(101px,max-content);min-height:0;overflow:auto;scrollbar-color:#c7b79e transparent;padding:13px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;align-content:start;overscroll-behavior:contain}.card{display:block;min-height:101px;overflow:hidden;padding:0 0 6px;min-width:0;border:1px solid #ded4bd;background:#f8f4e9}.card[aria-pressed=true]{border-color:var(--rust);box-shadow:0 0 0 1px var(--rust);background:#f2e1ca}.card span{display:flex;align-items:center;gap:8px;margin:7px 8px 1px;line-height:1.5;font-size:13px;text-align:left}.card em{color:var(--rust);font:12px Georgia}.card img{object-fit:contain;width:100%;height:62px;display:block;background:#e7e0d0;padding:9px}.card b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:500}.foot{padding:11px 18px 15px;border-top:1px solid var(--rule);font-size:12px}.empty{grid-column:1/-1;margin:20px auto;text-align:center}.empty p{margin:5px 0 15px}
+@media(max-width:1050px){main{padding:16px;gap:15px}.info{padding:14px 16px;font-size:14px}.cols{padding:14px 12px 10px}.top{padding:12px 15px}.top button{width:32px;height:32px}.command input{padding-inline:8px}.command button{padding:8px}}
+@media(max-width:800px){main{grid-template-columns:1fr;padding:12px;gap:14px}header{height:58px;gap:10px;padding-inline:16px}header small{display:none}h1{font-size:21px}.sign{height:34px;width:34px;font-size:14px}#shelf{position:static;height:auto;min-height:0;max-height:none}#list{grid-template-columns:repeat(3,minmax(0,1fr));max-height:68dvh}.board{padding:12px 9px;min-height:0}.board img{max-height:88px}.command{margin-top:10px}.meta{gap:3px 10px}.foot{font-size:12px}.top{gap:6px}.top h2{font-size:23px;letter-spacing:1px}.num{font-size:11px;padding-inline:5px}}
+@media(max-width:515px){#list{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px}.command{flex-wrap:wrap;gap:7px}.command input{font-size:12px;min-width:160px}.command button{font-size:13px}.top{padding:10px}figcaption{font-size:11px;bottom:8px;left:10px}header a{font-size:13px}.top h2{font-size:21px}.info{padding:12px 14px}}
+</style>
+</head>
+<body>
+<header><a id="return" href="三园漫游.html">返回三园漫游</a><span class="sign" aria-hidden="true">圓明<br>三園</span><h1>匾额图录</h1><small id="total"></small></header>
+<main>
+<article id="sheet">
+<div class="split top"><span class="num" id="number"></span><h2 id="title"></h2><span class="spacer"></span><button id="prev" aria-label="上一额" title="上一额（左方向键）">‹</button><button id="next" aria-label="下一额" title="下一额（右方向键）">›</button></div>
+<figure><a id="full" target="_blank" rel="noopener"><img id="picture" alt=""></a><figcaption>站位实景 · 模型渲染</figcaption></figure>
+<a class="board" id="zoom" target="_blank" rel="noopener"><img id="face" alt=""></a>
+<section class="info">
+<div class="meta"><b id="form"></b><i id="side"></i><i id="coord"></i><i id="maps"></i></div>
+<p id="note"></p><p id="warning"></p>
+<small>就近游览点　<a id="near"></a></small>
+<div class="command"><input id="code" aria-label="游戏传送命令" readonly><button id="copy">复制传送指令</button></div>
+</section>
+</article>
+<aside id="shelf">
+<div class="cols">
+<div class="split"><h3>检索额面</h3> <span id="counter" role="status"></span></div>
+<div class="filter"><input id="search" type="search" aria-label="搜索题名、站点或原签号" placeholder="题名、附近站点或原签号"><select id="style" aria-label="额面类型"><option value="">全部形制</option></select></div>
+<div class="quick"><button id="all">全录</button><button id="source">有专据</button><button id="local">本处附近</button><button id="clear">清空</button></div>
+</div>
+<div id="list" aria-label="检索结果"></div>
+<div class="foot">匾额自右向左读。藻园两方石额的字口据原照明暗转绘，其余以楷体拟排，未摹御笔。标有专据的条目仅限所引记载，设色和纹样仍有推演。图像取自游戏地图，可点开原大图。</div>
+</aside>
+</main>
+<script>
+const rows=__DATA__;
+const $=id=>document.getElementById(id),fmt=i=>String(i).padStart(3,"0"),byid=n=>rows.find(d=>d.no===n);
+const hashNo=()=>Number(location.hash.slice(1)),url=new URL(location.href),from=Number(url.searchParams.get("from")),loc=Number(url.searchParams.get("site")??from);
+let curr=byid(hashNo())||rows.find(d=>d.near===loc)||rows.find(d=>d.text==='圓明園'&&d.note.startsWith('资料'))||rows[0];
+let where=loc||curr.near,mode=loc?'local':'all',subset=[],slot=new Map;
+const isSource=d=>d.note.startsWith('资料'),pic=d=>'匾额/'+fmt(d.no)+'.webp',ink=d=>'匾额/'+fmt(d.no)+'.png';
+$('total').textContent='原版地图  ·  '+rows.length+' 幅';
+if(from>0)$('return').href='三园漫游.html#main-'+from;
+for(const name of new Set(rows.map(d=>d.form)))$('style').add(new Option(name,name));
+function select(d,center=true,go=false){
+ curr=d;
+ if(hashNo()!==d.no){try{history.replaceState(null,'','#'+fmt(d.no))}catch(e){location.hash=fmt(d.no)}}
+ $('number').textContent='额 '+fmt(d.no);
+ document.title=d.simple+' · 三园匾额图录';
+ $('title').textContent=d.text;
+ $('picture').src=$('full').href=pic(d);$('picture').alt=d.simple+'附近游戏站位所见';
+ $('face').src=$('zoom').href=ink(d);$('face').alt=d.text+'完整额面，自右向左读';
+ $('form').textContent=d.form;
+ $('side').textContent='面'+d.sideName;
+ $('coord').textContent='额心 '+d.p.join(' / ');
+ $('maps').textContent=d.tiles===1?'图号 '+d.first:'图号 '+d.first+'–'+(d.first+d.tiles-1);
+ $('note').textContent=d.note;
+ $('warning').textContent=d.remark;$('warning').hidden=!d.remark;
+ $('near').textContent=d.station+' ↗';$('near').href='三园漫游.html#main-'+d.near;
+ $('code').value=d.cmd;$('copy').textContent='复制传送指令';
+ for(const [k,b]of slot)b.setAttribute('aria-pressed',k===d.no);
+ let b=slot.get(d.no),box=$('list');
+ if(b&&center){const y=b.getBoundingClientRect().top-box.getBoundingClientRect().top;
+  if(y<0||y+b.offsetHeight>box.clientHeight)box.scrollTop+=y-(box.clientHeight-b.offsetHeight)/2;}
+ if(go)window.scrollTo({top:0,behavior:'instant'});
+}
+function fill(){
+ const query=$('search').value.trim().toLowerCase(),style=$('style').value;
+ const match=d=>!query||d.text.includes(query)||d.simple.includes(query)||d.station.includes(query)||d.note.includes(query)||fmt(d.no)===query||String(d.no)===query;
+ const filtered=rows.filter(d=>match(d)&&(!style||d.form===style));
+ subset=filtered.filter(d=>mode==='all'||mode==='source'&&isSource(d)||mode==='local'&&d.near===where);
+ if(!subset.length&&mode==='local'&&!query&&!style){mode='all';subset=filtered}
+ for(let k of ['all','source','local'])$(k).setAttribute('aria-pressed',k===mode);
+ $('counter').textContent=subset.length+' / '+rows.length+' 幅';
+ let frag=document.createDocumentFragment();slot=new Map;
+ for(const d of subset){
+  const b=document.createElement('button'),span=document.createElement('span'),num=document.createElement('em'),txt=document.createElement('b'),img=document.createElement('img');
+  img.src=ink(d);img.loading='lazy';img.alt='';img.width=200;img.height=62;
+  num.textContent=fmt(d.no);txt.textContent=d.simple;span.append(num,txt);b.append(img,span);b.className='card';b.title=d.simple+' · '+d.station+'附近';
+  b.setAttribute('aria-pressed',d.no===curr.no);
+  b.onclick=()=>select(d,false,true);frag.append(b);slot.set(d.no,b)
+ }
+ if(!subset.length){
+  const p=document.createElement('div'),c=document.createElement('button');p.className='empty';
+  p.append('没有符合条件的匾额。',document.createElement('p'));c.textContent='查看全部';c.onclick=reset;p.append(c);frag.append(p)
+ }
+ $('list').replaceChildren(frag);
+ $('list').scrollTop=0;
+ $('prev').disabled=$('next').disabled=subset.length<2;
+ if(subset.length)select(slot.has(curr.no)?curr:subset[0],true,false);
+}
+function reset(){mode='all';$('search').value='';$('style').value='';fill()}
+function step(dx){if(!subset.length)return;let i=subset.indexOf(curr);select(subset[(i+dx+subset.length)%subset.length])}
+$('clear').onclick=reset;
+for(const k of ['source','local','all'])$(k).onclick=()=>{mode=k;if(k==='local')where=curr.near;fill()};
+$('search').oninput=()=>fill();$('style').onchange=()=>fill();
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+document.addEventListener('keydown',ev=>{if(/INPUT|SELECT|TEXTAREA/.test(ev.target.tagName)||ev.altKey||ev.ctrlKey||ev.metaKey)return;
+ if(ev.key==='ArrowRight'||ev.key==='ArrowLeft'){ev.preventDefault();step(ev.key==='ArrowRight'?1:-1)}});
+$('copy').onclick=async()=>{
+ const cmd=$('code');try{await navigator.clipboard.writeText(cmd.value)}
+ catch(e){cmd.select();if(!document.execCommand('copy')){$('copy').textContent='请按 Ctrl+C';return}}
+ $('copy').textContent='已复制'
+};
+$('code').onclick=()=>$('code').select();
+window.addEventListener('hashchange',()=>{let t=byid(hashNo());if(t&&t!==curr){curr=t;reset()}});
+fill();
+</script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#193b34">
+<title>文源阁 · 四部藏书</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="文源阁/纸.css">
+</head>
+<body>
+<header>
+ <div class="frame head">
+  <a class="return" href="三园漫游.html#main-30">‹　回三园漫游</a>
+  <nav aria-label="文源阁"><a href="#shelf">入阁</a><a href="#book">读书影</a><a href="#measure">复尺</a><a href="#gallery">沿路看景</a></nav>
+  <button id="game">游戏指令　↗</button>
+ </div>
+</header>
+<main class="frame">
+ <div class="title">
+  <div><div class="pre">圆明园　·　藏书楼　/　咸丰末年</div>
+   <h1>文源阁<span>四部藏书</span></h1></div>
+  <p id="lead"></p>
+ </div>
+ <section id="shelf" aria-label="阁内与月台">
+  <article id="showpiece">
+   <div class="stageHead">
+    <div class="stageTabs" id="objects" aria-label="选器物"><button>书架</button><button>阅书案</button><button>铜鹿</button><button>铜鼎</button></div>
+    <div id="modelTag"></div>
+   </div>
+   <div id="studio">
+    <canvas aria-label="存档方块模型，可拖动旋转、滚轮缩放，也可用方向键旋转" id="view3d" tabindex="0"></canvas>
+    <div class="modelTools"><button id="zoomUp" title="放大" aria-label="放大">＋</button><button id="zoomDown" title="缩小" aria-label="缩小">−</button><button id="home" title="还原视角" aria-label="还原视角">↺</button></div>
+    <div id="dragTip">拖动旋转　·　滚轮缩放</div>
+    <span id="modelLabel"></span>
+   </div>
+   <div class="strip">
+    <div class="slide" id="motion"><button id="draw" class="solid">抽　函</button><input type="range" id="advance" value="0" min="0" max="100" aria-label="抽出书函的进度"><span id="slideReading"></span></div>
+    <div id="views" class="row" hidden></div>
+    <div class="row extras"><select aria-label="突出显示部位" id="groups"></select><button id="only">单看</button><button id="turn">转看</button></div>
+   </div>
+   <div id="describe"></div>
+  </article>
+  <aside id="catalog">
+   <div class="sectionHead"><h2 id="floorTitle">架位图</h2><span id="floorSum"></span></div>
+   <div id="levels" class="three"></div>
+   <div id="planShell"><svg id="plan" viewBox="0 0 520 312" role="group" aria-label="选一架，查看从登楼口到取书位的走法"></svg></div>
+   <div id="pathInfo"><span id="meters"></span><button id="walk">循路</button></div>
+   <div id="departments"></div>
+   <div class="selrow"><button id="prev" aria-label="上一架">‹</button><select id="which" aria-label="本层本部架位"></select><button id="next" aria-label="下一架">›</button>
+    <button class="solid" id="locate">到架前 ↗</button></div>
+   <p class="fine" id="evidence"></p>
+  </aside>
+ </section>
+ <section id="book" hidden aria-label="原书影与投影">
+  <article class="paper">
+   <div class="row paperHead" id="folio"><button>红封书签</button><button>印面与墨迹</button><button>手持图</button></div>
+   <div id="folioWindow"><canvas id="folioDraw" aria-label="史部书影与逐格描出的墨色"></canvas><span id="folioTag"></span></div>
+   <div id="mix" class="row"><span>书影</span><input id="inkMix" type="range" min="0" max="100" value="42" aria-label="书影与投影的分界"><span>方块投影</span><button id="local">看局部</button></div>
+   <div id="mapPages" hidden></div>
+  </article>
+  <aside class="reading">
+   <div class="pre">资料 571　/　文件第 129 页</div>
+   <h2 id="bookTitle"></h2><p id="bookInfo"></p>
+   <button id="toDesk" class="inset"><img alt="阅书案" src="文源阁/paper.webp"><span>到案前看　↗</span></button>
+   <p id="bookStats" class="fine"></p>
+   <div class="row"><button id="bookPage">读原页</button><button id="getMap" class="solid">领手持图 ↗</button></div>
+  </aside>
+ </section>
+ <section id="measure" hidden aria-label="核对历史图与尺度">
+  <article class="paper">
+   <div class="row paperHead" id="mode"><button>地盘校尺</button><button>室内同照</button><button>文献</button></div>
+   <div id="sheetBox"><canvas id="sheet" aria-label="原件与量线，可拖动或用方向键移动，滚轮缩放" tabindex="0"></canvas>
+    <div class="modelTools" id="zoomSheet"><button id="big" aria-label="放大原件">＋</button><button id="small" aria-label="缩小原件">−</button><button id="fit" aria-label="整页">↺</button></div>
+   </div>
+   <div class="row" id="underSheet"><button id="ruler">隐藏量线</button><button id="crop">只看阁身</button><span id="pageNo"></span></div>
+   <div class="row" id="compare" hidden><span>图42</span><input id="fade" type="range" min="0" max="100" value="50" aria-label="两本书中照片的重叠比例"><span>图178</span><button id="dots">示重合点</button></div>
+  </article>
+  <aside class="reading">
+   <div class="pre" id="sourceBook"></div><h2 id="sourceTitle"></h2><p id="sourceNote"></p>
+   <div id="measureData"></div><div id="sources"></div>
+  </aside>
+ </section>
+ <section id="gallery" hidden aria-label="游阁相册">
+  <article class="paper" id="album"><div id="scene"><button id="enlarge" title="放大此图"><img id="photo" alt="文源阁"><span>⤢</span></button></div>
+   <div class="row galleryFoot"><button id="backShot" aria-label="前一景">‹</button><div><h2 id="sceneTitle"></h2><p id="sceneText"></p></div><button id="foreShot" aria-label="后一景">›</button></div>
+  </article>
+  <aside class="reading" id="route">
+   <div class="pre">第 373 线　/　往返导览</div><h2>从碑亭登阁</h2>
+   <div id="bookmarks"></div>
+   <div id="plates"></div>
+   <div class="row"><button id="forw">上楼</button><button id="rev">下楼</button><button id="toLoc" class="solid">附近站位 ↗</button></div>
+   <p id="hint"></p><button id="walkCmd">取行路指令　↗</button>
+  </aside>
+ </section>
+ <footer><span>据 Java 版 1.20.1 存档回读　·　图中色泽与光影为离线预览</span><span id="footnote">资料页码自文件首页起算</span></footer>
+</main>
+<dialog id="command">
+ <form method="dialog"><button class="dismiss" aria-label="关闭">×</button></form>
+ <div class="pre">Minecraft Java 版 1.20.1</div><h2 id="cmdHead"></h2>
+ <p>在复原存档中打开聊天框，粘贴一行并回车。手持图各占一格，请先留好空位。</p>
+ <div id="list"></div><div id="copied" role="status"></div>
+</dialog>
+<dialog id="lightbox"><form method="dialog"><button class="dismiss" aria-label="关闭大图">×</button></form><img alt="文源阁大图" id="full"></dialog>
+<script src="文源阁/存档.js"></script>
+<script src="文源阁/光影.js"></script>
+<script src="文源阁/投影.js"></script>
+<script src="文源阁/阅书.js"></script>
+</body></html>

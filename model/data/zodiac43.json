@@ -1,0 +1,3431 @@
+{
+ "parent": 78,
+ "id": 788,
+ "unit": "每格50厘米。整数xyz为方块坐标，半数为格心或脚面。X向东，Z向南。",
+ "baseline": "R46/europe/deploy/zones/europe.py",
+ "sha256": "4af724fb21b918a1437808c0d53c51643bab8545031a496089453ffd06008deb",
+ "source": "资料200文件页13第十幅西面，8000×4746嵌图左上为原点，手点误差约5至15像素。资料164同幅翻印。资料3文件页97图48在池东斜列，非精密测绘。资料571图注仅录有据的七首，空值不补数。",
+ "projectionFit": {
+  "northSeat": {
+   "spacingPixel": [
+    183,
+    193,
+    190,
+    192,
+    220
+   ],
+   "xyRmsPx": 5.11,
+   "c": -0.01619
+  },
+  "southSeat": {
+   "spacingPixel": [
+    171,
+    189,
+    199,
+    199,
+    224
+   ],
+   "xyRmsPx": 3.35,
+   "c": -0.02598
+  },
+  "northPanel": {
+   "spacingPixel": [
+    165,
+    169,
+    202,
+    210,
+    242
+   ],
+   "xyRmsPx": 3.19,
+   "c": -0.04419
+  },
+  "southPanel": {
+   "spacingPixel": [
+    156,
+    180,
+    204,
+    221,
+    245
+   ],
+   "xyRmsPx": 3.97,
+   "c": -0.0474
+  }
+ },
+ "numbering": "西向正面自西往东看，图左为北，图右为南。由内向外北牛兔蛇羊鸡猪，南鼠虎龙马猴狗。地支编号从子起，交错取两列。内指近东西中轴的一侧。",
+ "clock": "资料6文件页104与570第152页作每时辰一兽，正午或午时共喷。资料5第258页记每小时。第十幅黑白本取马口独弧，填彩本202第10页另见北列水线。此处仅静态，非道咸报时实测。",
+ "material": "首部依铜器照片与版画。衣身用浅石分色表现，图不能确证逐体材质、整身铸法或原色。器名按可见程度区分，勿照文字套给十二件玉笏。",
+ "install": [
+  "方块版朝西。像首左右手性与水平量距依platePx，倾斜方向只作示意。yawToCenter是向现有中喷中心的平面游戏偏航角，非史测角。可用西南、西北为初稿再酌调。",
+  "neckPivot为颈底示意格心，蛇首含长颈，若只做头可保留蛇首下方y74的铜颈并上移一格安装。suggested为避免挤入两肩的保守近身包络，未知尺寸勿照抄为实测。",
+  "replaceOnly逐行是[x,y,z,实测旧状态,还原身体时应写的原料]，只对应当前版本，用前核对并按工程重新连接。禁止清整包围盒。standingBody列示承台上应保留的袖、杆与身体。最稳妥办法是让zodiac_head不放任何格而仍返回h，勿省略horse_water。",
+  "若渲染模型只做头，保留主体、下颔遮盖的肩袖和马口外全部水束。接点的缺口可纳入精模短段示意，勿移动喷泉。"
+ ],
+ "jet": {
+  "firstCell": [
+   3878,
+   74,
+   664
+  ],
+  "lastCell": [
+   3864,
+   74,
+   650
+  ],
+  "lockedCells": [
+   [
+    3878,
+    74,
+    664
+   ],
+   [
+    3877,
+    74,
+    663
+   ],
+   [
+    3876,
+    75,
+    662
+   ],
+   [
+    3875,
+    75,
+    661
+   ],
+   [
+    3874,
+    75,
+    661
+   ],
+   [
+    3874,
+    75,
+    660
+   ],
+   [
+    3873,
+    75,
+    660
+   ],
+   [
+    3873,
+    75,
+    659
+   ],
+   [
+    3872,
+    75,
+    659
+   ],
+   [
+    3872,
+    75,
+    658
+   ],
+   [
+    3871,
+    75,
+    658
+   ],
+   [
+    3871,
+    75,
+    657
+   ],
+   [
+    3870,
+    75,
+    657
+   ],
+   [
+    3870,
+    75,
+    656
+   ],
+   [
+    3869,
+    75,
+    656
+   ],
+   [
+    3869,
+    75,
+    655
+   ],
+   [
+    3868,
+    75,
+    655
+   ],
+   [
+    3868,
+    75,
+    654
+   ],
+   [
+    3867,
+    75,
+    654
+   ],
+   [
+    3867,
+    75,
+    653
+   ],
+   [
+    3866,
+    75,
+    653
+   ],
+   [
+    3866,
+    75,
+    652
+   ],
+   [
+    3865,
+    75,
+    652
+   ],
+   [
+    3865,
+    75,
+    651
+   ],
+   [
+    3865,
+    74,
+    651
+   ],
+   [
+    3864,
+    74,
+    651
+   ],
+   [
+    3864,
+    74,
+    650
+   ]
+  ],
+  "poolFlowerXZ": [
+   3863,
+   648
+  ]
+ },
+ "uniqueHeadCells": 106,
+ "slots": [
+  {
+   "name": "牛",
+   "branch": "丑",
+   "order": 2,
+   "row": "北",
+   "indexFromAxis": 1,
+   "platePx": {
+    "eye": [
+     3065,
+     2995
+    ],
+    "plinthCorner": [
+     3064,
+     3175
+    ],
+    "panel": [
+     3242,
+     3311
+    ]
+   },
+   "posture": "双角上翻，嘴右向。双腿一横一藏，身前袖高。",
+   "hand": "手内有向右下弯垂的双线，形如弯条，不定为拂尘或笏。",
+   "voxel": "略弯的石腕外挑半片，压住原悬空细端。",
+   "seat": [
+    3889,
+    71,
+    641
+   ],
+   "seatFootprint": [
+    [
+     3888,
+     71,
+     640
+    ],
+    [
+     3890,
+     71,
+     642
+    ]
+   ],
+   "seatTop": 72,
+   "frontPanel": [
+    3887,
+    70,
+    641
+   ],
+   "stepAtSameZ": [
+    3900,
+    81.0,
+    641
+   ],
+   "stepMinusSeatX": 11,
+   "stepMinusSeatTop": 9.0,
+   "headCore": [
+    3889,
+    74,
+    641
+   ],
+   "neckPivot": [
+    3889.5,
+    74,
+    641.5
+   ],
+   "muzzleCell": [
+    3888,
+    74,
+    641
+   ],
+   "towards": "西南",
+   "yawToCenter": 74.93,
+   "measuredCm": {
+    "height": 43.1,
+    "length": null,
+    "width": null
+   },
+   "lifeSizeBlocks": {
+    "height": 0.862,
+    "length": null
+   },
+   "suggested": {
+    "widthMax": 0.94,
+    "depthMax": 1.1,
+    "height": 0.862,
+    "neckY": 74.0,
+    "keepNeckTo": null
+   },
+   "refs": [
+    [
+     200,
+     13,
+     "第十幅西面"
+    ],
+    [
+     164,
+     0,
+     "独幅第十"
+    ],
+    [
+     571,
+     94,
+     "兽首图下注尺寸"
+    ],
+    [
+     152,
+     220,
+     "传世首照片"
+    ]
+   ],
+   "standingBody": [
+    [
+     3887,
+     73,
+     642,
+     "cut_sandstone_slab[type=top,waterlogged=false]"
+    ],
+    [
+     3888,
+     72,
+     640,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3888,
+     72,
+     641,
+     "quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3888,
+     72,
+     642,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3888,
+     73,
+     642,
+     "smooth_sandstone_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3889,
+     72,
+     640,
+     "quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3889,
+     72,
+     641,
+     "calcite"
+    ],
+    [
+     3889,
+     72,
+     642,
+     "quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3889,
+     73,
+     640,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3889,
+     73,
+     641,
+     "smooth_quartz"
+    ],
+    [
+     3889,
+     73,
+     642,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3890,
+     72,
+     640,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3890,
+     72,
+     641,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3890,
+     72,
+     642,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3890,
+     73,
+     641,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ]
+   ],
+   "replaceOnly": [
+    [
+     3888,
+     73,
+     641,
+     "waxed_exposed_cut_copper_slab[type=top,waterlogged=false]",
+     "cut_sandstone"
+    ],
+    [
+     3888,
+     74,
+     641,
+     "waxed_exposed_cut_copper_stairs[facing=east,half=top,shape=straight,waterlogged=false]",
+     "air"
+    ],
+    [
+     3889,
+     74,
+     640,
+     "mangrove_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ],
+    [
+     3889,
+     74,
+     641,
+     "waxed_exposed_copper",
+     "air"
+    ],
+    [
+     3889,
+     74,
+     642,
+     "mangrove_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ],
+    [
+     3889,
+     75,
+     640,
+     "waxed_exposed_cut_copper_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]",
+     "air"
+    ],
+    [
+     3889,
+     75,
+     641,
+     "waxed_exposed_cut_copper_slab[type=bottom,waterlogged=false]",
+     "air"
+    ],
+    [
+     3889,
+     75,
+     642,
+     "waxed_exposed_cut_copper_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+     "air"
+    ]
+   ]
+  },
+  {
+   "name": "兔",
+   "branch": "卯",
+   "order": 4,
+   "row": "北",
+   "indexFromAxis": 2,
+   "platePx": {
+    "eye": [
+     2872,
+     3016
+    ],
+    "plinthCorner": [
+     2881,
+     3205
+    ],
+    "panel": [
+     3077,
+     3352
+    ]
+   },
+   "posture": "双耳后展，内膝起，外腿盘坐。",
+   "hand": "胸前放射扇骨与弧边可辨为展开的扇，图不明扇面题材。",
+   "voxel": "中心扇把，前展开三格浅色薄扇。",
+   "seat": [
+    3886,
+    71,
+    638
+   ],
+   "seatFootprint": [
+    [
+     3885,
+     71,
+     637
+    ],
+    [
+     3887,
+     71,
+     639
+    ]
+   ],
+   "seatTop": 72,
+   "frontPanel": [
+    3884,
+    70,
+    638
+   ],
+   "stepAtSameZ": [
+    3899,
+    79.5,
+    638
+   ],
+   "stepMinusSeatX": 13,
+   "stepMinusSeatTop": 7.5,
+   "headCore": [
+    3886,
+    74,
+    638
+   ],
+   "neckPivot": [
+    3886.5,
+    74,
+    638.5
+   ],
+   "muzzleCell": [
+    3885,
+    74,
+    638
+   ],
+   "towards": "西南",
+   "yawToCenter": 66.5,
+   "measuredCm": {
+    "height": 45,
+    "length": 35,
+    "width": null
+   },
+   "lifeSizeBlocks": {
+    "height": 0.9,
+    "length": 0.7
+   },
+   "suggested": {
+    "widthMax": 0.94,
+    "depthMax": 1.1,
+    "height": 0.9,
+    "neckY": 74.0,
+    "keepNeckTo": null
+   },
+   "refs": [
+    [
+     200,
+     13,
+     "第十幅西面"
+    ],
+    [
+     164,
+     0,
+     "独幅第十"
+    ],
+    [
+     571,
+     375,
+     "兽首图下注尺寸"
+    ],
+    [
+     152,
+     220,
+     "传世首照片"
+    ]
+   ],
+   "standingBody": [
+    [
+     3884,
+     73,
+     637,
+     "birch_trapdoor[facing=north,half=top,open=false,powered=false,waterlogged=false]"
+    ],
+    [
+     3884,
+     73,
+     638,
+     "smooth_sandstone_stairs[facing=east,half=top,shape=straight,waterlogged=false]"
+    ],
+    [
+     3884,
+     73,
+     639,
+     "birch_trapdoor[facing=north,half=top,open=false,powered=false,waterlogged=false]"
+    ],
+    [
+     3885,
+     72,
+     637,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3885,
+     72,
+     638,
+     "quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3885,
+     72,
+     639,
+     "quartz_stairs[facing=east,half=bottom,shape=outer_left,waterlogged=false]"
+    ],
+    [
+     3885,
+     73,
+     637,
+     "smooth_sandstone_stairs[facing=south,half=top,shape=straight,waterlogged=false]"
+    ],
+    [
+     3885,
+     73,
+     638,
+     "stripped_birch_log[axis=y]"
+    ],
+    [
+     3885,
+     73,
+     639,
+     "smooth_sandstone_stairs[facing=north,half=top,shape=straight,waterlogged=false]"
+    ],
+    [
+     3886,
+     72,
+     637,
+     "quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3886,
+     72,
+     638,
+     "calcite"
+    ],
+    [
+     3886,
+     72,
+     639,
+     "quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3886,
+     73,
+     637,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3886,
+     73,
+     638,
+     "smooth_quartz"
+    ],
+    [
+     3886,
+     73,
+     639,
+     "smooth_quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3887,
+     72,
+     637,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3887,
+     72,
+     638,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3887,
+     72,
+     639,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3887,
+     73,
+     638,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ]
+   ],
+   "replaceOnly": [
+    [
+     3885,
+     74,
+     638,
+     "waxed_exposed_cut_copper_slab[type=bottom,waterlogged=false]",
+     "air"
+    ],
+    [
+     3886,
+     74,
+     637,
+     "polished_blackstone_button[face=wall,facing=north,powered=false]",
+     "air"
+    ],
+    [
+     3886,
+     74,
+     638,
+     "waxed_exposed_copper",
+     "air"
+    ],
+    [
+     3886,
+     74,
+     639,
+     "polished_blackstone_button[face=wall,facing=south,powered=false]",
+     "air"
+    ],
+    [
+     3887,
+     74,
+     637,
+     "mangrove_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ],
+    [
+     3887,
+     74,
+     638,
+     "waxed_exposed_cut_copper",
+     "air"
+    ],
+    [
+     3887,
+     74,
+     639,
+     "mangrove_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ],
+    [
+     3887,
+     75,
+     637,
+     "mangrove_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ],
+    [
+     3887,
+     75,
+     639,
+     "mangrove_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ],
+    [
+     3888,
+     75,
+     637,
+     "mangrove_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ],
+    [
+     3888,
+     75,
+     639,
+     "mangrove_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ]
+   ]
+  },
+  {
+   "name": "蛇",
+   "branch": "巳",
+   "order": 6,
+   "row": "北",
+   "indexFromAxis": 3,
+   "platePx": {
+    "eye": [
+     2688,
+     3013
+    ],
+    "plinthCorner": [
+     2688,
+     3236
+    ],
+    "panel": [
+     2908,
+     3391
+    ]
+   },
+   "posture": "长颈横纹，头向内，衣摆在前分为两股。",
+   "hand": "胸前两手藏在合起的大袖内，看不清持物。",
+   "voxel": "双袖上拱，内边收口略高，不在掌中填物。",
+   "seat": [
+    3883,
+    71,
+    635
+   ],
+   "seatFootprint": [
+    [
+     3882,
+     71,
+     634
+    ],
+    [
+     3884,
+     71,
+     636
+    ]
+   ],
+   "seatTop": 72,
+   "frontPanel": [
+    3881,
+    70,
+    635
+   ],
+   "stepAtSameZ": [
+    3897,
+    78.0,
+    635
+   ],
+   "stepMinusSeatX": 14,
+   "stepMinusSeatTop": 6.0,
+   "headCore": [
+    3883,
+    75,
+    635
+   ],
+   "neckPivot": [
+    3883.5,
+    74,
+    635.5
+   ],
+   "muzzleCell": [
+    3882,
+    75,
+    635
+   ],
+   "towards": "西南",
+   "yawToCenter": 56.98,
+   "measuredCm": {
+    "height": null,
+    "length": null,
+    "width": null
+   },
+   "lifeSizeBlocks": {
+    "height": null,
+    "length": null
+   },
+   "suggested": {
+    "widthMax": 0.94,
+    "depthMax": 1.1,
+    "height": null,
+    "neckY": 74.0,
+    "keepNeckTo": 75.0
+   },
+   "refs": [
+    [
+     200,
+     13,
+     "第十幅西面"
+    ],
+    [
+     164,
+     0,
+     "独幅第十"
+    ]
+   ],
+   "standingBody": [
+    [
+     3882,
+     72,
+     634,
+     "quartz_stairs[facing=east,half=bottom,shape=outer_right,waterlogged=false]"
+    ],
+    [
+     3882,
+     72,
+     635,
+     "quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3882,
+     72,
+     636,
+     "quartz_stairs[facing=east,half=bottom,shape=outer_left,waterlogged=false]"
+    ],
+    [
+     3882,
+     73,
+     634,
+     "smooth_quartz_slab[type=top,waterlogged=false]"
+    ],
+    [
+     3882,
+     73,
+     635,
+     "smooth_quartz"
+    ],
+    [
+     3882,
+     73,
+     636,
+     "smooth_quartz_slab[type=top,waterlogged=false]"
+    ],
+    [
+     3882,
+     74,
+     636,
+     "smooth_sandstone_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3883,
+     72,
+     634,
+     "quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3883,
+     72,
+     635,
+     "calcite"
+    ],
+    [
+     3883,
+     72,
+     636,
+     "quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3883,
+     73,
+     634,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3883,
+     73,
+     635,
+     "smooth_quartz"
+    ],
+    [
+     3883,
+     73,
+     636,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3884,
+     72,
+     634,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3884,
+     72,
+     635,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3884,
+     72,
+     636,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3884,
+     73,
+     635,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ]
+   ],
+   "replaceOnly": [
+    [
+     3882,
+     75,
+     635,
+     "waxed_weathered_cut_copper_slab[type=bottom,waterlogged=false]",
+     "air"
+    ],
+    [
+     3883,
+     74,
+     635,
+     "waxed_weathered_cut_copper",
+     "air"
+    ],
+    [
+     3883,
+     75,
+     634,
+     "polished_blackstone_button[face=wall,facing=north,powered=false]",
+     "air"
+    ],
+    [
+     3883,
+     75,
+     635,
+     "waxed_exposed_copper",
+     "air"
+    ],
+    [
+     3883,
+     75,
+     636,
+     "polished_blackstone_button[face=wall,facing=south,powered=false]",
+     "air"
+    ]
+   ]
+  },
+  {
+   "name": "羊",
+   "branch": "未",
+   "order": 8,
+   "row": "北",
+   "indexFromAxis": 4,
+   "platePx": {
+    "eye": [
+     2509,
+     3043
+    ],
+    "plinthCorner": [
+     2498,
+     3271
+    ],
+    "panel": [
+     2706,
+     3438
+    ]
+   },
+   "posture": "短耳，角向后，两手交叠，一膝高另一腿收。",
+   "hand": "细长物横过臂，外端略宽。画面有相交衣线，不定器名。",
+   "voxel": "袖侧浅色短梗，膝向用近似。",
+   "seat": [
+    3880,
+    71,
+    632
+   ],
+   "seatFootprint": [
+    [
+     3879,
+     71,
+     631
+    ],
+    [
+     3881,
+     71,
+     633
+    ]
+   ],
+   "seatTop": 72,
+   "frontPanel": [
+    3878,
+    70,
+    632
+   ],
+   "stepAtSameZ": [
+    3894,
+    76.5,
+    632
+   ],
+   "stepMinusSeatX": 14,
+   "stepMinusSeatTop": 4.5,
+   "headCore": [
+    3880,
+    74,
+    632
+   ],
+   "neckPivot": [
+    3880.5,
+    74,
+    632.5
+   ],
+   "muzzleCell": [
+    3879,
+    74,
+    632
+   ],
+   "towards": "西南",
+   "yawToCenter": 46.74,
+   "measuredCm": {
+    "height": null,
+    "length": null,
+    "width": null
+   },
+   "lifeSizeBlocks": {
+    "height": null,
+    "length": null
+   },
+   "suggested": {
+    "widthMax": 0.94,
+    "depthMax": 1.1,
+    "height": null,
+    "neckY": 74.0,
+    "keepNeckTo": null
+   },
+   "refs": [
+    [
+     200,
+     13,
+     "第十幅西面"
+    ],
+    [
+     164,
+     0,
+     "独幅第十"
+    ]
+   ],
+   "standingBody": [
+    [
+     3879,
+     72,
+     631,
+     "quartz_stairs[facing=east,half=bottom,shape=outer_right,waterlogged=false]"
+    ],
+    [
+     3879,
+     72,
+     632,
+     "quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3879,
+     72,
+     633,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3879,
+     73,
+     631,
+     "birch_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+    ],
+    [
+     3879,
+     73,
+     633,
+     "cut_sandstone_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3880,
+     72,
+     631,
+     "quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3880,
+     72,
+     632,
+     "calcite"
+    ],
+    [
+     3880,
+     72,
+     633,
+     "quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3880,
+     73,
+     631,
+     "smooth_quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3880,
+     73,
+     632,
+     "smooth_quartz"
+    ],
+    [
+     3880,
+     73,
+     633,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3881,
+     72,
+     631,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3881,
+     72,
+     632,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3881,
+     72,
+     633,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3881,
+     73,
+     632,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ]
+   ],
+   "replaceOnly": [
+    [
+     3879,
+     73,
+     632,
+     "sandstone_wall[east=low,north=none,south=none,up=true,waterlogged=false,west=none]",
+     "cut_sandstone"
+    ],
+    [
+     3879,
+     74,
+     632,
+     "waxed_exposed_cut_copper_stairs[facing=east,half=top,shape=straight,waterlogged=false]",
+     "air"
+    ],
+    [
+     3880,
+     74,
+     631,
+     "polished_blackstone_button[face=wall,facing=north,powered=false]",
+     "air"
+    ],
+    [
+     3880,
+     74,
+     632,
+     "waxed_exposed_copper",
+     "air"
+    ],
+    [
+     3880,
+     74,
+     633,
+     "polished_blackstone_button[face=wall,facing=south,powered=false]",
+     "air"
+    ],
+    [
+     3881,
+     74,
+     631,
+     "waxed_weathered_cut_copper_stairs[facing=south,half=top,shape=straight,waterlogged=false]",
+     "air"
+    ],
+    [
+     3881,
+     74,
+     632,
+     "waxed_weathered_copper",
+     "air"
+    ],
+    [
+     3881,
+     74,
+     633,
+     "waxed_weathered_cut_copper_stairs[facing=north,half=top,shape=straight,waterlogged=false]",
+     "air"
+    ],
+    [
+     3881,
+     75,
+     631,
+     "dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=false]",
+     "air"
+    ],
+    [
+     3881,
+     75,
+     633,
+     "dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=false]",
+     "air"
+    ],
+    [
+     3882,
+     75,
+     631,
+     "dark_oak_fence[east=false,north=false,south=false,waterlogged=false,west=true]",
+     "air"
+    ],
+    [
+     3882,
+     75,
+     633,
+     "dark_oak_fence[east=false,north=false,south=false,waterlogged=false,west=true]",
+     "air"
+    ]
+   ]
+  },
+  {
+   "name": "鸡",
+   "branch": "酉",
+   "order": 10,
+   "row": "北",
+   "indexFromAxis": 5,
+   "platePx": {
+    "eye": [
+     2297,
+     3074
+    ],
+    "plinthCorner": [
+     2306,
+     3312
+    ],
+    "panel": [
+     2496,
+     3494
+    ]
+   },
+   "posture": "冠、尖喙及颈圈，下身侧坐，内膝高。",
+   "hand": "握侧露一段短圆端，另一手垂在屈膝旁。",
+   "voxel": "外手明色短片，内袖沿膝落。",
+   "seat": [
+    3877,
+    71,
+    629
+   ],
+   "seatFootprint": [
+    [
+     3876,
+     71,
+     628
+    ],
+    [
+     3878,
+     71,
+     630
+    ]
+   ],
+   "seatTop": 72,
+   "frontPanel": [
+    3875,
+    70,
+    629
+   ],
+   "stepAtSameZ": [
+    3893,
+    75.0,
+    629
+   ],
+   "stepMinusSeatX": 16,
+   "stepMinusSeatTop": 3.0,
+   "headCore": [
+    3877,
+    74,
+    629
+   ],
+   "neckPivot": [
+    3877.5,
+    74,
+    629.5
+   ],
+   "muzzleCell": [
+    3876,
+    74,
+    629
+   ],
+   "towards": "西南",
+   "yawToCenter": 36.38,
+   "measuredCm": {
+    "height": null,
+    "length": null,
+    "width": null
+   },
+   "lifeSizeBlocks": {
+    "height": null,
+    "length": null
+   },
+   "suggested": {
+    "widthMax": 0.94,
+    "depthMax": 1.1,
+    "height": null,
+    "neckY": 74.0,
+    "keepNeckTo": null
+   },
+   "refs": [
+    [
+     200,
+     13,
+     "第十幅西面"
+    ],
+    [
+     164,
+     0,
+     "独幅第十"
+    ]
+   ],
+   "standingBody": [
+    [
+     3876,
+     72,
+     628,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3876,
+     72,
+     629,
+     "quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3876,
+     72,
+     630,
+     "quartz_stairs[facing=east,half=bottom,shape=outer_left,waterlogged=false]"
+    ],
+    [
+     3876,
+     73,
+     628,
+     "smooth_sandstone_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3876,
+     73,
+     630,
+     "quartz_stairs[facing=east,half=bottom,shape=outer_left,waterlogged=false]"
+    ],
+    [
+     3877,
+     72,
+     628,
+     "quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3877,
+     72,
+     629,
+     "calcite"
+    ],
+    [
+     3877,
+     72,
+     630,
+     "quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3877,
+     73,
+     628,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3877,
+     73,
+     629,
+     "smooth_quartz"
+    ],
+    [
+     3877,
+     73,
+     630,
+     "smooth_quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3878,
+     72,
+     628,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3878,
+     72,
+     629,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3878,
+     72,
+     630,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3878,
+     73,
+     629,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ]
+   ],
+   "replaceOnly": [
+    [
+     3876,
+     73,
+     629,
+     "mangrove_fence[east=true,north=false,south=false,waterlogged=false,west=false]",
+     "cut_sandstone"
+    ],
+    [
+     3876,
+     74,
+     629,
+     "cut_sandstone_slab[type=top,waterlogged=false]",
+     "air"
+    ],
+    [
+     3877,
+     74,
+     628,
+     "polished_blackstone_button[face=wall,facing=north,powered=false]",
+     "air"
+    ],
+    [
+     3877,
+     74,
+     629,
+     "waxed_weathered_copper",
+     "air"
+    ],
+    [
+     3877,
+     74,
+     630,
+     "polished_blackstone_button[face=wall,facing=south,powered=false]",
+     "air"
+    ],
+    [
+     3877,
+     75,
+     629,
+     "red_nether_brick_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+     "air"
+    ]
+   ]
+  },
+  {
+   "name": "猪",
+   "branch": "亥",
+   "order": 12,
+   "row": "北",
+   "indexFromAxis": 6,
+   "platePx": {
+    "eye": [
+     2111,
+     3113
+    ],
+    "plinthCorner": [
+     2086,
+     3353
+    ],
+    "panel": [
+     2254,
+     3548
+    ]
+   },
+   "posture": "垂耳长吻，外膝支起。",
+   "hand": "可辨弯弧、弦状直线与交叉斜长物，似弓矢。器名与长物端部材质未确。",
+   "voxel": "侧立长梗配薄木折片，弧弦仅示轮廓。",
+   "seat": [
+    3874,
+    71,
+    626
+   ],
+   "seatFootprint": [
+    [
+     3873,
+     71,
+     625
+    ],
+    [
+     3875,
+     71,
+     627
+    ]
+   ],
+   "seatTop": 72,
+   "frontPanel": [
+    3872,
+    70,
+    626
+   ],
+   "stepAtSameZ": [
+    3893,
+    75.0,
+    626
+   ],
+   "stepMinusSeatX": 19,
+   "stepMinusSeatTop": 3.0,
+   "headCore": [
+    3874,
+    74,
+    626
+   ],
+   "neckPivot": [
+    3874.5,
+    74,
+    626.5
+   ],
+   "muzzleCell": [
+    3873,
+    74,
+    626
+   ],
+   "towards": "西南",
+   "yawToCenter": 26.57,
+   "measuredCm": {
+    "height": 33,
+    "length": null,
+    "width": null
+   },
+   "lifeSizeBlocks": {
+    "height": 0.66,
+    "length": null
+   },
+   "suggested": {
+    "widthMax": 0.94,
+    "depthMax": 1.1,
+    "height": 0.66,
+    "neckY": 74.0,
+    "keepNeckTo": null
+   },
+   "refs": [
+    [
+     200,
+     13,
+     "第十幅西面"
+    ],
+    [
+     164,
+     0,
+     "独幅第十"
+    ],
+    [
+     571,
+     94,
+     "兽首图下注尺寸"
+    ],
+    [
+     152,
+     220,
+     "传世首照片"
+    ]
+   ],
+   "standingBody": [
+    [
+     3873,
+     72,
+     625,
+     "quartz_stairs[facing=east,half=bottom,shape=outer_right,waterlogged=false]"
+    ],
+    [
+     3873,
+     72,
+     626,
+     "quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3873,
+     72,
+     627,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3873,
+     73,
+     625,
+     "birch_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+    ],
+    [
+     3873,
+     73,
+     627,
+     "oak_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]"
+    ],
+    [
+     3873,
+     74,
+     625,
+     "birch_fence[east=false,north=false,south=true,waterlogged=false,west=false]"
+    ],
+    [
+     3873,
+     75,
+     625,
+     "birch_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+    ],
+    [
+     3874,
+     72,
+     625,
+     "quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3874,
+     72,
+     626,
+     "calcite"
+    ],
+    [
+     3874,
+     72,
+     627,
+     "quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3874,
+     73,
+     625,
+     "smooth_quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3874,
+     73,
+     626,
+     "smooth_quartz"
+    ],
+    [
+     3874,
+     73,
+     627,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3875,
+     72,
+     625,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3875,
+     72,
+     626,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3875,
+     72,
+     627,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3875,
+     73,
+     626,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ]
+   ],
+   "replaceOnly": [
+    [
+     3872,
+     74,
+     626,
+     "mangrove_button[face=wall,facing=west,powered=false]",
+     "air"
+    ],
+    [
+     3873,
+     73,
+     626,
+     "waxed_cut_copper_slab[type=top,waterlogged=false]",
+     "cut_sandstone"
+    ],
+    [
+     3873,
+     74,
+     626,
+     "waxed_cut_copper",
+     "air"
+    ],
+    [
+     3874,
+     74,
+     625,
+     "dark_oak_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ],
+    [
+     3874,
+     74,
+     626,
+     "waxed_exposed_copper",
+     "air"
+    ],
+    [
+     3874,
+     74,
+     627,
+     "dark_oak_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ]
+   ]
+  },
+  {
+   "name": "鼠",
+   "branch": "子",
+   "order": 1,
+   "row": "南",
+   "indexFromAxis": 1,
+   "platePx": {
+    "eye": [
+     4914,
+     3003
+    ],
+    "plinthCorner": [
+     4922,
+     3167
+    ],
+    "panel": [
+     4749,
+     3297
+    ]
+   },
+   "posture": "圆耳，内膝高，足收于袍下。",
+   "hand": "双手间斜置窄板，不能由图断为玉笏。",
+   "voxel": "内侧阶形窄板向上，外袖抱膝。",
+   "seat": [
+    3889,
+    71,
+    655
+   ],
+   "seatFootprint": [
+    [
+     3888,
+     71,
+     654
+    ],
+    [
+     3890,
+     71,
+     656
+    ]
+   ],
+   "seatTop": 72,
+   "frontPanel": [
+    3887,
+    70,
+    655
+   ],
+   "stepAtSameZ": [
+    3900,
+    81.0,
+    655
+   ],
+   "stepMinusSeatX": 11,
+   "stepMinusSeatTop": 9.0,
+   "headCore": [
+    3889,
+    74,
+    655
+   ],
+   "neckPivot": [
+    3889.5,
+    74,
+    655.5
+   ],
+   "muzzleCell": [
+    3888,
+    74,
+    655
+   ],
+   "towards": "西北",
+   "yawToCenter": 105.07,
+   "measuredCm": {
+    "height": 30,
+    "length": 40,
+    "width": null
+   },
+   "lifeSizeBlocks": {
+    "height": 0.6,
+    "length": 0.8
+   },
+   "suggested": {
+    "widthMax": 0.94,
+    "depthMax": 1.1,
+    "height": 0.6,
+    "neckY": 74.0,
+    "keepNeckTo": null
+   },
+   "refs": [
+    [
+     200,
+     13,
+     "第十幅西面"
+    ],
+    [
+     164,
+     0,
+     "独幅第十"
+    ],
+    [
+     571,
+     375,
+     "兽首图下注尺寸"
+    ],
+    [
+     152,
+     220,
+     "传世首照片"
+    ]
+   ],
+   "standingBody": [
+    [
+     3888,
+     72,
+     654,
+     "quartz_stairs[facing=east,half=bottom,shape=outer_right,waterlogged=false]"
+    ],
+    [
+     3888,
+     72,
+     655,
+     "quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3888,
+     72,
+     656,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3888,
+     73,
+     654,
+     "smooth_sandstone_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3888,
+     73,
+     655,
+     "cut_sandstone"
+    ],
+    [
+     3888,
+     73,
+     656,
+     "quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3889,
+     72,
+     654,
+     "quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3889,
+     72,
+     655,
+     "calcite"
+    ],
+    [
+     3889,
+     72,
+     656,
+     "quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3889,
+     73,
+     654,
+     "smooth_quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3889,
+     73,
+     655,
+     "smooth_quartz"
+    ],
+    [
+     3889,
+     73,
+     656,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3890,
+     72,
+     654,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3890,
+     72,
+     655,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3890,
+     72,
+     656,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3890,
+     73,
+     655,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ]
+   ],
+   "replaceOnly": [
+    [
+     3888,
+     74,
+     655,
+     "waxed_cut_copper_slab[type=top,waterlogged=false]",
+     "air"
+    ],
+    [
+     3889,
+     74,
+     654,
+     "polished_blackstone_button[face=wall,facing=north,powered=false]",
+     "air"
+    ],
+    [
+     3889,
+     74,
+     655,
+     "waxed_exposed_copper",
+     "air"
+    ],
+    [
+     3889,
+     74,
+     656,
+     "polished_blackstone_button[face=wall,facing=south,powered=false]",
+     "air"
+    ],
+    [
+     3890,
+     74,
+     654,
+     "waxed_exposed_cut_copper_stairs[facing=south,half=top,shape=straight,waterlogged=false]",
+     "air"
+    ],
+    [
+     3890,
+     74,
+     655,
+     "waxed_exposed_cut_copper_slab[type=top,waterlogged=false]",
+     "air"
+    ],
+    [
+     3890,
+     74,
+     656,
+     "waxed_exposed_cut_copper_stairs[facing=north,half=top,shape=straight,waterlogged=false]",
+     "air"
+    ],
+    [
+     3890,
+     75,
+     654,
+     "waxed_exposed_cut_copper_slab[type=bottom,waterlogged=false]",
+     "air"
+    ],
+    [
+     3890,
+     75,
+     656,
+     "waxed_exposed_cut_copper_slab[type=bottom,waterlogged=false]",
+     "air"
+    ]
+   ]
+  },
+  {
+   "name": "虎",
+   "branch": "寅",
+   "order": 3,
+   "row": "南",
+   "indexFromAxis": 2,
+   "platePx": {
+    "eye": [
+     5082,
+     3014
+    ],
+    "plinthCorner": [
+     5093,
+     3203
+    ],
+    "panel": [
+     4905,
+     3344
+    ]
+   },
+   "posture": "圆耳，抬外膝，外手搭膝，另一腿横放。",
+   "hand": "低手近膝横有短条，未辨与衣边的分界。",
+   "voxel": "一高一低的石腕，低处留窄片。",
+   "seat": [
+    3886,
+    71,
+    658
+   ],
+   "seatFootprint": [
+    [
+     3885,
+     71,
+     657
+    ],
+    [
+     3887,
+     71,
+     659
+    ]
+   ],
+   "seatTop": 72,
+   "frontPanel": [
+    3884,
+    70,
+    658
+   ],
+   "stepAtSameZ": [
+    3899,
+    79.5,
+    658
+   ],
+   "stepMinusSeatX": 13,
+   "stepMinusSeatTop": 7.5,
+   "headCore": [
+    3886,
+    74,
+    658
+   ],
+   "neckPivot": [
+    3886.5,
+    74,
+    658.5
+   ],
+   "muzzleCell": [
+    3885,
+    74,
+    658
+   ],
+   "towards": "西北",
+   "yawToCenter": 113.5,
+   "measuredCm": {
+    "height": 31.9,
+    "length": null,
+    "width": null
+   },
+   "lifeSizeBlocks": {
+    "height": 0.638,
+    "length": null
+   },
+   "suggested": {
+    "widthMax": 0.94,
+    "depthMax": 1.1,
+    "height": 0.638,
+    "neckY": 74.0,
+    "keepNeckTo": null
+   },
+   "refs": [
+    [
+     200,
+     13,
+     "第十幅西面"
+    ],
+    [
+     164,
+     0,
+     "独幅第十"
+    ],
+    [
+     571,
+     94,
+     "兽首图下注尺寸"
+    ],
+    [
+     152,
+     220,
+     "传世首照片"
+    ]
+   ],
+   "standingBody": [
+    [
+     3885,
+     72,
+     657,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3885,
+     72,
+     658,
+     "quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3885,
+     72,
+     659,
+     "calcite"
+    ],
+    [
+     3885,
+     73,
+     657,
+     "cut_sandstone_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3885,
+     73,
+     659,
+     "diorite_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]"
+    ],
+    [
+     3886,
+     72,
+     657,
+     "quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3886,
+     72,
+     658,
+     "calcite"
+    ],
+    [
+     3886,
+     72,
+     659,
+     "quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3886,
+     73,
+     657,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3886,
+     73,
+     658,
+     "smooth_quartz"
+    ],
+    [
+     3886,
+     73,
+     659,
+     "smooth_quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3887,
+     72,
+     657,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3887,
+     72,
+     658,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3887,
+     72,
+     659,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3887,
+     73,
+     658,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ]
+   ],
+   "replaceOnly": [
+    [
+     3885,
+     73,
+     658,
+     "waxed_weathered_cut_copper_slab[type=top,waterlogged=false]",
+     "cut_sandstone"
+    ],
+    [
+     3885,
+     74,
+     658,
+     "waxed_cut_copper_stairs[facing=east,half=top,shape=straight,waterlogged=false]",
+     "air"
+    ],
+    [
+     3886,
+     74,
+     657,
+     "polished_blackstone_button[face=wall,facing=north,powered=false]",
+     "air"
+    ],
+    [
+     3886,
+     74,
+     658,
+     "waxed_exposed_copper",
+     "air"
+    ],
+    [
+     3886,
+     74,
+     659,
+     "polished_blackstone_button[face=wall,facing=south,powered=false]",
+     "air"
+    ],
+    [
+     3887,
+     74,
+     657,
+     "waxed_weathered_cut_copper_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]",
+     "air"
+    ],
+    [
+     3887,
+     74,
+     658,
+     "waxed_weathered_copper",
+     "air"
+    ],
+    [
+     3887,
+     74,
+     659,
+     "waxed_weathered_cut_copper_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]",
+     "air"
+    ],
+    [
+     3887,
+     75,
+     657,
+     "dark_oak_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]",
+     "air"
+    ],
+    [
+     3887,
+     75,
+     659,
+     "dark_oak_trapdoor[facing=north,half=bottom,open=false,powered=false,waterlogged=false]",
+     "air"
+    ]
+   ]
+  },
+  {
+   "name": "龙",
+   "branch": "辰",
+   "order": 5,
+   "row": "南",
+   "indexFromAxis": 3,
+   "platePx": {
+    "eye": [
+     5240,
+     3025
+    ],
+    "plinthCorner": [
+     5282,
+     3238
+    ],
+    "panel": [
+     5085,
+     3381
+    ]
+   },
+   "posture": "分枝双角和下须。内膝高，肩披，外手下撑。",
+   "hand": "内拳有一圆端，可能只是手部，未辨具体器物。",
+   "voxel": "内拳石节、外手撑地。",
+   "seat": [
+    3883,
+    71,
+    661
+   ],
+   "seatFootprint": [
+    [
+     3882,
+     71,
+     660
+    ],
+    [
+     3884,
+     71,
+     662
+    ]
+   ],
+   "seatTop": 72,
+   "frontPanel": [
+    3881,
+    70,
+    661
+   ],
+   "stepAtSameZ": [
+    3897,
+    78.0,
+    661
+   ],
+   "stepMinusSeatX": 14,
+   "stepMinusSeatTop": 6.0,
+   "headCore": [
+    3883,
+    74,
+    661
+   ],
+   "neckPivot": [
+    3883.5,
+    74,
+    661.5
+   ],
+   "muzzleCell": [
+    3882,
+    74,
+    661
+   ],
+   "towards": "西北",
+   "yawToCenter": 123.02,
+   "measuredCm": {
+    "height": null,
+    "length": null,
+    "width": null
+   },
+   "lifeSizeBlocks": {
+    "height": null,
+    "length": null
+   },
+   "suggested": {
+    "widthMax": 0.94,
+    "depthMax": 1.1,
+    "height": null,
+    "neckY": 74.0,
+    "keepNeckTo": null
+   },
+   "refs": [
+    [
+     200,
+     13,
+     "第十幅西面"
+    ],
+    [
+     164,
+     0,
+     "独幅第十"
+    ]
+   ],
+   "standingBody": [
+    [
+     3882,
+     72,
+     660,
+     "quartz_stairs[facing=east,half=bottom,shape=outer_right,waterlogged=false]"
+    ],
+    [
+     3882,
+     72,
+     661,
+     "quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3882,
+     72,
+     662,
+     "diorite_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]"
+    ],
+    [
+     3882,
+     73,
+     660,
+     "sandstone_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=none]"
+    ],
+    [
+     3882,
+     73,
+     662,
+     "smooth_quartz_stairs[facing=east,half=top,shape=straight,waterlogged=false]"
+    ],
+    [
+     3883,
+     72,
+     660,
+     "quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3883,
+     72,
+     661,
+     "calcite"
+    ],
+    [
+     3883,
+     72,
+     662,
+     "quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3883,
+     73,
+     660,
+     "smooth_quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3883,
+     73,
+     661,
+     "smooth_quartz"
+    ],
+    [
+     3883,
+     73,
+     662,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3884,
+     72,
+     660,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3884,
+     72,
+     661,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3884,
+     72,
+     662,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3884,
+     73,
+     661,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ]
+   ],
+   "replaceOnly": [
+    [
+     3882,
+     73,
+     661,
+     "dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=false]",
+     "cut_sandstone"
+    ],
+    [
+     3882,
+     74,
+     661,
+     "waxed_exposed_cut_copper_stairs[facing=east,half=top,shape=straight,waterlogged=false]",
+     "air"
+    ],
+    [
+     3883,
+     74,
+     660,
+     "polished_blackstone_button[face=wall,facing=north,powered=false]",
+     "air"
+    ],
+    [
+     3883,
+     74,
+     661,
+     "waxed_exposed_copper",
+     "air"
+    ],
+    [
+     3883,
+     74,
+     662,
+     "polished_blackstone_button[face=wall,facing=south,powered=false]",
+     "air"
+    ],
+    [
+     3884,
+     74,
+     661,
+     "waxed_weathered_copper",
+     "air"
+    ],
+    [
+     3884,
+     75,
+     660,
+     "dark_oak_fence[east=false,north=false,south=true,waterlogged=false,west=false]",
+     "air"
+    ],
+    [
+     3884,
+     75,
+     661,
+     "dark_oak_fence[east=false,north=true,south=true,waterlogged=false,west=false]",
+     "air"
+    ],
+    [
+     3884,
+     75,
+     662,
+     "dark_oak_fence[east=false,north=true,south=false,waterlogged=false,west=false]",
+     "air"
+    ],
+    [
+     3884,
+     76,
+     660,
+     "dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=false]",
+     "air"
+    ],
+    [
+     3884,
+     76,
+     662,
+     "dark_oak_fence[east=true,north=false,south=false,waterlogged=false,west=false]",
+     "air"
+    ],
+    [
+     3885,
+     76,
+     660,
+     "dark_oak_fence[east=false,north=false,south=false,waterlogged=false,west=true]",
+     "air"
+    ],
+    [
+     3885,
+     76,
+     662,
+     "dark_oak_fence[east=false,north=false,south=false,waterlogged=false,west=true]",
+     "air"
+    ]
+   ]
+  },
+  {
+   "name": "马",
+   "branch": "午",
+   "order": 7,
+   "row": "南",
+   "indexFromAxis": 4,
+   "platePx": {
+    "eye": [
+     5431,
+     3033
+    ],
+    "plinthCorner": [
+     5481,
+     3274
+    ],
+    "panel": [
+     5289,
+     3427
+    ]
+   },
+   "posture": "鬃向后，内膝高，外手低，口部有独立弧水。",
+   "hand": "内手斜握一短物，一端扁宽，不能定用途。",
+   "voxel": "保留低袖与内侧短梗，鬃后有两格外伸。",
+   "seat": [
+    3880,
+    71,
+    664
+   ],
+   "seatFootprint": [
+    [
+     3879,
+     71,
+     663
+    ],
+    [
+     3881,
+     71,
+     665
+    ]
+   ],
+   "seatTop": 72,
+   "frontPanel": [
+    3878,
+    70,
+    664
+   ],
+   "stepAtSameZ": [
+    3894,
+    76.5,
+    664
+   ],
+   "stepMinusSeatX": 14,
+   "stepMinusSeatTop": 4.5,
+   "headCore": [
+    3880,
+    74,
+    664
+   ],
+   "neckPivot": [
+    3880.5,
+    74,
+    664.5
+   ],
+   "muzzleCell": [
+    3879,
+    74,
+    664
+   ],
+   "towards": "西北",
+   "yawToCenter": 133.26,
+   "measuredCm": {
+    "height": 39.3,
+    "length": 40.7,
+    "width": null
+   },
+   "lifeSizeBlocks": {
+    "height": 0.786,
+    "length": 0.814
+   },
+   "suggested": {
+    "widthMax": 0.94,
+    "depthMax": 1.1,
+    "height": 0.786,
+    "neckY": 74.0,
+    "keepNeckTo": null
+   },
+   "refs": [
+    [
+     200,
+     13,
+     "第十幅西面"
+    ],
+    [
+     164,
+     0,
+     "独幅第十"
+    ],
+    [
+     571,
+     155,
+     "兽首图下注尺寸"
+    ],
+    [
+     152,
+     220,
+     "传世首照片"
+    ]
+   ],
+   "standingBody": [
+    [
+     3879,
+     72,
+     663,
+     "quartz_stairs[facing=east,half=bottom,shape=outer_right,waterlogged=false]"
+    ],
+    [
+     3879,
+     72,
+     664,
+     "quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3879,
+     72,
+     665,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3879,
+     73,
+     663,
+     "birch_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+    ],
+    [
+     3879,
+     73,
+     665,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3880,
+     72,
+     663,
+     "quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3880,
+     72,
+     664,
+     "calcite"
+    ],
+    [
+     3880,
+     72,
+     665,
+     "quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3880,
+     73,
+     663,
+     "smooth_quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3880,
+     73,
+     664,
+     "smooth_quartz"
+    ],
+    [
+     3880,
+     73,
+     665,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3881,
+     72,
+     663,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3881,
+     72,
+     664,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3881,
+     72,
+     665,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ]
+   ],
+   "replaceOnly": [
+    [
+     3879,
+     73,
+     664,
+     "waxed_cut_copper_slab[type=top,waterlogged=false]",
+     "cut_sandstone"
+    ],
+    [
+     3879,
+     74,
+     664,
+     "waxed_exposed_cut_copper_stairs[facing=east,half=top,shape=straight,waterlogged=false]",
+     "air"
+    ],
+    [
+     3880,
+     74,
+     663,
+     "polished_blackstone_button[face=wall,facing=north,powered=false]",
+     "air"
+    ],
+    [
+     3880,
+     74,
+     664,
+     "waxed_exposed_copper",
+     "air"
+    ],
+    [
+     3880,
+     74,
+     665,
+     "polished_blackstone_button[face=wall,facing=south,powered=false]",
+     "air"
+    ],
+    [
+     3880,
+     75,
+     664,
+     "dark_oak_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]",
+     "air"
+    ],
+    [
+     3881,
+     73,
+     664,
+     "dark_oak_planks",
+     "smooth_quartz_slab"
+    ],
+    [
+     3881,
+     74,
+     663,
+     "dark_oak_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ],
+    [
+     3881,
+     74,
+     664,
+     "dark_oak_planks",
+     "air"
+    ],
+    [
+     3881,
+     74,
+     665,
+     "dark_oak_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ],
+    [
+     3881,
+     75,
+     664,
+     "dark_oak_slab[type=bottom,waterlogged=false]",
+     "air"
+    ],
+    [
+     3882,
+     73,
+     664,
+     "dark_oak_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]",
+     "air"
+    ],
+    [
+     3882,
+     74,
+     664,
+     "dark_oak_slab[type=bottom,waterlogged=false]",
+     "air"
+    ]
+   ],
+   "jetAnchor": [
+    3879,
+    74.65,
+    664.5
+   ],
+   "jetNote": "原马吻朝西，水束与向西凸出的上半口唇相接，示意点在首段玻璃东面。自然长仅0.814格。以本座颈心至水面的水平间距1.50格计，须另留细短过渡，不能靠强拉马头接水。"
+  },
+  {
+   "name": "猴",
+   "branch": "申",
+   "order": 9,
+   "row": "南",
+   "indexFromAxis": 5,
+   "platePx": {
+    "eye": [
+     5620,
+     3074
+    ],
+    "plinthCorner": [
+     5680,
+     3313
+    ],
+    "panel": [
+     5510,
+     3480
+    ]
+   },
+   "posture": "面短，内膝高，外腿压在袍下。",
+   "hand": "内手旁有圆环，另一手握斜出肩上的长杆。与另池撑伞猴无涉。",
+   "voxel": "浅色长杆和膝侧透空片，圆环约示。",
+   "seat": [
+    3877,
+    71,
+    667
+   ],
+   "seatFootprint": [
+    [
+     3876,
+     71,
+     666
+    ],
+    [
+     3878,
+     71,
+     668
+    ]
+   ],
+   "seatTop": 72,
+   "frontPanel": [
+    3875,
+    70,
+    667
+   ],
+   "stepAtSameZ": [
+    3893,
+    75.0,
+    667
+   ],
+   "stepMinusSeatX": 16,
+   "stepMinusSeatTop": 3.0,
+   "headCore": [
+    3877,
+    74,
+    667
+   ],
+   "neckPivot": [
+    3877.5,
+    74,
+    667.5
+   ],
+   "muzzleCell": [
+    3876,
+    74,
+    667
+   ],
+   "towards": "西北",
+   "yawToCenter": 143.62,
+   "measuredCm": {
+    "height": 45.7,
+    "length": null,
+    "width": null
+   },
+   "lifeSizeBlocks": {
+    "height": 0.914,
+    "length": null
+   },
+   "suggested": {
+    "widthMax": 0.94,
+    "depthMax": 1.1,
+    "height": 0.914,
+    "neckY": 74.0,
+    "keepNeckTo": null
+   },
+   "refs": [
+    [
+     200,
+     13,
+     "第十幅西面"
+    ],
+    [
+     164,
+     0,
+     "独幅第十"
+    ],
+    [
+     571,
+     94,
+     "兽首图下注尺寸"
+    ],
+    [
+     152,
+     220,
+     "传世首照片"
+    ]
+   ],
+   "standingBody": [
+    [
+     3876,
+     72,
+     666,
+     "calcite"
+    ],
+    [
+     3876,
+     72,
+     667,
+     "quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3876,
+     72,
+     668,
+     "cut_sandstone"
+    ],
+    [
+     3876,
+     73,
+     666,
+     "oak_trapdoor[facing=east,half=bottom,open=true,powered=false,waterlogged=false]"
+    ],
+    [
+     3876,
+     73,
+     668,
+     "birch_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+    ],
+    [
+     3876,
+     74,
+     668,
+     "birch_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+    ],
+    [
+     3877,
+     72,
+     666,
+     "quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3877,
+     72,
+     667,
+     "calcite"
+    ],
+    [
+     3877,
+     72,
+     668,
+     "quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3877,
+     73,
+     666,
+     "smooth_quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3877,
+     73,
+     667,
+     "smooth_quartz"
+    ],
+    [
+     3877,
+     73,
+     668,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3878,
+     72,
+     666,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3878,
+     72,
+     667,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3878,
+     72,
+     668,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3878,
+     73,
+     667,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ]
+   ],
+   "replaceOnly": [
+    [
+     3876,
+     73,
+     667,
+     "waxed_cut_copper_slab[type=top,waterlogged=false]",
+     "cut_sandstone"
+    ],
+    [
+     3876,
+     74,
+     667,
+     "mangrove_button[face=wall,facing=west,powered=false]",
+     "air"
+    ],
+    [
+     3877,
+     74,
+     666,
+     "polished_blackstone_button[face=wall,facing=north,powered=false]",
+     "air"
+    ],
+    [
+     3877,
+     74,
+     667,
+     "waxed_copper_block",
+     "air"
+    ],
+    [
+     3877,
+     74,
+     668,
+     "polished_blackstone_button[face=wall,facing=south,powered=false]",
+     "air"
+    ]
+   ]
+  },
+  {
+   "name": "狗",
+   "branch": "戌",
+   "order": 11,
+   "row": "南",
+   "indexFromAxis": 6,
+   "platePx": {
+    "eye": [
+     5856,
+     3101
+    ],
+    "plinthCorner": [
+     5904,
+     3349
+    ],
+    "panel": [
+     5755,
+     3534
+    ]
+   },
+   "posture": "折耳，腿横盘，胸前带一列圆点。",
+   "hand": "外手握长柄，末端分出三尖，不确定是枝叶或兵器。",
+   "voxel": "外侧杆以浅色折端收头，胸前纽列压作一点。",
+   "seat": [
+    3874,
+    71,
+    670
+   ],
+   "seatFootprint": [
+    [
+     3873,
+     71,
+     669
+    ],
+    [
+     3875,
+     71,
+     671
+    ]
+   ],
+   "seatTop": 72,
+   "frontPanel": [
+    3872,
+    70,
+    670
+   ],
+   "stepAtSameZ": [
+    3893,
+    75.0,
+    670
+   ],
+   "stepMinusSeatX": 19,
+   "stepMinusSeatTop": 3.0,
+   "headCore": [
+    3874,
+    74,
+    670
+   ],
+   "neckPivot": [
+    3874.5,
+    74,
+    670.5
+   ],
+   "muzzleCell": [
+    3873,
+    74,
+    670
+   ],
+   "towards": "西北",
+   "yawToCenter": 153.43,
+   "measuredCm": {
+    "height": null,
+    "length": null,
+    "width": null
+   },
+   "lifeSizeBlocks": {
+    "height": null,
+    "length": null
+   },
+   "suggested": {
+    "widthMax": 0.94,
+    "depthMax": 1.1,
+    "height": null,
+    "neckY": 74.0,
+    "keepNeckTo": null
+   },
+   "refs": [
+    [
+     200,
+     13,
+     "第十幅西面"
+    ],
+    [
+     164,
+     0,
+     "独幅第十"
+    ]
+   ],
+   "standingBody": [
+    [
+     3872,
+     73,
+     670,
+     "birch_button[face=wall,facing=west,powered=false]"
+    ],
+    [
+     3873,
+     72,
+     669,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3873,
+     72,
+     670,
+     "quartz_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3873,
+     72,
+     671,
+     "quartz_stairs[facing=east,half=bottom,shape=outer_left,waterlogged=false]"
+    ],
+    [
+     3873,
+     73,
+     669,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3873,
+     73,
+     670,
+     "chiseled_quartz_block"
+    ],
+    [
+     3873,
+     73,
+     671,
+     "birch_fence[east=false,north=true,south=false,waterlogged=false,west=false]"
+    ],
+    [
+     3873,
+     74,
+     671,
+     "birch_fence[east=false,north=false,south=false,waterlogged=false,west=false]"
+    ],
+    [
+     3873,
+     75,
+     671,
+     "birch_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3874,
+     72,
+     669,
+     "quartz_stairs[facing=south,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3874,
+     72,
+     670,
+     "calcite"
+    ],
+    [
+     3874,
+     72,
+     671,
+     "quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3874,
+     73,
+     669,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3874,
+     73,
+     670,
+     "smooth_quartz"
+    ],
+    [
+     3874,
+     73,
+     671,
+     "smooth_quartz_stairs[facing=north,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3875,
+     72,
+     669,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3875,
+     72,
+     670,
+     "quartz_stairs[facing=west,half=bottom,shape=straight,waterlogged=false]"
+    ],
+    [
+     3875,
+     72,
+     671,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+     3875,
+     73,
+     670,
+     "smooth_quartz_slab[type=bottom,waterlogged=false]"
+    ]
+   ],
+   "replaceOnly": [
+    [
+     3873,
+     74,
+     670,
+     "waxed_weathered_cut_copper_slab[type=bottom,waterlogged=false]",
+     "air"
+    ],
+    [
+     3874,
+     74,
+     669,
+     "polished_blackstone_button[face=wall,facing=north,powered=false]",
+     "air"
+    ],
+    [
+     3874,
+     74,
+     670,
+     "waxed_exposed_copper",
+     "air"
+    ],
+    [
+     3874,
+     74,
+     671,
+     "polished_blackstone_button[face=wall,facing=south,powered=false]",
+     "air"
+    ],
+    [
+     3875,
+     73,
+     669,
+     "spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ],
+    [
+     3875,
+     73,
+     671,
+     "spruce_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ],
+    [
+     3875,
+     74,
+     669,
+     "spruce_trapdoor[facing=north,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ],
+    [
+     3875,
+     74,
+     671,
+     "spruce_trapdoor[facing=south,half=bottom,open=true,powered=false,waterlogged=false]",
+     "air"
+    ]
+   ]
+  }
+ ]
+}

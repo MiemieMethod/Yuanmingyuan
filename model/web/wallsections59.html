@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>三园 · 墙线与山势 | 第 59 版</title>
+<style>
+:root{--ink:#203631;--jade:#2f6258;--red:#953c2f;--faint:#e1dccc;--paper:#faf8f0;--stone:#8a8071;--muted:#59685c;--tile:#f3eedf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.68 "Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3,.serif{font-family:"Noto Serif CJK SC","Songti SC",SimSun,serif;font-weight:700}
+h1{font-size:clamp(28px,3.2vw,44px);letter-spacing:.07em;line-height:1.3}
+h2{font-size:25px;line-height:1.45}
+h3{font-size:20px}
+a{color:var(--jade);text-underline-offset:4px}
+button,select,input{font:inherit;color:inherit;accent-color:var(--red)}
+button,a.btn,select{border:1px solid #c9c5b2;background:#fffdf6;border-radius:4px;padding:5px 13px;cursor:pointer;line-height:1.55;text-decoration:none}
+button:hover,a.btn:hover,button[aria-pressed=true]{color:var(--paper);background:var(--jade);border-color:var(--jade)}
+select{max-width:100%;width:100%;padding:9px 8px}
+input[type=range]{margin:0;width:100%;cursor:ew-resize;height:24px}
+:focus-visible{outline:3px solid #bd722e;outline-offset:2px}
+main,header,footer{width:min(1400px,94%);margin:auto}
+header{padding:24px 0 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--ink)}
+header>div:first-child{display:flex;align-items:center;gap:16px}
+.seal{background:var(--red);color:#fff8e8;width:49px;text-align:center;border:3px double var(--paper);padding:7px 0;font:23px/1 SimSun,serif}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--red);padding-bottom:4px}
+.bar,.row,.cols,.actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.bar{justify-content:space-between;gap:12px;margin:15px 0 11px}
+.row{justify-content:space-between;margin:10px 0}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start;gap:24px}
+canvas{display:block;width:100%;cursor:crosshair}
+figure{border:1px solid #beb69d;background:#efeada;position:relative}
+#plan{aspect-ratio:1.375}
+#section{height:212px;touch-action:pan-y}
+figcaption,.sub,.hint,footer{font-size:14px;color:var(--muted)}
+figcaption{padding:8px 12px;background:#f6f1e4}
+small{font-size:13px}
+.hint{font-size:14px;line-height:1.65}
+#notes{min-height:3.4em;font-size:15px}
+label{font-weight:700;font-size:14px}
+#count{font-size:14px;color:var(--muted)}
+#readout{border-left:3px solid var(--red);background:#f1ebdc;padding:10px 13px;display:grid;gap:3px;margin:10px 0;overflow-wrap:anywhere}
+#now{color:var(--red);font-size:17px;font-weight:700}
+#readout code{font:13px/1.6 Consolas,monospace;overflow-wrap:anywhere;display:block;color:#35564e}
+.legend{display:inline-flex;align-items:center;gap:6px;font-size:13px;white-space:nowrap}
+.legend::before{content:"";background:var(--c);display:inline-block;width:12px;height:12px;border-radius:2px}
+#cmd{width:100%;min-width:0;padding:6px 8px;border-radius:3px;border:1px solid #b8b399;background:#f7f4e9;font:14px/1.6 Consolas,monospace}
+#loc{font-size:14px;color:var(--ink);font-weight:700}
+#move{display:flex;gap:8px;align-items:center}
+#move input{flex:1}
+#move button{flex:none}
+#mapNote{min-height:3em}
+#barMap{display:flex;flex-wrap:wrap;gap:6px}
+#tour{padding:16px 0;border-top:1px solid #cfc8b2;border-bottom:1px solid #cfc8b2;margin:19px 0 23px}
+#tour strong{color:var(--red)}
+#tour button{font-size:14px}
+#guidance{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding-bottom:20px}
+#guidance p{margin-top:7px;font-size:15px}
+#guidance b{color:var(--red)}
+footer{padding:15px 0 22px;border-top:1px solid var(--faint)}
+#copyStatus{color:var(--red);font-size:14px}
+#tap{font:14px/1.5 Consolas,monospace;min-height:21px}
+@media(max-width:950px){.cols{grid-template-columns:1fr}.cols{gap:12px}#guidance{grid-template-columns:1fr;gap:18px}#notes{min-height:0}header{padding:16px 0}.seal{width:42px;font-size:19px}.map{display:block}}
+@media(max-width:560px){body{font-size:15px}.bar,.row{gap:6px}button,a.btn,select{font-size:14px;padding:6px 10px}#readout{padding:8px}#now{font-size:15px}#section{height:190px}header>div:first-child{gap:10px}.eyebrow{font-size:10px}.actions{gap:6px}}
+</style>
+<header><div><div class="seal">三<br>園</div><div><div class="eyebrow">圆明园三园　卷首图复核　·　59</div><h1>墙线与山势</h1></div></div>
+<div class="actions"><a class="btn" href="./三园夹道与方外观水口.html">图证与前后对照</a><a class="btn" href="六段过墙水路.html">水路剖面</a><a class="btn" href="三园夹道通行图.html">夹道通行</a><a class="btn" href="../导览/三园漫游.html">回到导览</a></div></header>
+<main>
+<div class="bar"><div id="barMap"><button id="base" aria-pressed="true">模型山势</button><button id="delta" aria-pressed="false">卷首图增量</button><button id="zoom" aria-pressed="false">放大本段</button></div>
+<div class="actions"><span class="legend" style="--c:#a73424">所选墙段</span><span class="legend" style="--c:#1b4a41">其余 43 段</span><span class="legend" style="--c:#f1c152">当前列</span></div></div>
+<div class="cols"><div class="map">
+<figure><canvas id="plan" tabindex="0" role="img" aria-label="三园山势俯视图。点选最近墙段，或用右侧列表逐段选取"></canvas>
+<figcaption id="mapNote"></figcaption></figure>
+<div class="row"><span class="hint">北向上，东向右。点图时吸附至最近的受检墙线。</span><span id="tap"></span></div>
+</div>
+<div>
+<label for="wall">选看墙线</label><select id="wall"></select>
+<div class="row"><h2 id="title"></h2><span id="count"></span></div>
+<p id="notes"></p>
+<figure><canvas id="section" role="img" tabindex="0" aria-label="沿墙线逐列展开的方块剖面，可用左右箭头、点按和滑杆选列"></canvas></figure>
+<div class="row"><span class="legend" style="--c:#81796b">石砌</span><span class="legend" style="--c:#273e40">瓦面</span><span class="legend" style="--c:#985444">木作与彩面</span><span class="legend" style="--c:#488899">水</span><span class="legend" style="--c:#9a9d66">土与苔</span><span class="legend" style="--c:#deaf58">砂岩</span></div>
+<div id="move"><button id="prev" title="上一列" aria-label="上一列">−1</button><input id="position" type="range" min="0" max="0" value="0" aria-label="在本段中逐列移动"><button id="next" title="下一列" aria-label="下一列">+1</button></div>
+<div id="readout" aria-live="polite"><span id="now"></span><span id="overlap"></span><code id="mat"></code></div>
+<div class="row"><span id="loc"></span><a id="lens" href="./三园夹道与方外观水口.html">就近图证 ↗</a></div>
+<div id="move2" class="actions" style="display:flex;flex-wrap:nowrap"><input id="cmd" readonly aria-label="游戏内地物定位指令"><button style="white-space:nowrap" id="copy">复制指令</button></div><div id="copyStatus" role="status"></div>
+</div></div>
+<div class="actions" id="tour"><strong>定点查看</strong><button data-pt="2194,2699">含晖北闸</button><button data-pt="2192,2838">含晖南闸</button><button data-pt="3076,2192">松风萝月横屋</button><button data-pt="3558,119">阵后进水口</button><button data-pt="5104,575">北渠东口</button><button data-pt="5088,2216">如园东南角</button><button data-pt="3368,214">天宇空明小门</button><button data-pt="3021,2788">随墙角门</button><button data-pt="3363,214">北横墙</button><button data-pt="4900,771">小香幢</button><button data-pt="1496,2549">弓河墙端</button><button data-pt="661,2519">西南门东</button><button data-pt="1011,2591">曲尺院</button><button data-pt="741,2756">北围</button><button data-pt="741,2773">南围</button><button data-pt="1763,2239">元光门水券</button><button data-pt="1783,2239">东岸角门</button><button data-pt="2694,2884">环翠门</button><button data-pt="2691,3044">门南水口</button><button data-pt="2156,2769">西夹墙</button><button data-pt="2375,2661">含晖楼西北</button><button data-pt="2024,89">大北门夹道</button><button data-pt="5084,716">方河接缝</button><button data-pt="3086,2318">山门墙脚</button><button data-pt="3136,2854">翠潋水关</button><button data-pt="4173,2920">二孔闸</button><button data-pt="4189,3100">五孔闸</button></div>
+<section id="guidance"><div><h3>从细线读墙，沿墙心查接缝</h3>
+<p>据资料 588 文件第 10–13 页的卷首图辨别单复墙。折点再对照样式雷图和园墙勘察，门座、屋面与地势交接处按模型协调。<b>44 段</b>合计 18,624 列，合并交点与闭合首尾后为 18,604 列，未包含全园每道院墙。最近站位按玩家落脚点计算。图证按册内地物中心的平面直线距离选取，两者可能不同。含晖园两闸、天宇空明横墙及松风萝月门屋一带，可与同机位图册联查。</p>
+<p>剖面取发行存档的方块名，横向按相邻列展开，纵向只画 Y60 至 Y91。斜折处插入共边列，交点会在两段中各出现一次。相接数统计 Y70 至 Y103 的同层建筑材料，可能含半砖和石山，不能证明墙身处处封闭。</p>
+<p>本次所查列之间最少有三层相接。松风萝月正脊一段依次穿过两山和明间，梁下仍能通行。含晖园两处闸口横穿内墙，外墙不随之开孔。</p>
+</div><div><h3>图纸给出山体范围，高差由模型推拟</h3>
+<p>山势底图取整地后的地表，略去建筑和树木。棕色增量图将同一轮整地中启用卷首图引导前后的高程相减，不等同于两个成品存档之差。</p>
+<p>共 <b>1,431,528</b> 列上调 1–12 格。对照发行档同一高度，<b>1,428,984</b> 列为土石，1,458 列为石砖。余下有半砖、土径、空气和蕨。为顺接夹道和水口，另有 436 列干地退一级、52 列河床压低。叠石标色覆盖增高范围中的 2,927 列。<a href="./三园夹道与方外观水口/夹道与水口降坡.csv">逐列查降坡</a></p>
+<p>绮春园东墙两座闸合计七孔。每孔沿水流检查 21 格、净宽 3 格。441 列水面均在 Y65，Y66、Y67 可通，水深 1–3 格。墙线与梁石的交接按资料辨认，净空和水深只表示本版模型。</p>
+</div></section>
+</main>
+<footer>数据取自第 59 版 Java 存档。<a href="./三园夹道与方外观水口/44段墙身逐列.csv">墙身逐列数据</a>　<a href="./三园夹道与方外观水口/两闸七孔逐列.csv">七孔水底数据</a>　<a href="./三园夹道与方外观水口/图录588山地核对.json">山地记录</a>　<a href="./三园夹道与方外观水口/墙线与水关校验.json">搭接记录</a></footer>
+<script type="application/json" id="data">__MEASURED__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),D=JSON.parse($('data').textContent),lines=D.sections,pal=D.palette;
+const put=(id,t)=>$(id).textContent=t,on=(k,f)=>$(k).onclick=f;
+let active=24,seq=0,zoom=false,layer=0,view=[0,0,5632,4096],slice=[0,1],dpr=1,coords=false;
+const pictures=D.maps.map(src=>{let a=new Image();a.onload=()=>drawPlan();a.src=src;return a});
+function canvas(k){
+ let c=$(k),r=c.getBoundingClientRect();dpr=Math.min(2,devicePixelRatio||1);
+ c.width=Math.max(1,Math.round(r.width*dpr));c.height=Math.max(1,Math.round(r.height*dpr));let ctx=c.getContext('2d');ctx.scale(dpr,dpr);return [ctx,r.width,r.height]
+}
+function pt(line,id){return lines[line][1][id]}
+function closest(X,Z){
+ let hit=1e12,xy;
+ for(let j=0;j<lines.length;j++)for(let i=0;i<lines[j][1].length;i++){
+  let [x,z]=pt(j,i),d=(x-X)**2+(z-Z)**2;
+  if(d<hit){xy=[j,i];hit=d}
+ }
+ return xy
+}
+function drawPlan(){
+ let [c,w,h]=canvas('plan'),img=pictures[layer];
+ if(!img.complete||!img.naturalWidth)return;
+ let [px,pz]=pt(active,seq),a=0,b=0,m=5632,n=4096;
+ if(zoom){
+   let ps=lines[active][1],xs=ps.map(row=>row[0]),zs=ps.map(row=>row[1]);
+   let l=Math.min(...xs),r=Math.max(...xs),t=Math.min(...zs),d=Math.max(...zs);
+   m=Math.min(2024,Math.max(240,(r-l)*1.32,(d-t)*1.76));n=m/1.375;
+   a=Math.max(0,Math.min(5632-m,(l+r-m)*.5,px-m*.12));b=Math.max(0,Math.min(4096-n,(t+d-n)*.5,pz-n*.12));
+   if(px>a+.88*m)a=Math.min(5632-m,px-.88*m);if(pz>b+.88*n)b=Math.min(4096-n,pz-.88*n)
+ }
+ view=[a,b,m,n];
+ c.drawImage(img,a/4,b/4,m/4,n/4,0,0,w,h);
+ const X=p=>(p-a)*w/m,Z=p=>(p-b)*h/n;
+ function wall(k,p,q){
+  let arr=lines[k][1];c.beginPath();c.lineWidth=q;c.lineCap='round';c.lineJoin='round';c.strokeStyle=p;
+  for(let i=0;i<arr.length;i++){let v=arr[i];i?c.lineTo(X(v[0]),Z(v[1])):c.moveTo(X(v[0]),Z(v[1]))}c.stroke()
+ }
+ for(let k=0;k<lines.length;k++)if(k!==active)wall(k,'#1b4a41',zoom?2:1.15);
+ wall(active,'#fff8e9',5.5);wall(active,'#a73424',2.8);
+ c.font='bold '+Math.round(Math.min(w/30,14))+'px "Microsoft YaHei",sans-serif';c.textAlign='center';
+ if(!zoom)for(let [l,x,z] of [['圆明园',1240,1060],['福海',2670,1300],['长春园',4380,1190],['绮春园',3680,2800]]){
+    c.lineWidth=3;c.strokeStyle='#f6f2e3e0';c.strokeText(l,X(x),Z(z));c.fillStyle='#31473c';c.fillText(l,X(x),Z(z))
+ }
+ let p=X(px),q=Z(pz);c.beginPath();c.arc(p,q,6.5,0,Math.PI*2);c.fillStyle='#f1c152';c.fill();c.strokeStyle='#873523';c.lineWidth=2.5;c.stroke();
+ let s=m>2500?500:m>1200?250:m>520?100:40;
+ let origin=(q>h-55&&p<w*.45)?w-26-s*w/m:18,dist=s*w/m;
+ c.fillStyle='#faf7efe6';c.fillRect(origin-8,h-38,dist+16,31);
+ c.fillStyle='#243935';c.font='12px sans-serif';c.fillText(s+' 格',origin+dist/2,h-21);
+ c.fillRect(origin,h-16,dist,2);c.fillRect(origin,h-19,2,5);c.fillRect(origin+dist-2,h-19,2,5);
+}
+function fill(n){
+ if(n==='air'||n==='cave_air')return '';
+ if(n==='water')return '#488899';
+ if(n.includes('deepslate'))return n.endsWith('_slab')?'#475758':'#273e40';
+ if(n.includes('sand')||n.includes('quartz'))return '#deaf58';
+ if(/log|oak|spruce|mangrove|planks|terracotta/.test(n))return n.includes('white')?'#cba797':'#985444';
+ if(/moss_block|grass_block/.test(n))return '#9a9d66';
+ if(n.includes('dirt')||n==='clay')return '#ab9071';
+ if(n==='stone_bricks')return '#a69d8a';
+ if(n==='tuff')return '#66675b';
+ if(n==='gravel'||n==='andesite')return '#958e7e';
+ return '#81796b'
+}
+const materials=pal.map(q=>fill(q[0]));
+function drawCut(){
+ let [c,w,h]=canvas('section'),arr=lines[active][1],N=arr.length,y0=60,y1=83;
+ const count=Math.min(N,Math.max(31,Math.floor((w-50)/6))),l=Math.min(N-count,Math.max(0,seq-Math.floor(count/2)));
+ for(let i=l;i<l+count;i++)for(let j=31;j>y1-60;j--)if(materials[arr[i][2].charCodeAt(j)-65]){y1=60+j;break}
+ const unit=(w-46)/count,row=(h-36)/(y1-y0+1),Y=y=>9+(y1-y)*row;
+ slice=[l,count,36,unit,y1,row];
+ c.fillStyle='#fcfaf1';c.fillRect(0,0,w,h);c.font='11px Consolas,monospace';c.textAlign='right';
+ for(let y=y0;y<=y1;y+=5){
+   c.fillStyle=y==65?'#346c7d':'#544d3c';c.fillText('Y'+y,31,Y(y)+row/2+4);
+   c.fillStyle=y==65?'#b6d3d5':'#e9e5d9';c.fillRect(35,Y(y)+row/2,w-44,1)
+ }
+ for(let i=l;i<l+count;i++){
+   let r=arr[i][2];
+   for(let j=0;j<=y1-60;j++){
+    let col=materials[r.charCodeAt(j)-65];if(!col)continue;
+    c.fillStyle=col;c.fillRect(36+(i-l)*unit,Y(j+60),unit-.32,row-.28)
+   }
+ }
+ c.strokeStyle='#a03826';c.lineWidth=1.8;c.strokeRect(36+(seq-l)*unit,7,unit,h-32);
+ c.fillStyle='#773931';c.textAlign='left';c.fillText('第 '+(l+1)+' 列',36,h-8);c.textAlign='right';c.fillText((l+count)+' / '+N,w-9,h-8)
+}
+function visit(j,i,update=true){
+  active=j;let [name,arr]=lines[active],N=arr.length;
+  seq=Math.min(N-1,Math.max(0,i));$('wall').value=j;$('position').max=N-1;$('position').value=seq;
+  let [x,z,str,m]=arr[seq];
+  put('title',name);put('count','第 '+(seq+1)+' 列　共 '+N+' 列');
+  let g=D.stands.reduce((a,b)=>(a.x-x)**2+(a.z-z)**2<=(b.x-x)**2+(b.z-z)**2?a:b);
+  let dx=Math.round(Math.hypot(x-g.x,z-g.z));
+  put('loc','最近站位 G'+g.id+'　'+g.name+'　约 '+dx+' 格');
+  $('cmd').value='/function ymy:geo/g'+String(g.id).padStart(4,'0');
+  let lens=D.places.reduce((a,b)=>(a.x-x)**2+(a.z-z)**2<=(b.x-x)**2+(b.z-z)**2?a:b);
+  if(active===43)lens=D.places.find(g=>g.id===1771);
+  let dist=Math.round(Math.hypot(x-lens.x,z-lens.z));
+  $('lens').href='./三园夹道与方外观水口.html#'+lens.key;
+  put('lens','图证 · '+lens.name+'（距参照点约 '+dist+' 格）↗');
+  put('copyStatus','');put('now','X '+x+'　Z '+z+'　·　'+(m===null?'本段起点':'与上一列相接 '+m+' 层'));
+  let cap=91;while(cap>76&&['air','cave_air'].includes(pal[str.charCodeAt(cap-60)-65][0]))cap--;
+  let ranges=[],p=60;
+  while(p<=cap){let q=p,k=str[p-60];while(q<cap&&str[q+1-60]===k)q++;
+    if(q>=65){let lo=Math.max(p,65);ranges.push((lo===q?'Y'+lo:'Y'+lo+'–'+q)+' '+pal[k.charCodeAt(0)-65][0])}p=q+1
+  }
+  put('mat',ranges.join(' · '));
+  let intro=D.notes[j];
+  if(x===4173&&Math.abs(z-2922)<=4||x===4189&&Math.abs(z-3100)<=10)intro='梁石从水道上方挑过，墙体压在梁上。闸心剖面以三列水道和一列闸墩交替。';
+  if(x===3086&&[2317,2318].includes(z))intro='门旁接墙已补。Y70 至 Y71 为砖脚，Y72 至 Y74 为白墙，压顶贴近旧门檐。';
+  if(z===119&&Math.abs(x-3558)<6)intro='万花阵北进水口。墙下过水，上面保留完整墙身。沿沟向东折入后山，连至东沟。';
+  if(x===5104&&Math.abs(z-575)<7)intro='北渠过东墙后向南折。过水洞与夹道路面分层，水下逐格记录另见水路剖面。';
+  if(active===32&&([2699,2838].some(v=>Math.abs(z-v)<3)))intro=z<2770?'含晖园夹水北闸。向东接横河西梢，上方保留墙体，水在石梁下通过。':'含晖园夹水南闸。水向东南折入招凉榭北池，水下低处按两层水格连接，未给闸具断代。';
+  put('notes',intro);put('overlap','记录范围从水面基准 Y65 起，保留方块原名。');
+  if(update)history.replaceState(null,'','#'+(j+1)+'-'+(seq+1));
+  drawPlan();drawCut();
+}
+function locationTo(p){
+ let r=$('plan').getBoundingClientRect();
+ return [view[0]+(p.clientX-r.left)*view[2]/r.width,view[1]+(p.clientY-r.top)*view[3]/r.height]
+}
+$('plan').onpointermove=e=>{let [x,z]=locationTo(e);put('tap','X '+Math.round(x)+'　Z '+Math.round(z))};
+on('plan',e=>visit(...closest(...locationTo(e))));
+on('section',e=>{
+ let [l,n,m,u]=slice,x=e.clientX-$('section').getBoundingClientRect().left;
+ visit(active,l+Math.max(0,Math.min(n-1,Math.floor((x-m)/u))))
+});
+function setLayer(i){
+ layer=i;for(let j of [0,1])$(j?'delta':'base').setAttribute('aria-pressed',String(j===i));
+ put('mapNote',i?'暖黄到棕褐表示增高 1 至 12 格，深紫黑为其中落在叠石范围的地块。浅底为原模型定位参照。':'由浅到深的绿色表示山坡逐渐升高，蓝色为水面。图上只叠绘本次受检的 44 条剖线（含一段横屋），详见下方说明。');
+ drawPlan()
+}
+on('base',()=>setLayer(0));on('delta',()=>setLayer(1));
+on('zoom',()=>{zoom=!zoom;$('zoom').setAttribute('aria-pressed',String(zoom));put('zoom',zoom?'回到全图':'放大本段');drawPlan()});
+lines.forEach(([name,arr],j)=>$('wall').add(new Option(String(j+1).padStart(2,'0')+'　'+name+'　·　'+arr.length+' 列',j)));
+$('wall').onchange=()=>{let j=+$('wall').value;visit(j,Math.floor(lines[j][1].length/2))};
+$('position').oninput=e=>visit(active,+e.currentTarget.value);
+for(let id of ['section','plan'])$(id).onkeydown=e=>{
+ let v={ArrowLeft:-1,ArrowRight:1,PageDown:20,PageUp:-20,Home:-9999,End:9999}[e.key];
+ if(v===undefined)return;e.preventDefault();visit(active,seq+v)
+};
+on('prev',()=>visit(active,seq-1));on('next',()=>visit(active,seq+1));
+document.querySelectorAll('[data-pt]').forEach(b=>b.onclick=()=>{
+ visit(...closest(...b.dataset.pt.split(',').map(Number)));
+ if(innerWidth<951)$('wall').scrollIntoView({block:'start'})
+});
+on('copy',async()=>{let v=$('cmd').value;try{
+ await navigator.clipboard.writeText(v);if(v===$('cmd').value)put('copyStatus','已复制地物指令。进入存档后在聊天栏粘贴。')
+}catch(e){$('cmd').focus();$('cmd').select();put('copyStatus','指令已选中，可以手动复制。')}});
+function initial(){
+ let anchor=location.hash.match(/^#G(\d+)$/i),item=anchor&&D.places.find(p=>p.id===+anchor[1]);
+ if(item){
+   const [j,q]=closest(item.x,item.z),[a,b]=pt(j,q);
+   visit(j,q,false);
+   const d=Math.round(Math.hypot(a-item.x,b-item.z));
+   put('tap','G'+item.id+(d===0?' 位于剖线上':' 至最近剖线约 '+d+' 格'));
+   return
+ }
+ let [line,i]=location.hash.slice(1).split('-').map(Number);
+ if(Number.isInteger(line)&&Number.isInteger(i)&&line>=1&&line<=lines.length&&i>0&&i<=lines[line-1][1].length)visit(line-1,i-1,false);
+ else visit(...closest(2194,2699),false)
+}
+window.addEventListener('resize',()=>{drawPlan();drawCut()});window.addEventListener('hashchange',initial);
+initial();setLayer(0);
+</script>
+</html>

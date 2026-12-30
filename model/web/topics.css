@@ -1,0 +1,23 @@
+header .tools a.on-foot{display:none}
+header .tools{gap:clamp(9px,1.35vw,24px)}
+header .tools button,.brand h1,header nav button{white-space:nowrap}
+@media(min-width:1190px){header .tools a.on-foot[href="三园寻路图.html"]{display:inline-flex}}
+@media(min-width:1070px){header .tools a.on-foot[href="三园步行.html"],header .tools a.on-foot[href="戏场复尺.html"]{display:inline-flex}}
+#topicOpen{color:#f6d48f;letter-spacing:.04em;font-weight:600;padding:7px 2px}
+#topicOpen:hover,#topicClose:hover{color:#fff3bf;text-decoration:underline}
+#topicList{width:min(1120px,95vw);background:#f9f6ee;color:#173f36;padding:0}
+#topicList .topicTop{padding:12px 24px;background:#153e34;color:#fbf2d9;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:1;border-bottom:2px solid #b08f5e}
+#topicList .topicTop h2{color:#fbf2d9;font:600 22px/1.3 var(--serif);letter-spacing:.15em;margin:0}
+#topicList .topicTop button{padding:6px 8px;color:#fff4db}
+.topicGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:23px;padding:18px 25px 25px}
+#topicList h3{font:600 18px/1.35 var(--serif);letter-spacing:.08em;color:#983e2b;margin:4px 0 10px}
+.topicGrid a{padding:9px 3px;color:inherit;border-top:1px solid #dcd5c4;text-decoration:none;display:flex;align-items:center;gap:13px}
+.topicGrid img{width:76px;height:47px;object-fit:cover;background:#dedace;border-radius:2px;flex-shrink:0}
+.topicGrid a:hover,.topicGrid a:focus-visible{color:#963724;background:#ece8d9}
+.topicGrid b{font:600 16px/1.45 var(--serif)}
+.topicGrid small{display:block;font-size:13px;line-height:1.5;color:#505f56}
+@media(max-width:900px){.topicGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.topicGrid section:last-child{grid-column:span 2}.topicGrid img{width:65px;height:45px}}
+@media(max-width:768px){#topicOpen span{display:none}header .tools{gap:8px}header nav{gap:12px}}
+@media(max-width:680px){.topicGrid{display:block;padding:15px 16px}.topicGrid section+section{margin-top:19px}#topicList .topicTop{padding-inline:16px}header .tools{gap:6px}header .sub{display:none}header .brand .seal{display:none}header nav{gap:7px}header nav button{padding-inline:2px}#topicList{max-width:94vw}}
+@media(max-width:480px){header .brand{display:none}header .tools{gap:9px}header nav{gap:8px}#topicOpen{padding:6px 1px}}
+@media(max-width:350px){header .tools{gap:5px}header nav{gap:5px}header nav button{padding:1px}}

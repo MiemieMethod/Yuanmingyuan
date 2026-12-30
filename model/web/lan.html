@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>坐石临流 · 兰亭曲水</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="兰亭/曲水.css">
+</head>
+<body>
+<header class="head"><div class="bound top">
+<a class="ret" href="三园漫游.html#main-25"><span>‹</span> 三园漫游</a>
+<nav aria-label="兰亭导览"><a href="#flow">放杯</a><a href="#stone">两面碑</a><a href="#plan">对样图</a><a href="#journey">过南院</a><a href="#album">图册</a></nav>
+<button class="cmd" id="game" data-copy="/function ymy:lan" title="复制游戏内的兰亭指令">进园指令 <span>↗</span></button>
+</div></header>
+<main class="bound">
+<div class="title"><div class="name"><span class="seal">蘭<br>亭</span><h1>坐石临流</h1></div><p id="subtitle"></p></div>
+<section id="flow" class="page" hidden>
+<div class="waterGrid">
+<div class="viewer">
+<div class="world" id="world"><canvas id="channel" aria-label="可转动的兰亭剖面" tabindex="0"></canvas><canvas id="flat" hidden aria-label="曲水俯视图"></canvas>
+<svg id="locator" aria-hidden="true"></svg>
+<div id="modes" class="modes"><button data-mode="ride">随杯</button><button data-mode="path">俯看</button><button data-mode="pavilion">全亭</button><button data-mode="cup">看杯</button></div>
+<div class="azimuth" id="north"><i></i><span>北</span></div>
+<div class="viewkeys"><button id="closeUp" aria-label="放大">＋</button><button id="far" aria-label="缩小">−</button><button id="default" aria-label="恢复初始视角" title="恢复视角">↺</button></div>
+<div id="viewHint" class="viewHint">拖动旋转 · 滚轮缩放</div>
+<label class="deck" id="deckLabel"><input id="deck" type="checkbox"> 隐去踏板</label>
+</div>
+<div class="rail">
+<div class="ticks" id="marks"></div>
+<input id="second" type="range" min="0" max="960" step="0.25" value="691" aria-label="漂流进度">
+<div class="playline"><button class="play" id="play">放杯</button><button class="replay" id="rewind" aria-label="退回水头" title="退回水头">↤</button>
+<output id="time">00.0 / 48.0 秒</output><div class="pace"><button data-rate=".25">¼×</button><button data-rate=".5">½×</button><button data-rate="1">1×</button></div>
+<button class="wide" id="wide" aria-label="大画面" title="大画面">⛶</button></div>
+</div>
+</div>
+<aside class="text" id="trackCard">
+<div class="reading"><div class="scrollMap"><svg viewBox="0 0 242 407" id="flowMap" role="img" aria-label="从东北渠首到东南水口的俯视路线"></svg></div>
+<div class="chapter"><div class="eyebrow">西 溪<span id="phase"></span></div><h2 id="where"></h2>
+<p id="story"></p><div class="next"><button id="lastStop" aria-label="上一处">←</button><button id="nextStop" aria-label="下一处">→</button><button id="nearStop">此处慢看</button></div>
+</div></div>
+<div class="stationButtons" id="quickStops"></div>
+<div class="below"><span id="distance"></span><button class="copy" id="whereCmd">复制站位</button></div>
+</aside>
+</div>
+<div class="footnote"><strong>流觞演示</strong><p>穿洞、入亭、折向两道石舌，据样 1081 复原。杯形、髹饰、方向与速度为推拟。动画只沿高槽演示，水纹是读图辅助。全亭保留屋盖，随杯与俯看在渠口上方剖开。</p></div>
+</section>
+<section class="page" id="stone" hidden>
+<div class="cols"><div class="paper black" id="stelaBox"><div class="platezone" id="platezone"><img id="plate" draggable="false" alt="兰亭碑面"><div id="lines" hidden></div></div><div class="zoomstrip"><button id="less" aria-label="缩小碑面">−</button><button id="fit">合幅</button><button id="more" aria-label="放大碑面">＋</button></div></div>
+<aside class="text"><div class="tabs" id="faces"><button data-face="south">南面 · 图</button><button data-face="north">北面 · 诗</button></div>
+<h2 id="stoneTitle"></h2><p id="stoneNote"></p>
+<div class="tabs" id="stoneMode"><button data-source="map">存档拼图</button><button data-source="rubbing">书中拓片</button><button data-source="photo">移存碑照</button></div>
+<label class="opt"><input id="tileGrid" type="checkbox" checked> 显示十二幅地图拼缝</label>
+<dl class="sizes"><dt>石屏</dt><dd>高六尺　阔五尺　厚一尺</dd><dt>须弥座</dt><dd>约一尺半</dd><dt>存档</dt><dd>屏身 3 × 4 × 1 格，座高一格</dd></dl>
+<p class="fine" id="stoneRef"></p><button class="copy" id="stoneCmd">复制站位</button></aside></div>
+</section>
+<section class="page" id="plan" hidden>
+<div class="cols">
+<div class="paper" id="drawBox"><svg id="trace" role="img" aria-label="样1081和模型曲线重叠"></svg>
+<svg id="wings" role="img" aria-label="两份南院地盘上北房三间与两厢中心线" style="display:none"></svg><img id="sourcePic" hidden alt="原图档局部，可点击放大"><div id="keybox"><span>原图取点</span><span>模型路径</span></div></div>
+<aside class="text"><div class="tabs" id="plans"><button data-proof="detail">槽口</button><button data-proof="split">分汊</button><button data-proof="old">方亭</button><button data-proof="later">贴样</button><button data-proof="wings">南院</button></div>
+<h2 id="sheetTitle"></h2><p id="sheetDesc"></p>
+<div id="adjustView"><label class="opt"><input id="modelLine" type="checkbox" checked> 水面与漂流线</label><label class="opt"><input id="rawLine" type="checkbox" checked> 原图手读点</label>
+<label class="opt" for="fade">叠图浓度</label><input type="range" id="fade" min="0" max="100" value="74">
+<dl class="sizes" id="fitResult"></dl></div><div id="yardTab" hidden><div class="tabs"><button data-yard="0">样 1704</button><button data-yard="1">样 1203</button><button data-yard="2">存档柱位</button></div><label class="opt"><input id="showStems" type="checkbox" checked> 显示柱线与尺度</label><dl class="sizes" id="wingResult"></dl></div><p id="sheetRef" class="fine"></p>
+<button id="zoomProof" class="copy">放大原图</button></aside></div>
+</section>
+<section class="page" id="journey" hidden>
+<div class="cols"><div class="paper" id="walkBox"><svg id="walkMap" role="img" aria-label="绕亭和穿院路线"></svg><div class="badge" id="spotName"></div></div>
+<aside class="text"><div class="tabs" id="walks"><button data-walk="0">绕屏</button><button data-walk="1">穿厢</button></div>
+<h2 id="pathName"></h2><p id="instructions"></p><div class="next"><button id="reverse">反向走</button><button class="copy" id="walkCmd">复制步行指令</button></div>
+<div class="steps"><output id="stepNumber"></output><input type="range" id="step" min="0" value="0" aria-label="逐步行走"><p id="at"></p><p id="tread" hidden></p></div>
+<div class="chips" id="steps"></div><details class="stairmarks"><summary>查看每格内的两级台阶</summary><div class="chips" id="feet"></div></details><p class="fine" id="limit"></p></aside></div>
+</section>
+<section class="page" id="album" hidden><div class="cols"><div id="sceneBox" class="paper black"><img id="scene" alt="三园同机位实景"></div>
+<aside class="text"><div id="variants" class="tabs"></div><p class="eyebrow" id="figureNo"></p><h2 id="albumTitle"></h2><p id="albumNote"></p>
+<div class="next"><button id="prevPic" aria-label="上一幅">←</button><button id="nextPic" aria-label="下一幅">→</button><button class="copy" id="picCmd">复制站位</button></div>
+<div class="thumbs" id="thumbs"></div></aside></div></section>
+<footer><span>圆明三园　／　圆明园西部　·　第 25 景</span><span>Java 1.20.1　每米约两格</span></footer>
+</main>
+<dialog id="viewDialog"><button id="closeDialog">关闭 ×</button><img id="fullPic" alt="原图放大"></dialog>
+<div role="status" id="toast" hidden></div>
+<script src="兰亭/存档.js"></script><script src="兰亭/剖面.js"></script><script src="兰亭/兰亭.js"></script></body></html>

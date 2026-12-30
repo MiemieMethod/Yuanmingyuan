@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>戏场复尺 · 圆明园三园</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23983d29'/%3E%3Cpath d='M5 25V6h22v19M3 11h26M10 11v13M22 11v13M3 24h26' stroke='%23f8edd5' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light;--paper:#f8f5ec;--green:#174b42;--pine:#102f2b;--ink:#222d29;--gray:#5b655f;--ver:#9e3d29;--rule:#d1cbb9;--mist:#eff1e3;--serif:"STSong","Songti SC","SimSun","Noto Serif CJK SC",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.67 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3,b{font-family:var(--serif)}
+button,a,select,input{font:inherit;color:inherit;cursor:pointer}button,a{transition:color .14s,background .14s,border-color .14s}
+button{background:transparent;border:1px solid var(--rule);border-radius:4px;padding:5px 12px}
+button,a{text-decoration:none;touch-action:manipulation}
+a{color:var(--green)}a:hover{color:var(--ver);text-decoration:underline}
+button:hover{color:var(--green);background:#e0e7dc;border-color:#94ad9e}
+button:disabled{opacity:.44;cursor:default}button[aria-pressed=true],button.hot{background:var(--green);color:white;border-color:var(--green)}
+button.hot:hover{background:#24685b}button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d99135;outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{width:min(1480px,94vw);margin:auto}
+header{background:var(--pine);border-bottom:3px double #b39360;color:#f4eddc}
+header .wrap,.brand,.tools,.tabs,nav,.spread,.pager,.measure,.reading,.clip,.viewlinks{display:flex;align-items:center;gap:12px}
+header .wrap,.spread,.clip{justify-content:space-between}header .wrap{min-height:78px}
+.brand i{font:18px/1 var(--serif);font-style:normal;padding:5px 7px;background:var(--ver);border:2px solid #f7ddbc;outline:1px solid var(--ver);transform:rotate(-2deg)}
+.brand h1{font-size:26px;letter-spacing:4px;line-height:1.35}.brand small{color:#d8c48d;font-size:12px;letter-spacing:3px}
+header nav{gap:24px;font-size:14px}header a,header a:hover{color:#f4eddc}header a:hover{color:#f8bb8e}
+.tabs{border-bottom:1px solid var(--rule);gap:0;align-items:stretch}
+.tabs a{display:flex;flex:1;gap:14px;padding:18px 16px 15px;align-items:center;justify-content:center;color:#506256;border-bottom:3px solid transparent}
+.tabs a[aria-current]{color:var(--ver);border-color:var(--ver);background:linear-gradient(0deg,#efe6d5aa,transparent)}
+.tabs b{font-size:21px;line-height:1.25;letter-spacing:1px}.tabs span{font-size:13px}.tabs em{font:normal 15px/1.2 Georgia,serif;letter-spacing:1px}
+.tabs a:hover{background:#efe9db;text-decoration:none}
+main{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(335px,1fr);gap:clamp(24px,3.1vw,54px);padding:22px 0 24px;align-items:start}
+section,aside{min-width:0}
+.tools{gap:8px;flex-wrap:wrap}.tools button{font-size:14px;padding:6px 14px}
+.mode{justify-content:space-between;margin:0 0 10px}.group{display:flex;gap:0}.group button{border-radius:0;margin-left:-1px}.group button:first-child{border-radius:4px 0 0 4px;margin:0}.group button:last-child{border-radius:0 4px 4px 0}
+small,.small{font-size:13px;color:var(--gray)}
+.stage{position:relative;isolation:isolate;border:1px solid #d0cfbe;background:var(--mist);overflow:hidden;min-height:280px;height:clamp(370px,56vh,675px)}
+.stage img{width:100%;height:100%;object-fit:contain;display:block}
+#compare,#paper,#plot{position:absolute;inset:0}
+#compare{background:#f0f1e2;user-select:none}
+#compare img{position:absolute;pointer-events:none}
+.tagged{position:absolute;top:12px;border-radius:3px;background:#faf8f0eb;color:#594e42;border:1px solid #b8b6a6;padding:4px 12px;font-size:13px;z-index:2}
+.tagged.now{right:12px;background:var(--green);color:#fffcf3;border-color:var(--green)}.tagged.prev{left:12px}
+#bar{position:absolute;top:0;bottom:0;width:2px;background:#803626;box-shadow:0 0 0 1px #fff9;pointer-events:none}
+#bar span{position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);display:grid;place-items:center;border-radius:50%;width:39px;height:39px;background:#953925;color:#fff8eb;border:2px solid #fffbec;box-shadow:0 1px 5px #66332244;font:20px Georgia}
+#split{position:absolute;margin:0;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y;z-index:4}
+#compare:focus-within #bar{box-shadow:0 0 0 3px #efaf52}
+#plot{display:flex;align-items:center;justify-content:center;background:#f5f1e7}
+#plot svg,#paper svg{width:100%;height:100%;display:block;overflow:hidden}
+#paper{background:#e9e4d8;touch-action:none;cursor:grab}
+#paper:active{cursor:grabbing}
+#paper .dim{stroke-width:2;fill:none;vector-effect:non-scaling-stroke}
+#paper .ghost{stroke-width:4;stroke:#fff9e5;opacity:.86}
+#paper .point{stroke:#fffbeb;stroke-width:1.5;vector-effect:non-scaling-stroke}
+.caption{margin:10px 0;align-items:flex-start;min-height:50px;gap:14px}
+.caption p{font-size:14px;line-height:1.7;color:#485850}
+.caption a{font-size:14px;white-space:nowrap;border-bottom:1px solid var(--rule)}
+#options{gap:6px;padding:10px 0 0}
+#options button,#options select{background:#fffcf6;border:1px solid var(--rule);border-radius:4px;font-size:14px;padding:5px 10px}
+#options button[aria-pressed=true]{background:#3e6255;color:#fff}
+#options button:hover{border-color:#7e9784}
+#options select{max-width:100%}
+input[type=range]{accent-color:var(--green);min-width:0}
+#track{width:100%;margin:0;flex:1}
+.pager{margin-top:8px;flex-wrap:wrap}.pager button{min-width:40px}
+#at{font-family:monospace;font-size:14px;color:var(--green);display:block}
+#summary{border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:16px}
+.brow{color:var(--ver);font-size:13px;letter-spacing:2px}
+aside h2{font-size:clamp(28px,2.4vw,39px);font-weight:bold;letter-spacing:2px;line-height:1.38;margin:5px 0 3px;color:var(--pine)}
+.measure{align-items:baseline;gap:8px}
+.measure strong,.measure del{font:normal clamp(36px,3.7vw,58px)/1.24 Georgia,serif;color:var(--ver)}
+.measure del{color:#7b7c73;font-size:25px;text-decoration-thickness:1px}
+.measure em{font:normal 24px Georgia;color:#a78163;margin:0 4px}.measure span{font-size:14px;color:var(--gray)}
+.measure .unit{font:20px var(--serif);color:var(--ver)}
+.axis{font-size:13px;color:var(--gray);letter-spacing:.3px;margin-bottom:8px}
+.body{line-height:1.8}
+aside .clip{margin-top:12px}
+#view{width:100%;aspect-ratio:2.25/1;object-fit:cover;object-position:50% 48%;display:block;border-radius:2px}
+#viewlinks{margin-bottom:9px;display:flex;align-items:center;justify-content:space-between;gap:6px}
+#viewlinks button{font-size:13px;border-radius:3px;line-height:1.6;padding:4px 8px}
+#viewNote{min-height:44px;margin-top:7px}
+#command{font-size:14px;flex-wrap:wrap;gap:7px}#command button{font-size:14px}
+h3{font-size:19px;line-height:1.5;letter-spacing:.8px;color:var(--green)}
+#evidence{margin-top:12px;padding:13px 18px;background:#eee9dc;border-left:3px solid var(--ver)}
+#evidence h3{font-size:17px;color:var(--ver)}
+#evidence p{font-size:14px;padding-top:4px;line-height:1.72}
+#evidence code{font:15px/1.7 Consolas,monospace;white-space:normal;color:var(--pine);display:block;margin-top:4px}
+#evidence img{margin-top:9px;max-height:95px;max-width:100%;object-fit:contain}
+#source a{display:block;margin:5px 0}
+footer{border-top:1px solid var(--rule);padding:16px 0 25px}
+footer .spread{align-items:flex-start}footer p{max-width:950px;font-size:13px;color:var(--gray)}
+footer a{white-space:nowrap;font-size:14px}
+#flash{position:fixed;bottom:23px;left:50%;transform:translateX(-50%);padding:12px 22px;background:var(--pine);color:#fff;border-radius:4px;max-width:95vw;overflow-wrap:anywhere;box-shadow:0 1px 11px #0004;z-index:30}
+dialog{padding:12px;max-width:94vw;max-height:94vh;background:var(--paper);border:1px solid var(--rule);color:var(--ink)}dialog::backdrop{background:#182b29d4}dialog img{max-width:88vw;max-height:78vh;display:block;object-fit:contain;margin-top:8px}
+@media(min-width:1680px){.stage{height:655px}}
+@media(max-width:1140px){main{grid-template-columns:minmax(0,1.62fr) minmax(310px,1fr)}.tabs a{gap:9px;padding:14px 6px}.tabs b{font-size:18px}.tabs a span{font-size:12px}.tools button{padding:6px 10px}#motto{display:none}.stage{height:clamp(390px,46vw,565px)}}
+@media(max-width:850px){main{grid-template-columns:1fr;gap:20px}.tabs em{display:none}.tabs a{flex-direction:column;gap:3px;text-align:center}.stage{height:clamp(340px,66vw,535px)}#summary{margin-bottom:12px}#view{aspect-ratio:1.96/1}.brand h1{font-size:22px}.brand small{font-size:11px}header nav{gap:13px;font-size:13px}aside h2{font-size:28px}.caption{min-height:auto}footer .spread{flex-wrap:wrap}}
+@media(max-width:560px){.wrap{width:93%}header nav{flex-direction:column;gap:2px;align-items:flex-end}header .wrap{min-height:68px}.brand{gap:7px}.brand i{font-size:15px;padding:5px}.brand small{font-size:10px;letter-spacing:1px}.brand h1{font-size:20px}.tabs a{padding:10px 0}.tabs span{font-size:11px}.tabs b{font-size:17px;letter-spacing:0}.tabs a span.park{display:none}.stage{min-height:240px;height:72vw}.mode{gap:6px}.tools button{font-size:13px;padding:6px 9px}main{padding-top:14px}.tagged{top:6px;font-size:11px;padding:2px 5px}.tagged.now{right:6px}.tagged.prev{left:6px}#bar span{width:31px;height:31px}.caption{flex-direction:column;gap:5px}.pager{gap:6px}#options button,#options select{font-size:13px;padding:5px 8px}.pager button{font-size:13px;padding:4px 9px}#source a{display:inline}#plot svg{font-weight:500}#options select{max-width:100%;width:100%}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><i aria-hidden="true">尺<br>校</i><div><h1>戏场复尺</h1><small>圆明园三园　·　样式房图档对读</small></div></div>
+<nav><a href="三园戏台.html#stage/both" id="cut">立体剖看 ↗</a><a href="三园漫游.html">回三园漫游 ↗</a></nav></div></header>
+<div class="wrap">
+<nav class="tabs" id="gardens" aria-label="戏场"></nav>
+<main>
+<section aria-label="图上比照">
+<div class="mode spread"><div class="group tools" id="modes"></div><small id="motto">一格约合半米</small></div>
+<div class="stage" id="stage">
+<div id="compare"><img id="now" draggable="false" alt="本版剖视"><img id="prev" draggable="false" alt="第三十三版剖视">
+<span class="tagged prev" id="oldTag"></span><span class="tagged now" id="nowTag"></span>
+<div id="bar"><span>↔</span></div><input type="range" min="0" max="1000" value="462" id="split" aria-label="拖动分界线比较两个版本"></div>
+<div id="plot" hidden></div><div id="paper" hidden></div></div>
+<div id="options" class="tools"></div>
+<div class="pager" id="travel" hidden><button id="play">走一遍</button><button id="reverse">回程</button>
+<input id="track" type="range" min="0" value="0" step="1" aria-label="步行进度"><small id="progress"></small><span id="at"></span></div>
+<div class="caption spread"><p id="caption"></p><a href="#" id="more"></a></div>
+<div id="evidence"></div>
+</section>
+<aside><div id="summary"><div class="brow" id="area"></div><h2 id="name"></h2>
+<p id="what"></p><div class="measure" id="span"></div><div id="axis" class="axis"></div><p id="why" class="body"></p></div>
+<div id="viewlinks"><h3>站在现场</h3><div class="tools" id="ang"></div></div>
+<a id="full" aria-label="放大现场图" href="#"><img id="view" alt=""></a>
+<p id="viewNote" class="small"></p>
+<div id="command" class="tools"></div>
+<div class="clip"><a href="#" id="walk"></a><small id="len"></small></div>
+<div class="clip small" id="source"><a href="#" id="chain">对照原件</a><a href="#" id="route">按格查看脚位</a></div>
+</aside></main>
+<footer><div class="spread"><p>旧位取自第 33 版存档。方块图和新位从本版 Java 存档读取，剖视省去截面以上与范围以外的部分。旧位只用于比较建模修改。原书页码从文件首页起算。图中小数供复算，误差随墨线、图纸比例和选择的基准而变。</p><a href="资料回查.html">回查图册和文件页 ↗</a></div></footer>
+</div>
+<div id="flash" role="status" hidden></div>
+<dialog id="zoom"><div class="spread"><b id="popLabel"></b><button id="close">关闭</button></div><img id="big" alt=""></dialog>
+<script src="戏场复尺/核尺.js"></script><script src="戏场复尺/图版.js"></script>
+</body></html>

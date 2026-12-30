@@ -1,0 +1,1234 @@
+[
+  {
+    "g": 372,
+    "place": "西河桥东南坡脚",
+    "up": [
+      0,
+      -1
+    ],
+    "steps": [
+      [
+        534,
+        69,
+        926,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        533,
+        69,
+        926,
+        "grass_block",
+        "grass",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 0,
+    "place": "东门画墙坡口",
+    "up": [
+      0,
+      -1
+    ],
+    "steps": [
+      [
+        5069,
+        67,
+        786,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        5068,
+        67,
+        786,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        5067,
+        67,
+        786,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1497,
+    "place": "心镜轩小亭侧",
+    "up": [
+      -1,
+      0
+    ],
+    "steps": [
+      [
+        4091,
+        68,
+        3204,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        4091,
+        68,
+        3203,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1498,
+    "place": "心镜轩小厅后",
+    "up": [
+      -1,
+      0
+    ],
+    "steps": [
+      [
+        4068,
+        68,
+        3288,
+        "stone",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        4068,
+        68,
+        3287,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        4068,
+        68,
+        3286,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 393,
+    "place": "西垣外沿",
+    "up": [
+      1,
+      0
+    ],
+    "steps": [
+      [
+        24,
+        67,
+        1060,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        24,
+        67,
+        1061,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        24,
+        67,
+        1062,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1533,
+    "place": "如园西沟桥",
+    "up": [
+      -1,
+      0
+    ],
+    "steps": [
+      [
+        4676,
+        68,
+        2309,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        4676,
+        68,
+        2308,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        4676,
+        68,
+        2307,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ]
+    ]
+  },
+  {
+    "g": 362,
+    "place": "日天琳宇西阶",
+    "up": [
+      0,
+      1
+    ],
+    "steps": [
+      [
+        617,
+        69,
+        998,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        618,
+        69,
+        998,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        619,
+        69,
+        998,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1515,
+    "place": "澄心堂对岸山脚",
+    "up": [
+      0,
+      1
+    ],
+    "steps": [
+      [
+        2835,
+        69,
+        3662,
+        "grass_block",
+        "fern",
+        "andesite_slab"
+      ],
+      [
+        2836,
+        69,
+        3662,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        2837,
+        69,
+        3662,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1490,
+    "place": "东墙五孔闸北坡",
+    "up": [
+      -1,
+      0
+    ],
+    "steps": [
+      [
+        4200,
+        67,
+        3114,
+        "andesite",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        4200,
+        67,
+        3113,
+        "andesite",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        4200,
+        67,
+        3112,
+        "andesite",
+        "air",
+        "stone_brick_slab"
+      ]
+    ]
+  },
+  {
+    "g": 833,
+    "place": "心镜轩西桥岸",
+    "up": [
+      -1,
+      0
+    ],
+    "steps": [
+      [
+        3969,
+        67,
+        3195,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        3969,
+        67,
+        3194,
+        "grass_block",
+        "fern",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1475,
+    "place": "长春园东夹道",
+    "up": [
+      -1,
+      0
+    ],
+    "steps": [
+      [
+        5119,
+        68,
+        1348,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        5119,
+        68,
+        1347,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        5119,
+        68,
+        1346,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1519,
+    "place": "长春仙馆北汊桥",
+    "up": [
+      0,
+      -1
+    ],
+    "steps": [
+      [
+        876,
+        68,
+        2306,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        875,
+        68,
+        2306,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        874,
+        68,
+        2306,
+        "moss_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1472,
+    "place": "紫碧山房夹墙",
+    "up": [
+      0,
+      -1
+    ],
+    "steps": [
+      [
+        332,
+        69,
+        106,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        331,
+        69,
+        106,
+        "moss_block",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        330,
+        69,
+        106,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ]
+    ]
+  },
+  {
+    "g": 458,
+    "place": "采芝径北落坡",
+    "up": [
+      0,
+      1
+    ],
+    "steps": [
+      [
+        2224,
+        69,
+        605,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        2225,
+        69,
+        605,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1521,
+    "place": "长春仙馆西院北堤",
+    "up": [
+      0,
+      -1
+    ],
+    "steps": [
+      [
+        1043,
+        68,
+        2203,
+        "andesite",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        1042,
+        68,
+        2203,
+        "stone",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        1041,
+        68,
+        2203,
+        "tuff",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1083,
+    "place": "东桥外短廊",
+    "up": [
+      -1,
+      0
+    ],
+    "steps": [
+      [
+        3039,
+        69,
+        1816,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        3039,
+        69,
+        1815,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1552,
+    "place": "清夏斋南池直房",
+    "up": [
+      0,
+      -1
+    ],
+    "steps": [
+      [
+        2562,
+        69,
+        2611,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        2561,
+        69,
+        2611,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        2560,
+        69,
+        2611,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1530,
+    "place": "洞天深处岸房",
+    "up": [
+      0,
+      -1
+    ],
+    "steps": [
+      [
+        1702,
+        67,
+        2257,
+        "gravel",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        1701,
+        67,
+        2257,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1159,
+    "place": "秀云亭北山脚",
+    "up": [
+      -1,
+      0
+    ],
+    "steps": [
+      [
+        771,
+        67,
+        450,
+        "tuff",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        771,
+        67,
+        449,
+        "stone",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        771,
+        67,
+        448,
+        "stone",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1420,
+    "place": "问津西山腰",
+    "up": [
+      1,
+      0
+    ],
+    "steps": [
+      [
+        879,
+        67,
+        572,
+        "stone",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        879,
+        67,
+        573,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        879,
+        67,
+        574,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1578,
+    "place": "西爽村墙脚",
+    "up": [
+      1,
+      0
+    ],
+    "steps": [
+      [
+        2339,
+        68,
+        2652,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        2339,
+        68,
+        2653,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        2339,
+        68,
+        2654,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1566,
+    "place": "濂溪东岸山后石蹬",
+    "up": [
+      1,
+      0
+    ],
+    "steps": [
+      [
+        1278,
+        69,
+        832,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        1278,
+        69,
+        833,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1566,
+    "place": "濂溪东岸山后石蹬",
+    "up": [
+      1,
+      0
+    ],
+    "steps": [
+      [
+        1280,
+        70,
+        832,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        1280,
+        70,
+        833,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1566,
+    "place": "濂溪东岸山后石蹬",
+    "up": [
+      1,
+      0
+    ],
+    "steps": [
+      [
+        1283,
+        71,
+        832,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        1283,
+        71,
+        833,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1566,
+    "place": "濂溪东岸山后石蹬",
+    "up": [
+      1,
+      0
+    ],
+    "steps": [
+      [
+        1285,
+        72,
+        832,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        1285,
+        72,
+        833,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1566,
+    "place": "濂溪东岸山后石蹬",
+    "up": [
+      1,
+      0
+    ],
+    "steps": [
+      [
+        1288,
+        73,
+        832,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        1288,
+        73,
+        833,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1566,
+    "place": "濂溪东岸山后石蹬",
+    "up": [
+      1,
+      0
+    ],
+    "steps": [
+      [
+        1292,
+        74,
+        832,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        1292,
+        74,
+        833,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1566,
+    "place": "濂溪东岸山后石蹬",
+    "up": [
+      -1,
+      0
+    ],
+    "steps": [
+      [
+        1297,
+        74,
+        832,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        1297,
+        74,
+        833,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1566,
+    "place": "濂溪东岸山后石蹬",
+    "up": [
+      -1,
+      0
+    ],
+    "steps": [
+      [
+        1301,
+        73,
+        832,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        1301,
+        73,
+        833,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1566,
+    "place": "濂溪东岸山后石蹬",
+    "up": [
+      -1,
+      0
+    ],
+    "steps": [
+      [
+        1305,
+        72,
+        832,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        1305,
+        72,
+        833,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1566,
+    "place": "濂溪东岸山后石蹬",
+    "up": [
+      -1,
+      0
+    ],
+    "steps": [
+      [
+        1307,
+        71,
+        832,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        1307,
+        71,
+        833,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1566,
+    "place": "濂溪东岸山后石蹬",
+    "up": [
+      -1,
+      0
+    ],
+    "steps": [
+      [
+        1309,
+        70,
+        832,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        1309,
+        70,
+        833,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1532,
+    "place": "如园横沟北岸西阶",
+    "up": [
+      0,
+      -1
+    ],
+    "steps": [
+      [
+        4713,
+        67,
+        2247,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        4714,
+        67,
+        2247,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        4715,
+        67,
+        2247,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1532,
+    "place": "如园横沟北岸西阶",
+    "up": [
+      0,
+      -1
+    ],
+    "steps": [
+      [
+        4713,
+        68,
+        2243,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        4714,
+        68,
+        2243,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        4715,
+        68,
+        2243,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1534,
+    "place": "如园横沟北岸东阶",
+    "up": [
+      0,
+      -1
+    ],
+    "steps": [
+      [
+        4751,
+        67,
+        2248,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        4752,
+        67,
+        2248,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        4753,
+        67,
+        2248,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1534,
+    "place": "如园横沟北岸东阶",
+    "up": [
+      0,
+      -1
+    ],
+    "steps": [
+      [
+        4751,
+        68,
+        2244,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        4752,
+        68,
+        2244,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        4753,
+        68,
+        2244,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1534,
+    "place": "如园东三间前滩",
+    "up": [
+      0,
+      -1
+    ],
+    "steps": [
+      [
+        4830,
+        67,
+        2245,
+        "tuff",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        4831,
+        67,
+        2245,
+        "cobblestone",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        4833,
+        67,
+        2245,
+        "cobblestone",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        4834,
+        67,
+        2245,
+        "stone",
+        "air",
+        "stone_brick_slab"
+      ]
+    ]
+  },
+  {
+    "g": 1534,
+    "place": "如园东三间前滩",
+    "up": [
+      0,
+      -1
+    ],
+    "steps": [
+      [
+        4830,
+        68,
+        2241,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        4831,
+        68,
+        2241,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        4833,
+        68,
+        2241,
+        "grass_block",
+        "grass",
+        "stone_brick_slab"
+      ],
+      [
+        4834,
+        68,
+        2241,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ]
+    ]
+  },
+  {
+    "g": 582,
+    "place": "蓬岛东汀回望畅襟楼",
+    "up": [
+      1,
+      0
+    ],
+    "steps": [
+      [
+        2773,
+        69,
+        1308,
+        "grass_block",
+        "air",
+        "andesite_slab"
+      ],
+      [
+        2773,
+        69,
+        1309,
+        "stone",
+        "air",
+        "andesite_slab"
+      ]
+    ]
+  },
+  {
+    "g": 307,
+    "place": "曲院湖南船坞北檐外",
+    "up": [
+      -1,
+      0
+    ],
+    "steps": [
+      [
+        1867,
+        69,
+        2168,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        1867,
+        69,
+        2169,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ],
+      [
+        1867,
+        69,
+        2170,
+        "grass_block",
+        "air",
+        "stone_brick_slab"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,168 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>三园山水 · 自选断面</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f2e9;color:#203f39;font:15px/1.65 "Microsoft YaHei UI",sans-serif;margin:0;font-variant-numeric:tabular-nums}main{max-width:1440px;margin:auto;padding:18px 3.1vw 34px}header,nav,.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #9aaa96;margin-bottom:14px;padding-bottom:9px}h1,h2{font:600 29px/1.4 "Source Han Serif SC",SimSun,serif;margin:0}h2{font-size:22px}small,.muted{color:#536b60;font-size:13px}strong{color:#98452c}button,select{font:inherit;background:#fffcf4;border:1px solid #a2b4a8;color:#164036;padding:5px 10px;border-radius:4px;cursor:pointer;max-width:100%}button:hover,button.on{background:#195448;color:white}button:focus-visible,select:focus-visible{outline:3px solid #a85834}select{max-width:100%;min-width:0;flex:1}.layout{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(340px,1fr);gap:22px}.paper{background:#fffcf5;padding:15px 17px;border:1px solid #d5d8c8;border-radius:4px}.map{width:100%;aspect-ratio:11/8;position:relative;margin-top:9px;background:#eeeee1;border:1px solid #bdc8af}.map canvas{position:absolute;inset:0;height:100%;width:100%;cursor:crosshair}.north{position:absolute;right:2%;top:1%;pointer-events:none;letter-spacing:2px;font-weight:bold}p{margin:.55em 0}.legend{display:flex;gap:10px;align-items:center;margin:6px 0;flex-wrap:wrap;font-size:13px}.legend span{display:inline-flex;align-items:center;gap:5px}i{display:inline-block;width:16px;height:10px;border-radius:2px}#profile{display:block;width:100%;height:220px}input{width:100%;accent-color:#a54c33}#details{background:#ebeee3;border-left:3px solid #39715d;padding:8px 12px;min-height:66px;margin-top:8px}hr{border:0;border-top:1px solid #d3d7c9;margin:14px 0}details{margin-top:15px}summary{cursor:pointer;font-weight:600}#status{min-height:26px}.stat{font-size:17px;line-height:1.55}.wrap{max-width:78em}.mark{color:#a3482d}#read{min-height:45px}#error{font-size:18px;color:#963913}@media(max-width:900px){.layout{grid-template-columns:1fr;gap:10px}.paper{padding:12px}#profile{height:180px}body{font-size:14px}.stat{font-size:14px}main{padding:10px 3vw}h1{font-size:24px}}@media(max-width:500px){.bar button{padding:5px 8px}.map{margin-top:4px}#profile{height:166px}header{gap:5px}.bar{gap:5px}}
+.loc{margin:10px 0 0}.loc summary{cursor:pointer;color:#175548}.fields{display:grid;grid-template-columns:3.5em 1fr 1fr;align-items:center;gap:7px;margin:7px 0}.fields input{padding:6px;width:100%;border:1px solid #c7c3aa;border-radius:3px;background:#fffef8;font:inherit;min-width:0;color:inherit}.fields label{display:grid;grid-template-columns:1.15em 1fr;align-items:center;min-width:0}.fields button{grid-column:2/-1}.loc p{margin:6px 0}.bar{flex-wrap:wrap}.bar select{flex-basis:55%}
+</style><main>
+<header><div><small>圆明园三园　／　第 __VERSION__ 版</small><h1>山水之间 · 自选断面</h1></div><div>园内旱地 __CELLS__ 格　<span class="muted">北在上，东在右</span></div></header>
+<div id="error">正在展开本机地形数据…</div>
+<div class="layout"><section>
+<nav><button id="after" class="on">本版地势</button><button id="before">调坡前</button><button id="diff">升降</button><label><input style="width:auto" type="checkbox" id="strokes"> __N__ 条山脊参考线</label><label><input style="width:auto" type="checkbox" id="places" checked> 地名</label></nav>
+<div class="map"><canvas id="base" width="1408" height="1024"></canvas><canvas aria-label="三园地势图，依次点选起点和终点" id="ink" width="1408" height="1024"></canvas><div class="north">↑ 北</div></div>
+<div class="legend" id="colors"></div><div id="read" class="muted"></div>
+</section>
+<aside class="paper">
+<div class="bar"><button id="prev" aria-label="上一条">‹</button><select id="pick" aria-label="选择断面"></select><button id="next" aria-label="下一条">›</button></div>
+<hr><h2 id="name">西北至东南</h2><p class="muted" id="src"></p>
+<div class="stat" id="summary"></div>
+<canvas id="profile" aria-label="沿线地形高度对比"></canvas>
+<div class="legend"><span><i style="background:#185747"></i>本版地表</span><span><i style="background:#986c50"></i>整地前</span><span><i style="background:#5997ab"></i>水面</span></div>
+<input id="cursor" type="range" min="0" value="0" aria-label="逐格查看沿线高度">
+<div id="details"></div>
+<hr><div class="bar"><button id="custom">在图上选两点</button><button id="reverse">反向</button><button id="clear">复位</button><button id="csv">导出断面</button></div><details class="loc"><summary>按游戏坐标取直线</summary>
+<form class="fields" id="loc">
+<span>起点</span><label>X<input id="x1" type="number" step="1" required min="0" max="5631" aria-label="起点 X"></label><label>Z<input id="z1" type="number" step="1" required min="0" max="4095" aria-label="起点 Z"></label>
+<span>终点</span><label>X<input id="x2" type="number" step="1" required min="0" max="5631" aria-label="终点 X"></label><label>Z<input id="z2" type="number" step="1" required min="0" max="4095" aria-label="终点 Z"></label>
+<button type="submit">绘制两点间的直线断面</button></form>
+<p class="muted">X 向东，由 0 至 5631。Z 向南，由 0 至 4095。输入整数格。按坐标取直线不会沿山脊转折。</p></details>
+<p id="status" role="status" class="muted" aria-live="polite"></p>
+</aside></div>
+<details open class="wrap"><summary>读图与依据</summary>
+<p>地图每 4 格取一个显示点，断面从 5,632 × 4,096 的完整地形格网逐格读取。点「在图上选两点」，先取起点再取终点。拖动断面下方的滑块，红点随之移动。园外空白不计入地表高低。外河和宫门南扇面湖用来定位，宫前用地单独计入断面。地形图中河湖统一以水面 Y 65 表示。</p>
+<p>这里的 Y 是土坡表层方块的高度。建筑台基、屋顶、独立叠石、树冠和后加踏步另计。整地前后来自同一版的两个生成步骤。保护区包括建筑、岸口和已核游线等不参与升降的位置。图中山脊是推拟走向，长线经过水口、平地或院落时会中断起伏。</p>
+<p>资料 586《圆明园格局详解》文件第 110 至 113、122 至 128 页，结合资料 576、579、581 的岸线和山水关系复核。每条参考线列出主要对照页，线名按位置拟写。“调坡前”与“本版地势”显示同一版地形叠加区域起伏前后的两组高度。各图比例与年代不一，只表示相对高低，不能换算为清代实测海拔。剖面图纵向放大，图上坡角不能直接用于测量。导出的 CSV 按断面顺序保留每个采样点的坐标和升降。沿线距离按各折段的平面长度累计，不含爬升。</p></details></main>
+<script>
+const axes=__AXES__,compressed="__ZIP__";
+
+const E=id=>document.getElementById(id),W=5632,H=4096,M=W*H,ctx=E('base').getContext('2d'),lay=E('ink').getContext('2d');
+const lines=[['西北至东南',[586,111],0,0,[[129,181],[3029,1883]]],['三园东西向',null,0,0,[[122,1480],[5022,1480]]],['北岸到绮春园',null,0,0,[[2690,150],[2690,3610]]],...axes];
+let A,B,mode='after',current=0,pts=[],arr=[],pending=false,origin=null,len=0,charts={},custom=null;
+const col=['#517b69','#8ca77c','#c2c893','#dcc38b','#b78855','#78563d','#447e93'],levels=['65–67','68–69','70–72','73–75','76–79','80+','水面'],diff=['#356781','#8cb2bf','#e2dfc7','#d69564','#a04123','#447e93'],labs=['降 ≥3','降 1–2','持平','升 1–2','升 ≥3','水面'];
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+function map(){
+ const P=mode==='diff'?diff:col,colors=P.map(rgb),keys=mode==='diff'?labs:levels;
+ E('colors').innerHTML=P.map((t,i)=>'<span><i style="background:'+t+'"></i>'+keys[i]+'</span>').join('');
+ for(let k of ['before','after','diff'])E(k).classList.toggle('on',mode===k);
+ if(charts[mode]){ctx.putImageData(charts[mode],0,0);return}
+ let D=ctx.createImageData(1408,1024),j=0;
+ for(let z=2;z<H;z+=4)for(let x=2;x<W;x+=4){
+  let k=z*W+x,v=A[k]&127,o=B[k]&127,u=mode==='before'?o:v,inc=v-o;
+  const chosen=mode==='diff'?(inc<-2?0:inc<0?1:inc===0?2:inc<=2?3:4):(u<=67?0:u<=69?1:u<=72?2:u<=75?3:u<=79?4:5);
+  const c=!v?[240,237,224]:v===1?colors.at(-1):colors[chosen];
+  let q=0;
+  if(v>1&&mode!=='diff'&&z>4&&x>4){
+   let b=mode==='before'?B:A,m=b[k-W*4]&127,l=b[k-4]&127;
+   q=Math.max(-33,Math.min(33,((m>1?u-m:0)+(l>1?u-l:0))*5));
+  }
+  for(let s of c)D.data[j++]=s+q;D.data[j++]=255;
+ }
+ ctx.putImageData(D,0,0);charts[mode]=D;
+}
+function sample(x,z){
+ const i=z*W+x,v=A[i]&127;
+ return {x,z,v:v===1?65:v,b:B[i]===1?65:B[i]&127,ext:B[i]>127,wet:v===1,p:A[i]>127};
+}
+function line(c,points,color,w){
+ c.strokeStyle=color;c.lineJoin='round';c.lineCap='round';c.lineWidth=w;c.beginPath();
+ points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.stroke()
+}
+function dot(x,y,col,r){
+ lay.beginPath();lay.arc(x/4,y/4,r,0,Math.PI*2);lay.fillStyle=col;lay.fill();lay.strokeStyle='white';lay.lineWidth=2.6;lay.stroke()
+}
+function overlay(){
+ lay.clearRect(0,0,1408,1024);
+ if(E('strokes').checked)for(let row of axes)line(lay,row.at(-1).map(([x,z])=>[x/4,z/4]),'#65422aba',2);
+ if(E('places').checked){
+ const names=[[184,212,'紫碧山房'],[786,1570,'万方安和'],[1304,2036,'九洲清晏'],[1296,2670,'大宫门'],[2370,223,'若帆之阁'],[2708,1268,'蓬岛瑶台'],[3920,648,'海晏堂'],[4232,1484,'含经堂'],[4692,2088,'如园'],[3844,3176,'迎晖殿']];
+ let s=lay.clientWidth<525?36:25;lay.font='600 '+s+'px "Microsoft YaHei UI",sans-serif';lay.textBaseline='middle';lay.textAlign='left';
+ for(let [x,z,k]of names){
+  let w=lay.measureText(k).width,u=x/4+12,v=z/4;if(u+w>1398)u=x/4-13-w;
+  lay.lineWidth=6;lay.lineJoin='round';lay.strokeStyle='#fffbeaee';lay.strokeText(k,u,v);lay.fillStyle='#19382f';lay.fillText(k,u,v);
+  dot(x,z,'#153f34',5)
+ }
+ }
+ const p=pts.map(([x,z])=>[x/4,z/4]);line(lay,p,'#fff9e9',6.4);line(lay,p,'#91351a',3.6);
+ dot(...pts[0],'#113d33',8);dot(...pts.at(-1),'#713520',8);
+ let a=arr[+E('cursor').value];if(a)dot(a.x,a.z,'#f34920',10);
+ if(origin)dot(...origin,'#142e27',12)
+}
+function plot(){
+ if(!arr.length)return;
+ const t=E('profile'),w=t.clientWidth,h=t.clientHeight,c=t.getContext('2d'),scale=Math.min(3,devicePixelRatio||1);
+ t.width=Math.floor(w*scale);t.height=Math.floor(h*scale);c.scale(scale,scale);
+ let L=28,R=w-12,B=h-23,T=10,X=i=>L+(R-L)*arr[i].d/len,Y=v=>B-(v-63)*(B-T)/28;
+ c.fillStyle='#596b60';c.font='11px sans-serif';c.textAlign='right';
+ for(let v of [65,70,75,80,85,90]){const y=Y(v);line(c,[[L,y],[R,y]],'#d9ded2',1);c.fillText(v,L-5,y+4)}
+ c.textAlign='left';c.fillText('0',L,h-5);c.textAlign='right';c.fillText(Math.round(len)+' 格',R,h-5);
+ for(let [key,col,dash] of [['b','#986c50',[4,3]],['v','#185747',[]]]){
+  let seg=[];c.setLineDash(dash);
+  const emit=()=>{if(seg.length)line(c,seg,col,key==='v'?1.7:1.2);seg=[]};
+  arr.forEach((v,i)=>{if(v.wet||!v.v)emit();else seg.push([X(i),Y(v[key])])});emit()
+ }
+ c.setLineDash([]);
+ let x0=-1;for(let i=0;i<=arr.length;i++){if(arr[i]?.wet){if(x0<0)x0=i}else if(x0>=0){line(c,[[X(x0),Y(65)],[X(i-1),Y(65)]],'#4787a3',3);x0=-1}}
+ let i=+E('cursor').value,q=X(i);line(c,[[q,T],[q,B]],'#b2462b',1.4);
+}
+
+function desc(a){return 'X '+a.x+'　Z '+a.z+'　'+(!a.v?'园外未采样':a.wet?'水面 Y 65':'地面 Y '+a.v+'　整地前 '+a.b+(a.ext?'　宫前地面':a.p?'　保护地面':''))}
+function cursor(){
+ let i=+E('cursor').value,a=arr[i];E('details').textContent='沿线 '+Math.round(a.d)+' 格　'+desc(a);overlay();plot()
+}
+function select(index,reverse=false){
+ pending=false;origin=null;E('custom').classList.remove('on');E('pick').value=String(index);
+ current=index;let row=lines[index];pts=row[4].slice();if(reverse)pts.reverse();arr=[];len=0;
+ for(let n=1;n<pts.length;n++){
+  let [x,z]=pts[n-1],[a,b]=pts[n],dx=a-x,dz=b-z,l=Math.hypot(dx,dz),N=Math.max(Math.abs(dx),Math.abs(dz));
+  if(!N)continue;
+  for(let j=n===1?0:1;j<=N;j++)arr.push({...sample(Math.round((x*N+j*dx)/N),Math.round((z*N+j*dz)/N)),d:len+l*j/N});
+  len+=l
+ }
+ for(let [key,val] of Object.entries({x1:pts[0][0],z1:pts[0][1],x2:pts.at(-1)[0],z2:pts.at(-1)[1]})) E(key).value=val;
+ const dry=arr.filter(q=>q.v&&!q.wet).map(q=>q.v),mx=Math.max(...dry),mn=Math.min(...dry);
+ E('name').textContent=row[0];E('src').textContent=(row[1]?'对照资料 '+row[1][0]+' · 文件第 '+row[1][1]+' 页':'地图选线')+'　'+pts[0].join(', ')+' → '+pts.at(-1).join(', ');
+ E('summary').textContent='全长约 '+Math.round(len)+' 格　'+(dry.length?'旱地 Y '+mn+' 至 '+mx+'　高差 '+(mx-mn)+' 格':'沿线没有园内旱地');
+ E('cursor').max=arr.length-1;E('cursor').value=dry.length?arr.findIndex(a=>a.v===mx&&!a.wet):0;
+ E('status').textContent='断面起点为绿色圆点。点剖面或移动滑块查看位置。';
+ E('read').textContent='移动指针查看地图坐标。点地图可定位到所选断面上最近的一格。';cursor()
+}
+function coords(e,t){let box=t.getBoundingClientRect();return [Math.max(0,Math.min(W-1,Math.floor((e.clientX-box.left)*W/box.width))),Math.max(0,Math.min(H-1,Math.floor((e.clientY-box.top)*H/box.height)))]}
+function straight(a,b){
+ if(a[0]===b[0]&&a[1]===b[1]){E('status').textContent='请给出两个不同的端点。';return}
+ if(custom===null){custom=lines.length;E('pick').add(new Option('自选断面',String(custom)))}
+ lines[custom]=['自选断面',null,0,0,[a,b]];select(custom)
+}
+function download(){
+ let rows=[['沿线距离_格','X','Z','类别','本版表面Y','整地前Y','升降_格','保护地面']];
+ for(let a of arr)rows.push([a.d.toFixed(3),a.x,a.z,!a.v?'园外未采样':a.wet?'水面':a.ext?'宫前地面':'园内旱地',a.wet?65:(a.v||''),a.wet?65:(a.b||''),a.wet||!a.v?'':a.v-a.b,a.v&&!a.wet?Number(!!a.p):'']);
+ let blob=new Blob(['\ufeff'+rows.map(a=>a.join(',')).join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'}),a=document.createElement('a');
+ a.href=URL.createObjectURL(blob);a.download='三园断面_'+pts[0].join('_')+'至'+pts.at(-1).join('_')+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+}
+function bind(){
+ E('loc').onsubmit=e=>{e.preventDefault();straight([+E('x1').value,+E('z1').value],[+E('x2').value,+E('z2').value])};
+ E('csv').onclick=download;
+ E('pick').replaceChildren(...lines.map((a,i)=>new Option(a[0],String(i))));
+ E('pick').onchange=e=>select(+e.target.value);
+ E('prev').onclick=()=>select((current+lines.length-1)%lines.length);E('next').onclick=()=>select((current+1)%lines.length);
+ E('cursor').oninput=cursor;E('strokes').onchange=overlay;E('places').onchange=overlay;
+ E('clear').onclick=()=>{E('strokes').checked=false;E('places').checked=true;mode='after';map();select(0)};
+ E('reverse').onclick=()=>select(current,pts[0]===lines[current][4][0]);
+ for(let k of ['before','after','diff'])E(k).onclick=()=>{mode=k;map()};
+ E('custom').onclick=()=>{pending=!pending;origin=null;E('custom').classList.toggle('on',pending);E('status').textContent=pending?'请在地图上点选起点。':'已退出选线。';overlay()};
+ E('ink').onpointermove=e=>E('read').textContent=desc(sample(...coords(e,E('ink'))));
+ E('ink').onclick=e=>{
+  const p=coords(e,E('ink'));
+  if(pending){if(!origin){origin=p;E('status').textContent='起点 '+p.join(', ')+'。再点一处确定终点。';overlay();return}
+   if(p[0]===origin[0]&&p[1]===origin[1]){E('status').textContent='两个端点重合，请重选终点。';return}
+   straight(origin,p);return
+  }
+  let k=0,m=Infinity;for(let i=0;i<arr.length;i++){let a=arr[i],l=(a.x-p[0])**2+(a.z-p[1])**2;if(l<m){m=l;k=i}}
+  E('cursor').value=k;cursor()
+ };
+ E('profile').onclick=e=>{const r=E('profile').getBoundingClientRect();let target=Math.max(0,Math.min(1,(e.clientX-r.left-28)/(r.width-40)))*len,k=0;for(let i=1;i<arr.length;i++)if(Math.abs(arr[i].d-target)<Math.abs(arr[k].d-target))k=i;E('cursor').value=k;cursor()};
+ window.addEventListener('resize',cursor);
+}
+async function run(){
+ const raw=Uint8Array.from(atob(compressed),c=>c.charCodeAt(0)),buf=await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+ if(buf.byteLength!==M*2)throw Error('数据长度异常');A=new Uint8Array(buf,0,M);B=new Uint8Array(buf,M,M);bind();map();select(0);E('error').hidden=true
+}
+run().catch(e=>E('error').textContent='请用支持本地 gzip 解压的新版 Edge 或 Chrome 打开。'+e.message);
+</script></html>

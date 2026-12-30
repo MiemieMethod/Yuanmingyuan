@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%231b5c55' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23fcf4cf' d='M4 26L9 5l5 21m4 0L23 5l5 21'/%3E%3C/svg%3E">
+<title>大水法双塔 · 圆明三园</title>
+<link rel="stylesheet" href="双塔/水法.css">
+</head>
+<body>
+<header>
+ <a class="home" href="三园漫游.html" aria-label="回到圆明三园漫游"><svg width="38" height="38" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M5 40H43M9 37L13 13L17 37M31 37L35 13L39 37M2 37Q5 -10 13 13Q18 -9 22 37M26 37Q30 -9 35 13Q43 -10 46 37M10 31H16M32 31H38M11 25H15M33 25H37M11 19H15M33 19H37"/></svg><span>圆明三园<small>长春园 · 西洋楼</small></span></a>
+ <nav aria-label="双塔图册"><a href="#shape" aria-current="page">观双塔</a><a href="#count">数水管</a><a href="#scale">量池心</a><a href="#papers">对原图</a><a href="#walk">走池岸</a></nav>
+ <a href="大水法.html" class="other">鹿犬池 <span>↗</span></a>
+</header>
+<main>
+<section id="shape" class="page">
+ <div class="stage" id="stage">
+  <canvas id="model" tabindex="0" aria-label="双塔三维模型，拖动旋转，滚轮缩放，也可用方向键或加减号"></canvas>
+  <img id="rescue" class="rescue" src="双塔/细部/wfull.webp" alt="西塔与直喷" hidden>
+  <div class="row topPos"><div class="toggle" id="side"><button data-id="0">西塔</button><button data-id="1">东塔</button></div>
+    <div class="tools"><button id="turn" title="缓慢转动模型">环视</button><button id="animate">水光</button><button id="restore">复位</button></div></div>
+  <div class="dock"><button id="plus" aria-label="放大">＋</button><button id="minus" aria-label="缩小">−</button></div>
+  <div class="bottomPos"><div class="caption"><span id="shot">全塔</span><span id="angle">南</span></div>
+   <div id="poses" class="row"></div>
+   <div class="hint" id="how">拖动转向　滚轮缩放　双指开合　双击复位</div>
+  </div>
+ </div>
+ <aside class="story">
+  <div class="eyebrow"><span class="seal">十五</span> 西洋楼铜版图 · 大水法正面</div>
+  <h1>大水法双塔</h1>
+  <p class="lede">西塔的鱼向东，东塔的鱼向西。顺着两条鱼的目光，正好望向中间那座鹿犬池。</p>
+  <div class="seam"></div>
+  <h2 id="piece">十三层方塔</h2><p id="about"></p>
+  <div id="focusBlock" class="row"><button id="isolate">标出部件</button><button id="lookPaper">看原图 ↗</button><button id="lookEye">看池岸 ↗</button></div>
+  <div class="groupHead"><h3>试水</h3><small id="total"></small></div>
+  <div id="jets" class="keys"></div>
+  <div class="row options"><label><input type="checkbox" id="rim" checked> 池岸</label><label><input type="checkbox" id="pipes" checked> 管座</label><label><input type="checkbox" id="dark"> 暮色</label><label class="slider">光向 <input type="range" min="-179" max="180" value="44" id="sun"></label></div>
+  <div class="copyline"><code id="doCode">/function ymy:spires</code><button data-copy="doCode">复制</button></div>
+  <p class="fine" id="shapeNote">先用 <button id="entryCmd" class="textCmd" data-copy="entryCmd">/function ymy:spires</button> 到池边。点 <button id="trialCmd" class="textCmd" data-copy="trialCmd">/function yspire:play</button> 可复制试水指令。同池玩家共享开关。图解显示交付存档里的几何形状，光照独立计算。</p>
+ </aside>
+</section>
+<section id="count" class="page" hidden>
+ <div class="desk">
+  <div class="row toolbar"><div class="toggle" id="location"><button data-id="0">西池</button><button data-id="1">东池</button></div>
+   <div class="toggle" id="filter"><button data-id="0">全部</button><button data-id="48">外圈</button><button data-id="32">内圈</button><button data-id="8">大管</button></div>
+  </div>
+  <div class="figure"><svg id="plan" viewBox="-26 -26 672 672" role="group" aria-label="池面管口坐标图，点击或用方向键逐口查看"></svg></div>
+  <div class="legend"><span>● 外圈小管 48</span><span>◎ 内圈小管 32</span><span>◆ 大管 8</span></div>
+ </div>
+ <aside class="story"><div class="eyebrow">喷管位置 · 上北下南</div>
+  <h1>八大八十小</h1>
+  <p class="lede">记载列出大小两种喷管。铜版能看出高低两列，却没有给出每个管口的坐标。这里按每池八大、八十小试排。原文是否指两池合计，仍有疑问。</p>
+  <div class="groupHead"><h2 id="portTitle"></h2><div class="pair"><button id="prevPort" aria-label="上一管">←</button><button id="nextPort" aria-label="下一管">→</button></div></div>
+  <div id="portData" class="metrics"></div>
+  <div class="row"><button id="portView" class="solid">转到这一管</button><button id="sourceText">查原文 ↗</button></div>
+  <p class="fine">图中每格对应游戏里的一格。脚心标的是池底方块上表面中心。直束高度从管口量到上方回卷前，顶端水花另计。水六尺的指向未定，这里只据它估小管水高。</p>
+  <button class="proofPhoto" data-img="双塔/细部/lotus.webp"><img loading="lazy" src="双塔/细部/lotus.webp" alt="大管莲瓣与小管莲托"><span>管座细部　＋</span></button>
+ </aside>
+</section>
+<section id="scale" class="page" hidden>
+ <div class="desk tan">
+  <div class="row toolbar"><div id="sheet" class="toggle"><button data-id="0">西池</button><button data-id="1">东池</button></div><div id="axis" class="toggle"><button data-id="ew">东西向</button><button data-id="ns">南北向</button></div></div>
+  <div id="overlay"><svg id="ruler" role="img" aria-label="图四十八池边及方心测线"></svg></div>
+  <div class="legend"><span>朱线　方心</span><span>青线　池口</span><label><input id="unmark" type="checkbox"> 隐去标线</label></div>
+ </div>
+ <aside class="story">
+  <div class="eyebrow">平面量读 · 图四十八</div><h1>方心多大</h1>
+  <p class="lede">先找两条池边墨线，再量中间小方框。把池口在模型中的宽度定为三十四格，方心就能按比例换算。</p>
+  <h2 id="reading"></h2><p id="derive"></p>
+  <div id="values"></div>
+  <p>三条完整测线的中位值为 6.949 格，塔脚取七格见方。上部檐口和石饰可挑出。原先十一格的方座挡住了不少水面。</p>
+  <button id="scan">看这页地样 ↗</button>
+  <p class="fine">两段扫描拼接处有裁切。东池西侧只剩半幅，这条线不参加取中。模型宽度来自池岸格点，七格是比例推算值，不能当成遗址实测。</p>
+ </aside>
+</section>
+<section id="papers" class="page" hidden>
+ <div class="desk paper">
+  <div class="row toolbar"><b id="docNo"></b><div class="pair"><button id="docPrev" aria-label="前一页">←</button><button id="docNext" aria-label="后一页">→</button><button id="zoomPaper">看大图 ＋</button></div></div>
+  <button type="button" id="paperZoom" class="frame"><img id="paperImage" alt=""></button>
+  <div id="bookline" class="legend"></div>
+ </div>
+ <aside class="story">
+  <div class="eyebrow" id="sourceLine"></div><h1 id="archiveTitle">图证</h1>
+  <p id="archiveNote" class="lede"></p>
+  <div id="archiveLinks" class="row"></div>
+  <div id="volumes"></div>
+  <details><summary>查原文件与截取范围</summary><div id="origin"></div></details>
+ </aside>
+</section>
+<section id="walk" class="page" hidden>
+ <div class="desk coast">
+  <div class="row toolbar"><div id="season" class="toggle"></div><button id="largeView">放大 ＋</button></div>
+  <button id="photoZoom" class="frame"><img id="photo" alt=""></button>
+  <div class="row strip"><button id="eyePrev" aria-label="上一景">←</button><div id="album"></div><button id="eyeNext" aria-label="下一景">→</button></div>
+ </div>
+ <aside class="story">
+  <div class="eyebrow" id="cameraType"></div><h1 id="viewTitle"></h1>
+  <p class="lede" id="note"></p>
+  <div id="mInfo"></div>
+  <div class="copyline"><code id="visitCode"></code><button data-copy="visitCode">复制</button></div>
+  <div id="viewPairs" class="row"></div>
+  <h3>沿池横穿</h3><p>从西塔向东塔走，经过观水法前的石铺地。路线双向都能用。起点沿用园内步行导览。</p>
+  <div class="copyline"><code id="westGo">/function ywalk:go/563</code><button data-copy="westGo">复制</button></div>
+  <div class="copyline"><code id="eastGo">/function ywalk:go/564</code><button data-copy="eastGo">复制</button></div>
+  <p class="fine">站位用游戏中的脚面坐标。开水和收水均为 Java 存档模型的离线光照预览。方块版对应 Archivox 总装，不含 Java 展示实体。</p>
+ </aside>
+</section>
+</main>
+<dialog id="viewer">
+ <div class="row"><span id="vTitle"></span><button id="smaller" aria-label="缩小图页">−</button><button id="larger" aria-label="放大图页">＋</button><button id="fit">适合窗口</button><button id="close">关闭</button></div>
+ <div id="scroller"><img id="enlarged" alt=""></div>
+</dialog>
+<div role="status" id="status"></div>
+<script src="双塔/回读.js"></script><script src="双塔/投影.js"></script><script src="双塔/光照.js"></script><script src="双塔/图解.js"></script>
+</body></html>

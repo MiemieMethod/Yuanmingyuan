@@ -1,0 +1,492 @@
+[
+ {
+  "g": 1735,
+  "place": "刻漏钟楼西立石与散石",
+  "up": [
+   -1,
+   0
+  ],
+  "steps": [
+   [
+    1322,
+    69,
+    1464,
+    "tuff",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    1322,
+    69,
+    1463,
+    "stone",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1781,
+  "place": "远瀛观后北渠暗段",
+  "up": [
+   0,
+   1
+  ],
+  "steps": [
+   [
+    4220,
+    68,
+    501,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    4221,
+    68,
+    501,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    4222,
+    68,
+    501,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1700,
+  "place": "方河北岸转东侧沟",
+  "up": [
+   0,
+   1
+  ],
+  "steps": [
+   [
+    4693,
+    68,
+    579,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    4694,
+    68,
+    579,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    4695,
+    68,
+    579,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 56,
+  "place": "林虚桂静后殿及两厢",
+  "up": [
+   0,
+   -1
+  ],
+  "steps": [
+   [
+    953,
+    69,
+    2285,
+    "grass_block",
+    "air",
+    "stone_brick_slab"
+   ],
+   [
+    952,
+    69,
+    2285,
+    "grass_block",
+    "air",
+    "stone_brick_slab"
+   ],
+   [
+    951,
+    69,
+    2285,
+    "grass_block",
+    "air",
+    "stone_brick_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1764,
+  "place": "福园门外横沟西段",
+  "up": [
+   0,
+   -1
+  ],
+  "steps": [
+   [
+    1931,
+    67,
+    2552,
+    "tuff",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    1930,
+    67,
+    2552,
+    "andesite",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    1929,
+    67,
+    2552,
+    "stone",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1765,
+  "place": "舍卫城北濠桥",
+  "up": [
+   0,
+   1
+  ],
+  "steps": [
+   [
+    1890,
+    68,
+    701,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    1891,
+    68,
+    701,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    1892,
+    68,
+    701,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1694,
+  "place": "长青洲",
+  "up": [
+   0,
+   -1
+  ],
+  "steps": [
+   [
+    1803,
+    68,
+    525,
+    "coarse_dirt",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    1802,
+    68,
+    525,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    1801,
+    68,
+    525,
+    "andesite",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1712,
+  "place": "夹镜鸣琴隔河南岸短屋",
+  "up": [
+   0,
+   1
+  ],
+  "steps": [
+   [
+    2658,
+    70,
+    1995,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    2659,
+    70,
+    1995,
+    "moss_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    2660,
+    70,
+    1995,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1762,
+  "place": "藻园门外河西岸三处水口",
+  "up": [
+   -1,
+   0
+  ],
+  "steps": [
+   [
+    4,
+    67,
+    2470,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    4,
+    67,
+    2469,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    4,
+    67,
+    2468,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1773,
+  "place": "万花阵后山北进水口",
+  "up": [
+   1,
+   0
+  ],
+  "steps": [
+   [
+    3569,
+    68,
+    135,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    3569,
+    68,
+    136,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    3569,
+    68,
+    137,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1727,
+  "place": "一堂和气前抱厦与东厢",
+  "up": [
+   0,
+   1
+  ],
+  "steps": [
+   [
+    1888,
+    69,
+    558,
+    "grass_block",
+    "air",
+    "stone_brick_slab"
+   ],
+   [
+    1889,
+    69,
+    558,
+    "grass_block",
+    "air",
+    "stone_brick_slab"
+   ],
+   [
+    1890,
+    69,
+    558,
+    "grass_block",
+    "air",
+    "stone_brick_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1590,
+  "place": "含晖马道西冈垣下1",
+  "up": [
+   0,
+   1
+  ],
+  "steps": [
+   [
+    2209,
+    69,
+    2712,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    2210,
+    69,
+    2712,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1590,
+  "place": "含晖马道西冈垣下2",
+  "up": [
+   0,
+   1
+  ],
+  "steps": [
+   [
+    2202,
+    70,
+    2746,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1590,
+  "place": "含晖马道西冈垣下3",
+  "up": [
+   0,
+   1
+  ],
+  "steps": [
+   [
+    2202,
+    71,
+    2788,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1590,
+  "place": "含晖马道西冈垣下4",
+  "up": [
+   0,
+   -1
+  ],
+  "steps": [
+   [
+    2202,
+    71,
+    2806,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1590,
+  "place": "含晖马道西冈垣下5",
+  "up": [
+   0,
+   -1
+  ],
+  "steps": [
+   [
+    2201,
+    70,
+    2817,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    2202,
+    70,
+    2817,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1590,
+  "place": "含晖马道西冈垣下6",
+  "up": [
+   0,
+   -1
+  ],
+  "steps": [
+   [
+    2201,
+    69,
+    2827,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ }
+]

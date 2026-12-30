@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><title>从北台下石阶 · 泽兰堂</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f1e6;color:#222d26;font:15px/1.62 "Source Han Sans CN","Microsoft YaHei",sans-serif;--seal:#983b2c;--moss:#0e544d;--line:#d3c8b5;--ser:STSong,"SimSun",serif;--pale:#fffaf0}
+a{color:var(--moss);text-decoration:none}a:hover{text-decoration:underline}button,a{touch-action:manipulation}
+button{font:inherit;line-height:1.35;font-size:14px;border:1px solid var(--line);background:#fffaf0;color:inherit;cursor:pointer;padding:.6em .9em;border-radius:2px}
+button[aria-pressed=true]{background:var(--moss);color:white;border-color:var(--moss)}
+button:hover{box-shadow:inset 0 0 0 1px var(--moss)}:focus-visible{outline:3px solid #c26c20;outline-offset:3px}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--ser);font-weight:600;line-height:1.3}h1{font-size:clamp(32px,3vw,48px);letter-spacing:.06em}h2{font-size:24px}h3{font-size:20px}
+nav,.row,.spread,.buttons,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.spread,nav,footer{justify-content:space-between}
+.buttons{gap:4px}nav,footer{border-block:1px solid var(--line);padding:14px 0}nav{border-top:0}nav,footer,.fine,.sub{font-size:13px;color:#5d6259}
+main{width:min(1500px,95vw);margin:auto;padding-bottom:30px}
+header{margin:30px 0 24px;display:grid;gap:.7em}.tag{font-size:13px;color:var(--seal);letter-spacing:.14em}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;border-top:2px solid #344d44;gap:0;background:var(--pale)}
+article{padding:20px 22px;min-width:0}aside{padding:20px;display:flex;flex-direction:column;gap:14px;border-left:1px solid var(--line);background:#f2ebdc}
+small,.source{color:#635a4e}
+#sheet{width:100%;display:block;background:#eee6d4;margin:16px 0 10px;border:1px solid var(--line);cursor:crosshair;touch-action:pan-y}
+.key{display:inline-block;vertical-align:middle;width:16px;height:3px;background:#973622;margin-inline:0 5px}.key.model{background:#067267}
+#ruler{width:100%;display:block;cursor:crosshair;touch-action:pan-y;margin-top:6px}
+svg text{font-family:"Microsoft YaHei",sans-serif;font-size:15px;user-select:none}
+.line{height:1px;background:var(--line);margin:20px 0}.strip{padding:12px 0 0;border-top:1px solid var(--line)}
+#num{font:600 28px/1.3 var(--ser);color:var(--moss)}
+#steps{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}#steps button{font:500 14px/1 monospace;padding:9px 3px}
+#values{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#values div{border-top:1px solid var(--line);padding-top:7px}#values b{display:block;font-size:18px;font-variant-numeric:tabular-nums;font-weight:600}
+code{font-size:13px;white-space:normal;overflow-wrap:anywhere;color:#234840}
+.caption{color:var(--moss);font-size:14px}#foot{min-height:60px}
+.read{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:32px;margin:32px 0}.read h3{margin-bottom:12px}.read p{font-size:14px;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid var(--line);padding:6px 0}th:first-child,td:first-child{text-align:left}th{font-weight:500;color:#405a50}
+#zoom{width:100%;height:auto;display:block;margin-top:5px;border:1px solid #d3c8b5}
+.note{background:#e8eddf;padding:12px;color:#20524e;font-size:14px}
+@media(max-width:1020px){.layout{grid-template-columns:1fr 288px}article,aside{padding:13px}.read{gap:16px}.read p{font-size:13px}}
+@media(max-width:800px){.layout,.read{grid-template-columns:1fr}.read{gap:22px}aside{border-left:0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;align-items:start}aside>*{grid-column:1/-1}#steps,#values{grid-column:auto}header{margin:18px 0}#steps{grid-template-columns:repeat(5,1fr)}.zoomBox{max-width:390px}.spread{gap:7px}.buttons button{font-size:13px}}
+@media(max-width:570px){main{width:96vw;padding-inline:3px}article,aside{padding:12px}#steps,#values{grid-column:1/-1}#steps{grid-template-columns:repeat(6,1fr)}#ruler{min-height:90px}.read,header,nav,footer{padding-inline:6px}nav a{font-size:13px}.tag{letter-spacing:.05em}.fine{font-size:12px}h2{font-size:21px}h1{font-size:29px}.read{margin:23px 0}.row{gap:6px}}
+</style></head>
+<body><main>
+<nav><div class="row"><a href="三园漫游.html">三园漫游</a> / <a href="洋门与夹道.html#walk">洋门与夹道</a> / 泽兰堂北台</div><div class="row"><a href="三园步行.html">步行路线 ↗</a><a href="资料回查.html#3">资料 3 ↗</a></div></nav>
+<header><p class="tag">长春园　/　样式房图档　/　样 076-3</p><h1>从泽兰堂北台下石阶</h1><p>穿过明间圆光门，正前方的石栏向里弯。左、右两跑石阶向东西分下，再折北通往西洋楼。</p></header>
+<div class="layout"><article>
+<div class="spread"><div class="buttons"><button id="pg0">文件第 75 页</button><button id="pg1">文件第 76 页</button></div><div class="buttons"><button id="raw">原图</button><button id="ink">读线</button><button id="both">叠看</button></div></div>
+<svg id="sheet" viewBox="0 0 1138 485" role="img" aria-label="泽兰堂北台地盘与两侧分格。上北下南，左西右东"></svg>
+<div class="spread fine"><div><i class="key"></i>图上分线　 <i class="key model"></i>游戏边界</div><span id="sheetInfo"></span></div>
+<div class="line"></div>
+<div class="spread"><h2 id="sectionTitle"></h2><span class="caption">自台心往外数</span></div>
+<svg id="ruler" viewBox="0 0 868 290" role="img" aria-label="石阶纵剖面，上为原图分格，下为游戏实测"></svg>
+<p class="fine">点图上的分格或右侧序号查阅。剖面从台心向外展开，西阶从左往右读。横纵比例相同。图上分格的垂直位置只为便于对照。</p></article>
+<aside>
+<div class="spread"><div class="buttons"><button id="west">西跑</button><button id="east">东跑</button></div><div class="buttons"><button id="less" aria-label="上一面">‹</button><button id="more" aria-label="下一面">›</button></div></div>
+<div class="spread"><b id="num"></b><small id="of"></small></div>
+<div id="steps"></div>
+<div id="values"><div><small>图上宽度</small><b id="mm"></b></div><div><small>模型宽度</small><b id="unit"></b></div><div><small>踏面高度</small><b id="h"></b></div><div><small>中心横差</small><b id="gap"></b></div></div>
+<div class="zoomBox"><small id="xBounds"></small><svg id="zoom" viewBox="0 0 144 148" role="img" aria-label="白纸原图与所选分格放大"></svg></div>
+<p id="foot" class="caption"></p><code id="code"></code><button id="clip">复制传送指令</button><p class="fine">指令落在对应方块中心。若这块有两道踏面，取较高的一面。</p>
+<p class="fine">横差为游戏面心减原图分格中心，向东为正。方块坐标取能从夹道抵达的 Z 728 一列。</p>
+</aside></div>
+<div class="read"><div><h3>两幅图怎样比</h3><p>资料 3《样式房图档研究》第四册第 75、76 页是同一样图的两种揭示状态。这里分别读线，防止把粘贴、污点或断笔算进石阶。两页共 66 个分格，不能当作两份独立的实测。</p><p class="fine">取每页原始扫描对象。沿阶身中央读连续竖线，取覆盖采样带至少 48% 的墨线峰值，线心至少相隔 8 像素。横向按两山柱心相距 38 格换算，纵向以后檐外柱线对应 Z 733。未拉伸或校直原图。</p></div>
+<div><h3>北台尺度 <small>· 格</small></h3><table><thead><tr><th>测项</th><th>75 页</th><th>76 页</th><th>存档</th></tr></thead><tbody id="scaleTable"></tbody></table><p class="fine">净宽量两道边石之间。弧口取两端外沿连线至中央的进深。游戏按格心计，轮廓逐格收退。</p></div>
+<div><h3>从游戏里走一遍</h3><p>穿堂去西阶 <code>/function ywalk:go/131</code><br>从台心下东阶 <code>/function ywalk:go/143</code></p><p id="near"></p><p class="note">样图西跑 17 个分格、东跑 16 个。高差无可靠实测。游戏两跑各下十次半格，余下踏面有几处同高。分格数和下行次数要分开看。</p></div></div>
+<div class="read">
+<div><h3>哪一格分成两面</h3><p>由台心向外数，两跑各长 15 格。西边要多分出两面，东边多分一面。试遍 120 种位置，首格接台顶、末格接岸路，要求两端都是平面，途中每次最多下降半格。</p><p class="fine">采用最接近两页墨线中心的可行排法。下表单位为格。均方根衡量各面中心的横差，最大值取横差绝对值。</p></div>
+<div><h3>两版横差</h3><table><thead><tr><th>方向</th><th>折级所在格</th><th>均方根</th><th>最大值</th></tr></thead><tbody id="fitRows"></tbody></table><p class="fine">灰字为第 48 版，其下为当前存档。先选西跑或东跑，再点下方按钮查看这一跑的折级。</p><div id="fitJump" class="buttons"></div></div>
+<div><h3>台脚为何留平</h3><p>只按图上间距，东西两边的最后一个折级都会落在第 15 格。若在那里由 69 格再下半级，就低于夹道路面。两跑都将这一级移至第 14 格，外侧整格留平。</p><p class="note">北台高程为复原推算。数值用于比较同一张图的两种分格安排，不能用来推断原阶实测高度。</p><a href="北阶分格比较.csv" download>下载 120 种排法及接平结果 ↓</a></div></div>
+<footer><a href="洋门与夹道.html#compare">← 回看铜版洋门</a><span id="edition"></span><a href="北台读线.csv" download>下载两页逐面读数 ↓</a></footer>
+</main>
+<script>
+'use strict';
+const D=/*PLATE*/,get=id=>document.getElementById(id),put=(id,t)=>get(id).textContent=t,
+flag=(id,ok)=>get(id).setAttribute('aria-pressed',String(ok)),act=(id,fn)=>get(id).addEventListener('click',fn),
+s3=(f,n,a,txt)=>{let q=document.createElementNS('http://www.w3.org/2000/svg',n);for(let k in a)q.setAttribute(k,a[k]);if(txt!==undefined)q.textContent=txt;f.appendChild(q);return q},
+line=(g,x,y,u,v,c,w=1,d='')=>s3(g,'line',{x1:x,y1:y,x2:u,y2:v,stroke:c,'stroke-width':w,'stroke-dasharray':d}),
+box=(g,x,y,w,h,fill,attr)=>s3(g,'rect',{x,y,width:w,height:h,fill,...attr}),
+font=(g,x,y,t,c='#214b40',anchor='middle',attr)=>s3(g,'text',{x,y,'text-anchor':anchor,fill:c,...attr},t),
+digits=(x,n=2)=>Number(x).toFixed(n),jade='#00665c',red='#9e321e',ink='#3f403c',titles=['西','东'];
+let page=1,side=0,pick=3,layer=2;
+function coordinates(i,t){let s=i?1:-1;return d=>t.mid+s*d*t.scale}
+function drawPaper(t){
+ const svg=get('sheet');svg.replaceChildren();
+ const [x,y,u,v]=t.box,g=s3(svg,'g',{transform:'translate('+(-x)+','+(-y)+')'});
+ s3(g,'image',{x,y,width:u-x,height:v-y,href:D.plates[page]});
+ if(!layer)return;
+ const [top,a,b,back]=t.bounds;
+ for(let i of [0,1]){
+  let ids=t.line[i],to=coordinates(i,t),pl=D.plans[i];
+  if(i===side)box(g,Math.min(ids[pick],ids[pick+1]),a,Math.abs(ids[pick]-ids[pick+1]),b-a,'#cf7b19',{opacity:.42});
+  for(let [j,d]of ids.entries()){
+   let selected=i===side&&(j===pick||j===pick+1);
+   line(g,d,a-16,d,a+14,red,selected?4.4:2.5);
+   if(selected)line(g,d,a,d,b,red,2.8);
+  }
+  let center=(ids[0]+ids.at(-1))*.5;
+  box(g,center-99,a-72,198,36,'#fff7de',{opacity:.92,rx:2});
+  font(g,center,a-47,titles[i]+'跑　'+pl.length+' 个分格',red,'middle',{style:'font-size:21px'});
+  if(layer===2){
+   let edges=[pl[0].start,...pl.map(p=>p.stop)];
+   for(let [j,d] of edges.entries()){
+    let active=i===side&&(j===pick||j===pick+1);
+    line(g,to(d),b-11,to(d),b+22,jade,active?4.7:2.5);
+   }
+   line(g,to(4.5),b+19,to(19.5),b+19,jade,2);
+   if(i===side){
+    let q=pl[pick],cx=to((q.start+q.stop)/2);
+    line(g,cx,b+23,cx,b+56,jade,2);
+    box(g,cx-26,b+50,52,34,jade,{rx:3});
+    font(g,cx,b+74,pick+1,'white','middle',{style:'font-size:20px'});
+   }
+  }
+ }
+ for(let [a,b]of t.arc)s3(g,'circle',{cx:a,cy:b,r:3.2,fill:red});
+ if(layer===2){
+  let path=[],last;
+  for(let [u,z]of D.arc){
+   let h=t.y+(z-733)*t.scale,l=t.mid+(u-4212-.5)*t.scale;
+   if(last!==undefined)path.push([l,last]);
+   path.push([l,h],[l+t.scale,h]);last=h
+  }
+  s3(g,'polyline',{points:path.join(' '),stroke:jade,'stroke-width':3.2,fill:'none'});
+  for(let u of t.x)line(g,u,t.y+22,u,t.y+90,jade,1.6,'5 3')
+ }
+}
+function drawZoom(t){
+ let g=get('zoom');g.replaceChildren();
+ let [x,y,u,v]=t.box,[,a,b]=t.bounds,lo=t.line[side][pick],hi=t.line[side][pick+1],cx=(lo+hi)/2,cy=(a+b)/2;
+ let m=s3(g,'g',{transform:'translate('+(72-cx)+','+(74-cy)+')'});
+ s3(m,'image',{x,y,width:u-x,height:v-y,href:D.plates[page]});
+ for(let p of [lo,hi]){line(m,p,a-12,p,a+12,red,1.6);line(m,p,b-12,p,b+12,red,1.6)}
+ box(m,Math.min(lo,hi),a,Math.abs(lo-hi),b-a,'#d48e20',{opacity:.28})
+}
+function drawRun(t,steps){
+ let g=get('ruler');g.replaceChildren();
+ let s=side?1:-1,F=d=>116+(d-4.5)*42, marks=t.line[side].map(x=>(x-t.mid)*s/t.scale);
+ font(g,12,25,'样图',red,'start');
+ for(let [i,p]of steps.entries()){
+  let a=F(marks[i]),b=F(marks[i+1]);
+  box(g,a,5,b-a-1,29,i===pick?red:'#ecdfc6');
+  font(g,(a+b)/2,25,i+1,i===pick?'white':ink);
+ }
+ for(let y=69;y<=74;y++){
+  let v=46+(74-y)*42;
+  line(g,54,v,832,v,'#d5cdbf',1.2,'3 4');
+  font(g,43,v+5,'Y '+y,ink,'end')
+ }
+ for(let [i,p]of steps.entries()){
+  let a=F(p.start),b=F(p.stop),top=46+(74-p.h)*42;
+  box(g,a,top,b-a-.7,273-top,i===pick?jade:i%2?'#d4d4be':'#c3cabb');
+  line(g,a,top,b,top,i===pick?'#e2a04b':'#406351',i===pick?4.5:2.6);
+  if(pick===i){
+    line(g,(a+b)/2,top,(F(marks[i])+F(marks[i+1]))/2,35,red,1.8,'5 3');
+    let v=top+20;
+    font(g,(a+b)/2,v,i+1,'#fff')
+  }
+ }
+}
+function render(){
+ let t=D.sources[page],steps=D.plans[side];
+ if(pick>=steps.length)pick=steps.length-1;
+ let p=steps[pick],v=t.line[side],sideText=titles[side],dir=side?1:-1;
+ for(let [id,k]of Object.entries({pg0:page===0,pg1:page===1,raw:layer===0,ink:layer===1,both:layer===2,west:side===0,east:side===1}))flag(id,k);
+ put('sectionTitle',sideText+'跑 · 纵剖面');put('sheetInfo','上北下南　·　每格 '+digits(t.scale)+' 像素');
+ put('num',sideText+'跑第 '+(pick+1)+' 面');put('of','共 '+steps.length+' 面');
+ let mi=Math.min(v[pick],v[pick+1]),ma=Math.max(v[pick],v[pick+1]);
+ put('mm',digits((ma-mi)/t.scale)+' 格');put('unit',digits(p.stop-p.start,1)+' 格');put('h',digits(p.h,1));
+ let d=dir*(p.start+p.stop)/2-((ma+mi)/2-t.mid)/t.scale;
+ put('gap',(d>0?'+':'')+digits(d)+' 格');put('xBounds','原图横坐标 '+mi+' 至 '+ma+' 像素');
+ let mat={polished_andesite:'磨制安山岩',smooth_stone:'平滑石头',polished_andesite_slab:'磨制安山岩台阶',polished_andesite_stairs:'磨制安山岩楼梯'}[p.mat];
+ put('foot','X '+p.x+'　Z 728　'+mat+'。'+(p.part===null?'踏面覆盖这一整格。':p.part?'这是楼梯远离台心的半面，低半格。':'这是楼梯靠近台心的半面，高半格。'));
+ let yy=D.north[sideText].traces[1].find(q=>q.x===p.x).y;
+ put('code','/tp @s '+(p.x+.5)+' '+yy+' 728.5 '+(side?'-90':'90')+' 28');
+ put('clip','复制传送指令');
+ let deck=get('steps');
+ if(deck.children.length!==steps.length){
+   let jumps=get('fitJump');jumps.replaceChildren();
+   for(let block of D.fitting.records[side].best){
+    let btn=document.createElement('button'),ix=steps.findIndex(q=>q.part===0&&Math.abs(q.x-4212)===5+block);
+    btn.textContent=sideText+'跑第 '+(block+1)+' 格';btn.onclick=()=>{pick=ix;render();get('ruler').scrollIntoView({block:'center'})};jumps.append(btn)
+   }
+   deck.replaceChildren();steps.forEach((q,i)=>{let e=document.createElement('button');e.textContent=String(i+1).padStart(2,'0');e.setAttribute('aria-label','第 '+(i+1)+' 面');e.onclick=()=>{pick=i;render()};deck.append(e)})
+ }
+ Array.from(deck.children).forEach((el,i)=>el.setAttribute('aria-pressed',String(i===pick)));
+ drawPaper(t);drawZoom(t);drawRun(t,steps)
+}
+function point(e,g){let p=g.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return p.matrixTransform(g.getScreenCTM().inverse())}
+act('ruler',e=>{let v=point(e,get('ruler')),t=D.sources[page],d=(v.x-116)/42+4.5;
+ let i=D.plans[side].findIndex((s,k)=>v.y<37?Math.abs(t.line[side][k+1]-t.mid)/t.scale>d:s.stop>d);
+ pick=i===-1?D.plans[side].length-1:i;render()});
+act('sheet',e=>{let t=D.sources[page],p=point(e,get('sheet')),x=p.x+t.box[0];side=+(x>t.mid);
+ let a=t.line[side];let i=a.slice(1).findIndex(q=>side?x<q:x>q);pick=i<0?a.length-2:i;render()});
+act('west',()=>{side=0;render()});act('east',()=>{side=1;render()});act('pg0',()=>{page=0;render()});act('pg1',()=>{page=1;render()});
+['raw','ink','both'].forEach((k,i)=>act(k,()=>{layer=i;render()}));
+function move(j){let n=D.plans[side].length;pick=(pick+n+j)%n;render()}
+act('less',()=>move(-1));act('more',()=>move(1));
+act('clip',async()=>{try{await navigator.clipboard.writeText(get('code').textContent);put('clip','指令已复制')}catch{let r=document.createRange();r.selectNodeContents(get('code'));let s=window.getSelection();s.removeAllRanges();s.addRange(r);put('clip','已选中，请手动复制')}});
+for(let [label,x,fn]of [['西跑长度',15,t=>t.runs[0]],['东跑长度',15,t=>t.runs[1]],['净宽',5,t=>t.depth],['内收',2,t=>t.bow]]){
+ let row=get('scaleTable').insertRow();
+ for(let value of [label,...D.sources.map(t=>digits(fn(t))),x])row.insertCell().textContent=value
+}
+for(let [s,r]of D.fitting.records.entries()){
+ for(let old of [true,false]){
+  let tr=get('fitRows').insertRow(),pos=old?r.former:r.best,val=old?r.original[2]:r.new[2];
+  if(old)tr.className='fine';
+  for(let v of [('西东'[s])+(old?' · 48':' · 今'),pos.map(x=>x+1).join('、'),val[0].toFixed(3),val[2].toFixed(3)])tr.insertCell().textContent=v;
+ }
+}
+put('edition','第 '+D.edition+' 版　·　Java 1.20.1　·　地物 1214');
+put('near','第 724、725 号路到阶脚时保持 Z 728。东线向西，西线向东，直行 19 格到 X 4212 台心，折南进堂。若另开第 72、66 号反向路标，会从夹道北端提前 24 步走起。');
+render();
+</script></body></html>

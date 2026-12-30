@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>方塔与盆树 · 观水法</title>
+<link rel="stylesheet" href="方塔与盆树/方塔.css"></head>
+<body>
+<header><div class="wrap">
+<div class="brand"><span class="seal" aria-hidden="true">长春<br>园记</span><div><span class="over">西洋楼　/　观水法</span><h1>方塔与盆树</h1></div></div>
+<nav id="tabs" aria-label="内容"><a href="#model">转看方塔</a><a href="#compare">铜版对读</a><a href="#ribbon">卷草两稿</a><a href="#walk">两塔之间</a><a href="#plates">原图出处</a></nav>
+<nav class="out"><a href="观水法.html">石屏</a><a href="阶前双器.html">双器</a><a href="三园漫游.html#geo-1184">三园总图 ↗</a></nav>
+</div></header>
+<main class="wrap">
+<section id="model" aria-label="旋转与分层">
+<div class="stage">
+<div class="pane" id="live"><canvas id="cast" tabindex="0" aria-label="三维方塔与盆树。方向键旋转，按住 Shift 平移，加减键缩放。"></canvas><img id="still" hidden alt="">
+<div class="legend"><div id="modelTag"></div><small id="engine">正在读取存档</small></div>
+<div class="tbar" id="tbar"><button id="fit" title="恢复本视图">复位</button><button id="rotate" aria-pressed="false">环看</button><button id="dragMode" aria-pressed="false">平移</button><button id="less" aria-label="缩小">−</button><button id="more" aria-label="放大">＋</button></div>
+<div id="angle"></div></div>
+<div class="caption" id="gesture">拖动旋转，按住 Shift 拖动平移。双指或滚轮缩放，双击复位。</div>
+</div>
+<aside><div class="eyebrow"><span>御道两侧</span><span id="edition"></span></div>
+<div class="flex"><h2 id="modelName"></h2><div class="chips" id="castSide"></div></div>
+<p id="modelNote"></p>
+<div class="controls">
+<div class="flex"><label>单看 <select id="filter" aria-label="显示部位"></select></label><button id="tint" aria-pressed="false">标出部位</button><button id="night" aria-pressed="false">暗底</button></div>
+<label>上下拆分<input id="lift" type="range" min="0" max="120" value="0"><output id="rise"></output></label>
+<label>照明方位<input id="sun" type="range" min="-180" max="180" value="-39"><output id="degrees"></output></label>
+</div>
+<div id="presets" class="tiles"></div>
+<p class="fine" id="figures"></p>
+<div class="links"><a href="#compare">与第十六图对读 ↗</a><a href="#walk">在游戏中看 ↗</a></div>
+</aside></section>
+
+<section id="ribbon" hidden aria-label="两版花带与铜版画">
+<div class="stage rbcol">
+<div class="flex"><div class="chips" id="ribSide"><button id="ribEast">东塔</button><button id="ribWest">西塔</button></div>
+<div class="chips"><button id="ribInk" aria-pressed="true">描线</button><button id="ribPoint" aria-pressed="true">中结</button><button id="ribZoom" aria-pressed="false">放大所选</button></div></div>
+<div id="ribSheet">
+<figure><figcaption>铜版第十六图 <span>朱线依原刻取点</span></figcaption><svg id="ribA" role="img" aria-label="原刻局部及卷草取点"></svg></figure>
+<figure><figcaption>第 48 版 <span>旧稿中结</span></figcaption><svg id="ribB" role="img" aria-label="旧稿方塔石台投影"></svg></figure>
+<figure><figcaption>第 49 版 <span>青点为存档线脚中心</span></figcaption><svg id="ribC" role="img" aria-label="当前石台实际回读投影与原图叠线"></svg></figure>
+</div>
+<div class="caption spread"><span>朱圈　原图中结　　青方　模型中结</span><span id="ribScale"></span></div>
+</div>
+<aside>
+<div class="eyebrow"><span>观水法　/　御座两翼</span><a href="资料回查.html#200">资料 200　文件第 19 页 ↗</a></div>
+<div class="flex"><h2 id="ribName">台前卷草</h2><div class="pair"><button id="ribPrev" aria-label="上一笔">‹</button><button id="ribNext" aria-label="下一笔">›</button></div></div>
+<p>两塔的花带都偏向御座。下座往里挪了一格，塔身、台沿和盆树仍在原位。选一笔看中梗怎样伸出、梢头在哪里回转。</p>
+<div id="ribList" aria-label="选择线条"></div>
+<div class="rbSummary"><div class="flex"><b id="ribTitle"></b><span class="fine" id="ribSums"></span></div>
+<p id="ribDetail"></p></div>
+<div class="rbNumbers"><div><small>旧稿中结偏差</small><b id="ribOld"></b></div><div><small>本稿中结偏差</small><b id="ribNow"></b></div></div>
+<p class="fine" id="ribPos"></p>
+<details><summary>哪些地方可从图上读出</summary>
+<p>同一铜版的东、西两塔各自描线，各读 14 条线、124 个控制点。用塔身下口正面和侧面的夹角定方向，保持两版同一比例。局部以屏风一侧为内，外叶朝墙。用朱线标出的只是一种读法。</p>
+<p>各段的青点取自存档中浅色石条的中心。中结在图上占一小片，轮廓中心与枝条交点并不重合。这里量的是同图上两点的直线距离，作为调整参考。读点和调整用的是同一件原刻，不能作为独立验证。</p>
+<p>屏前一端有遮挡。为收进斜边，靠里和偏高的枝梢略短。浮雕的厚度、叶脉、背面翻转及配色为推拟。清楚可辨的纹样在 Java 存档中用展示实体表现，Archivox 总装只含方块造型。</p>
+</details>
+<div class="flex"><a href="方塔与盆树/花带逐段定位.csv" download>下载 220 段坐标 ↓</a><a href="#compare" id="ribToMark">回到全塔对读 ↗</a></div>
+</aside></section>
+<section id="compare" hidden aria-label="铜版和投影对读">
+<div class="stage"><div class="pane" id="paper">
+<div id="fitFrame"><img id="print" alt=""><img id="tracing" alt=""><svg id="ticks" xmlns="http://www.w3.org/2000/svg"></svg></div>
+<div class="legend"><div id="plotTag"></div><small>第十六图 · 局部</small></div>
+<div class="tbar"><button id="marks" aria-pressed="true">校点</button><button id="original">原刻</button><button id="overlay">叠看</button><button id="projection">投影</button></div>
+</div><div class="caption spread"><span><b class="dot"></b>原图读点　<b class="box"></b>模型投影</span><span id="scale"></span></div></div>
+<aside><div class="eyebrow"><span>铜版第十六图</span><a href="资料回查.html#200">原件 200 ↗</a></div>
+<div class="flex"><h2>沿轮廓校读</h2><div id="plotSide" class="chips"></div></div>
+<label class="slider">叠入模型<input id="alpha" type="range" min="0" max="100" value="46"><output id="opacity"></output></label>
+<div class="flex"><strong id="pointTitle"></strong><div class="pair"><button id="backPoint" aria-label="上一校点">‹</button><button id="nextPoint" aria-label="下一校点">›</button></div></div>
+<div id="macro"><div><canvas id="ink" width="352" height="178"></canvas><small>原刻</small></div><div><canvas id="modelInk" width="352" height="178"></canvas><small>存档</small></div></div>
+<div class="metrics"><span id="dx"></span><span id="dy"></span><span id="delta"></span></div>
+<p id="pointNote"></p>
+<div class="grid" id="points"></div>
+<p class="fine" id="fitNote"></p><div class="links"><a href="方塔与盆树/方塔量读.csv" download>下载两组校点表 ↓</a><a href="方塔与盆树/盆距试排.csv" download>盆距试排 ↓</a><a href="#plates" id="seeRef">翻看另一印本 ↗</a></div>
+<p class="fine">长台夹在洋门和屏柱之间。外侧盆心距塔轴 4.05 格，内侧 3.85 格。两盆的位置可对照第 19 至 26 点。第 1 点用来取框，不计为另一次核验。</p>
+</aside></section>
+
+<section id="walk" hidden aria-label="两塔之间">
+<div class="stage"><div class="pane" id="view"><img id="scene" alt=""><a id="full" target="_blank" rel="noopener">打开大图 ↗</a></div>
+<div class="caption spread"><span id="pos"></span><span id="target"></span></div>
+<div class="footmap"><div class="flex"><h3>东塔至西塔</h3><span id="now"></span></div><svg id="walkmap" viewBox="0 0 720 330" role="img" aria-label="左东右西，上南下北。十站步行路线。"></svg><div id="stops"></div>
+<div class="command"><code id="trail">/function yobel:trail</code><button data-copy="trail">复制步线指令</button></div><p class="fine">先到两塔附近，再显示一次步线。浅蓝粒子标出路径，金色粒子标出停步处。只有执行指令的玩家能看见。</p></div></div>
+<aside><div class="eyebrow"><span>步行 84 格　/　10 站</span><span>Java 1.20.1</span></div>
+<div class="flex"><h2 id="station"></h2><div class="chips" id="stepSide"></div></div>
+<p id="desc"></p>
+<div id="modes" class="chips"></div>
+<div class="command"><code id="cmd"></code><button data-copy="cmd" id="copyCmd">复制定位</button></div>
+<div class="flex"><h3>十二处视角</h3><div class="pair"><button id="last" aria-label="上一处">‹</button><button id="next" aria-label="下一处">›</button></div></div>
+<div class="grid" id="spots"></div>
+<div class="flex"><h3>建筑关系</h3><div class="pair" id="roof"></div></div>
+<p id="limits" class="fine"></p>
+<div class="command"><code id="menu">/function ymy:obelisk</code><button data-copy="menu">复制目录指令</button></div>
+<p class="fine">进入已开启指令的主世界，按 T 粘贴。可在聊天栏切换东西两侧，也能从方塔目录转到石屏或取望远镜。</p>
+<a href="三园步行.html">浏览三园步行路线 ↗</a>
+</aside></section>
+
+<section id="plates" hidden aria-label="原图出处">
+<div class="stage"><div class="pane" id="book"><img id="originalArt" alt=""><div class="tbar"><button id="artFit">全图</button><button id="actual">原大</button><button id="artLess" aria-label="缩小原图">−</button><button id="artMore" aria-label="放大原图">＋</button></div></div>
+<div class="caption spread"><span>双指或滚轮缩放，拖动移图。双击回到全图。</span><a id="download" target="_blank" rel="noopener">打开图版 ↗</a></div></div>
+<aside><div class="eyebrow"><span>六件资料　/　十六幅图</span><span id="plateNo"></span></div>
+<h2 id="title"></h2><p id="paperNote"></p>
+<div id="evidence" class="tiles"></div>
+<h3 id="folio"></h3><p id="filename" class="fine"></p><p id="rect" class="fine"></p>
+<div class="links"><a id="allPages">从原件回查 ↗</a><a href="#compare">返回校点 ↗</a></div>
+</aside></section>
+<footer><span>乾隆朝铜版记录了早期面貌。方塔背面的石纹、盆树的种类和颜色为推拟，陈设能否一直沿用到咸丰十年仍待查。</span><a href="本版校订.html">本版校订 ↗</a></footer>
+<noscript>请打开浏览器的 JavaScript。原图和取景图也可在同名文件夹内直接查看。</noscript>
+<p id="message" role="status"></p>
+</main>
+<script src="方塔与盆树/回读.js"></script><script src="方塔与盆树/光照.js"></script><script src="方塔与盆树/投影.js"></script><script src="方塔与盆树/方塔.js"></script>
+</body></html>

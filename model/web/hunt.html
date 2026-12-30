@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>大水法 · 鹿犬池｜圆明园三园</title>
+<link rel="stylesheet" href="大水法/池岸.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%231b4b45' rx='6'/%3E%3Cpath d='M6 35h36M24 35V22L11 15V5M24 22l13-7V5M24 22l-5-10V8M24 22l5-10V8' fill='none' stroke='%23ebd3a8' stroke-width='3'/%3E%3C/svg%3E">
+<script defer src="大水法/回读.js"></script><script defer src="大水法/光影.js"></script><script defer src="大水法/投影.js"></script><script defer src="大水法/鹿犬.js"></script>
+</head>
+<body>
+<header><div class="mast">
+ <a href="三园漫游.html" class="back">← 三园漫游</a>
+ <div class="identity"><svg viewBox="0 0 50 42" role="img" aria-label="分枝鹿角"><path d="M5 37h40M11 33h28M25 33V20M10 3L8 10l4 6 13 7L38 16l4-6-2-7M18 4v7l7 12 7-12V4M13 8l-1 8M37 8l1 8M16 28q9-8 18 0"/></svg><div><small>长春园　西洋楼</small><h1>大水法 <i>鹿犬池</i></h1></div></div>
+ <button id="commands" class="solid">入园指令 <span aria-hidden="true">↗</span></button>
+</div></header>
+<nav aria-label="专题"><div id="sections"><a href="#pool">看鹿犬</a><a href="#plan">对地样</a><a href="#jets">循水束</a><a href="#archive">查图档</a><a href="#walk">沿池走</a><a href="#gallery">同景对照</a></div></nav>
+<main>
+<section id="pool" aria-labelledby="poolTitle">
+ <div class="picker" id="animals"><button>全池</button><button>铜鹿</button><button>十犬</button><button>卷尾兽</button><button>墙沿石鱼</button></div>
+ <div class="spread">
+  <article class="pane">
+   <div id="port">
+    <canvas id="model" tabindex="0" aria-label="鹿犬池三维模型。方向键旋转，加减键缩放，回车复位"></canvas><img id="still" hidden alt="大水法预绘图">
+    <div class="floating"><span id="viewInfo"></span><span id="azimuth"></span></div>
+    <div id="measure"><span id="bar"></span><span id="lens"></span></div>
+    <div class="nudge"><button id="closer" aria-label="放大">＋</button><button id="farther" aria-label="缩小">−</button><button id="home" aria-label="回到初始视角">复位</button></div>
+   </div>
+   <div class="toolbar"><div class="row" id="poses"><button>斜看</button><button>正面</button><button>侧面</button><button>俯视</button></div><div class="row"><button id="orbit">环看一周</button><button id="tint">暮色</button><button id="moving">水光</button></div></div>
+   <div class="footline"><span>拖动旋转 · 按住 Shift 平移 · 滚轮或双指缩放</span><span id="backend"></span></div>
+  </article>
+  <aside>
+   <div class="folio" id="folio"></div><h2 id="poolTitle"></h2><p id="poolText"></p>
+   <div class="row detailRow" id="animalDetail"></div>
+   <div class="layers"><label><input type="checkbox" id="ground" checked>池岸与石座</label><label><input type="checkbox" id="water" checked>水面</label><label><input type="checkbox" id="antlers" checked>鹿角水</label><label><input type="checkbox" id="hounds" checked>犬口水</label></div>
+   <div class="lineControl"><label for="light">光向</label><input id="light" type="range" min="-180" max="180" value="-38"><button id="isolate">单看</button></div>
+   <div class="mark" id="pieces"></div><button class="plateMini" id="seeRef"><img id="figure" alt=""><span id="figureName"></span></button>
+   <div class="twin"><button id="readPlan">对照地样 →</button><button id="readPhoto">看复原图 →</button></div>
+  </aside>
+ </div>
+ <p class="source">模型从本版 Java 存档压缩包读回。十五件雕像由 7,394 个部件组成，另有 904 个水束部件。池后石龛与方塔请在<a href="#gallery">同景对照</a>中看。</p>
+</section>
+<section id="plan" hidden aria-labelledby="planTitle">
+ <div class="intro"><div><small>样式房图档　图七十三</small><h2 id="planTitle">把十三座放回地样</h2></div><div class="row" id="layer"><button>精细锚点</button><button>整格定位</button><button>水下石基</button><button>上版位置</button></div></div>
+ <div class="spread">
+  <article class="pane">
+   <div id="mapwrap"><img alt="图七十三局部" src="大水法/图证/plan.webp"><svg id="overlay" viewBox="0 0 1350 804" aria-label="点击任一石座看落点"></svg></div>
+   <div class="toolbar"><div class="legend"><span>○ 原图墨心</span><span id="legendType">＋ 精细锚点</span></div><div class="checks"><label><input id="trace" type="checkbox" checked>池岸</label><label><input id="wash" type="checkbox">水格</label><label><input id="midline" type="checkbox" checked>轴线</label></div></div>
+   <div class="footline"><span>点选座心或下方座名 · 北在上</span><button id="paperOnly">打开原图</button></div>
+   <div id="bench" class="row"></div>
+  </article>
+  <aside>
+   <div class="folio" id="planTag"></div><h3 id="seat"></h3>
+   <div id="lensmap"><img src="大水法/图证/plan.webp" alt=""><svg id="lensmarks" viewBox="0 0 360 158"></svg></div>
+   <dl id="measurements"></dl>
+   <p id="seatNote"></p><div class="twin"><button id="seeAnimal">看雕像 →</button><button id="readPlate">查看整幅 →</button></div>
+  </aside>
+ </div>
+ <details><summary>座心与池岸是怎样量出来的</summary>
+  <div class="twocol"><p>图中北为上。资料 3 文件页 124 原图宽 2,640、高 3,296 像素。取左上角（1150，2017）起的 450 × 268 像素区域，放大三倍，分别以 95、105、120、135、145、160 六个灰度阈值识别墨心，取各组坐标中位数。最大离散 0.511 像素。</p>
+   <p>左右六对座心共拟横轴，图面倾角 0.664°。零点取平均中线与鹿座所在横线的交点，距鹿座墨心 0.748 格。外沿半宽取 42 格，横纵同尺。下表中两侧十二座的偏差以该坐标系计算，未将中鹿算入均值。</p>
+   <p>按内外两线分离池缘并将两侧平均，沿东西方向逐列取整。内缘 81 列、外沿 85 列，最大取整差半格。水面层的十三组基座按实际连通格复量，合计 165 格磨制闪长岩，另有 1,855 格水。</p>
+   <p>地样年代待考。图上墨心、游戏锚点、水下石基中心和雕像各足的接石处各有不同用途。这里的偏差只评价对这张图的拟合程度。旧版按同一零点比较，已剔除整池平移。</p></div>
+  <div id="plateTable"></div>
+ </details>
+</section>
+<section id="jets" hidden aria-labelledby="flowTitle">
+ <div class="intro"><div><small>十八束水　纵剖与方向</small><h2 id="flowTitle">鹿角向外，犬口向内</h2></div><div class="row" id="sourceGroup"><button>西角</button><button>东角</button><button>西犬</button><button>东犬</button></div></div>
+ <div class="spread">
+  <article class="pane">
+   <svg id="jetplan" viewBox="0 0 840 346" aria-label="十八道水束鸟瞰，墨点为起点，箭头为落点"></svg>
+   <div class="lineCaption"><span>所选水束的纵剖面</span><span>横纵同尺 · 单位为格</span></div>
+   <svg id="profile" viewBox="0 0 840 310" aria-label="水束从喷口到落点的纵剖面"></svg>
+   <div class="toolbar"><button id="pulse">沿水束走</button><input aria-label="水束进度" id="flight" type="range" min="0" max="1000" value="410"><output id="point"></output></div>
+  </article>
+  <aside>
+   <div class="folio" id="jetTag"></div><h3 id="jetTitle"></h3>
+   <div class="row" id="jetNumbers"></div><p id="jetText"></p>
+   <dl id="jetMeasure"></dl>
+   <p class="muted">资料 152 文件页 224 与资料 570 文件页 155 记同一说法。喷高、分叉、命中部位与弧度都经推拟。光点仅示方向，不代表实测流速。</p>
+   <div class="twin"><button id="jetModel">看出水处 →</button><button id="jetPhoto">看侧影 →</button></div>
+  </aside>
+ </div>
+</section>
+<section id="archive" hidden aria-labelledby="recordTitle">
+ <div class="intro"><div><small>图档、铜版与旧影</small><h2 id="recordTitle">两种卷尾，分在两处</h2></div><div id="books" class="row"></div></div>
+ <div class="spread">
+  <article class="pane"><button id="examine" class="picture"><img id="record" alt=""></button><div class="footline"><span id="recordCaption"></span><button id="larger">放大原图 ↗</button></div></article>
+  <aside><div id="bookTag" class="folio"></div><h3 id="paperTitle"></h3><p id="paperText"></p><div id="paperList"></div><p id="bookName" class="muted"></p><button id="recordPhoto" class="solid">看复原视角 →</button></aside>
+ </div>
+</section>
+<section id="walk" hidden aria-labelledby="walkTitle">
+ <div class="intro"><div><small>沿岸两线　落脚与朝向</small><h2 id="walkTitle">绕池看水法</h2></div><div class="row" id="roads"><button>两塔横穿</button><button>绕池寻鱼</button><button id="reverse">反向走</button></div></div>
+ <div class="spread">
+  <article class="pane"><div id="walkMap"><img src="大水法/路线/plan.webp" alt="两塔与鹿犬池俯视"><svg id="trailLine" viewBox="0 0 181 73" aria-label="点击步道切换朝向照片"></svg></div>
+    <div class="toolbar"><button id="prev">上一站</button><input aria-label="路线位置" type="range" id="trail" min="0" value="0"><button id="next">下一站</button></div>
+    <div id="trailStops" class="row"></div><p id="tips"></p></article>
+  <aside><div class="folio" id="roadTag"></div><h3 id="roadWhere"></h3><button id="seeFoot" class="picture"><img id="roadImage" alt=""></button>
+   <p id="roadNote"></p><p class="mark" id="roadFoot"></p><div class="twin"><button id="runWalk" class="solid">自动步行</button><button id="goWalk">复制指令</button></div><code id="walkCmd"></code></aside>
+ </div>
+ <p class="source">两线按存档碰撞形状双向验走，共经过 392 个不同的脚位。取景按眼高 1.62 格计算。地图箭头指向画面中心，蓝线表示行路方向。路边驻足处正反向共用同一幅观景图。</p>
+</section>
+<section id="gallery" hidden aria-labelledby="galleryTitle">
+ <div class="intro"><div><small id="photoTag"></small><h2 id="galleryTitle"></h2></div><div class="row" id="versions"><button>原版细件</button><button>总装整格</button><button>暮色</button><button>拉动对照</button></div></div>
+ <div class="spread"><article class="pane">
+  <div id="photos"><img id="photo" alt=""><img id="splitLayer" hidden alt=""><div id="rule" hidden></div></div>
+  <div class="toolbar" id="dragBar" hidden><span>总装整格</span><input id="wipe" aria-label="同景对照分界" type="range" min="0" max="100" value="49"><span>原版细件</span></div>
+  <div class="toolbar"><div class="row"><button id="before">上一景</button><button id="after">下一景</button></div><button id="fullPhoto">大图 ↗</button></div>
+  <p id="caption"></p></article>
+ <aside><div class="folio" id="photoCount"></div><div id="strip" aria-label="二十四处取景"></div><button class="solid" id="goPhoto">复制到访指令</button><code id="photoCmd"></code></aside></div>
+ <p class="source">以同一机位绘制，左上数字 01 至 15 对应游戏落脚点，16 至 24 为补充的高视、侧视和细部。相片来自本地离线渲染，材质与光照在游戏中会随显示设置而异。</p>
+</section>
+</main>
+<footer><a href="谐奇趣.html">谐奇趣南北水法</a><span>圆明园三园　·　Java 1.20.1</span><a href="三园漫游.html">回到三园漫游 ↑</a></footer>
+<dialog id="book"><div class="dialogbar"><strong>鹿犬池 · 游戏指令</strong><button class="close">关闭</button></div><p>在 Java 版存档中开启指令权限，点击复制后粘贴至聊天栏。站在池心 54 格以内可切换水束。附近玩家共用水景，演示结束后可手动收水。</p><div id="cmdList"></div></dialog>
+<dialog id="glass"><div class="dialogbar"><strong id="bigTitle"></strong><div class="row"><button id="actual">原尺寸</button><button class="close">关闭</button></div></div><div id="paperViewport"><img id="big" alt=""></div></dialog>
+<div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>

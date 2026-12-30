@@ -1,0 +1,510 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>圆明园三园 · 寻路图</title>
+<style>
+:root{color-scheme:light;--paper:#fbf7ee;--ink:#213c37;--dark:#173f38;--mute:#5c7067;--rule:#d7d9ca;--gold:#e7be6e;--red:#9d392b;--cool:#206154;--soft:#f0f2e7;--serif:"Songti SC","Noto Serif CJK SC","SimSun",serif}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}body{font:14px/1.55 "Microsoft Yahei UI",system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+button,select,input{font:inherit;color:inherit;outline-offset:3px}button,select{cursor:pointer}button{background:transparent;border:1px solid var(--rule);border-radius:5px;padding:6px 11px;font-weight:500}button:hover{background:#e6ebdc;color:var(--ink)}button:active{transform:translateY(1px)}button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible,canvas:focus-visible,a:focus-visible{outline:3px solid #bf762c}a{color:var(--cool);text-decoration-thickness:1px;text-underline-offset:4px}
+header{height:70px;background:var(--dark);color:#fffbea;display:flex;align-items:center;justify-content:space-between;padding:0 23px;border-bottom:3px solid #b6935a;gap:14px}
+.brand{display:flex;align-items:center;gap:14px;white-space:nowrap}.seal{display:grid;place-items:center;background:#ac4030;border:1px solid #f3b88c;box-shadow:0 0 0 2px #ac4030;width:32px;height:34px;letter-spacing:1px;line-height:14px;padding-left:1px;font:700 13px/14px var(--serif);border-radius:4px}
+h1{font:700 24px/1.1 var(--serif);letter-spacing:3px}h1 span{font-size:17px;letter-spacing:2px;color:#e8ce98;margin-left:13px;padding-left:14px;border-left:1px solid #608379}
+.headnav{display:flex;gap:17px;align-items:center}.headnav a,.headnav button{color:#fbf7ee;border-color:#799189;text-decoration:none}.headnav a:hover{color:#e3c081}.headnav button:hover{background:#35564e}.edition{font-size:12px;color:#dee4d5;letter-spacing:1px}
+main{height:calc(100dvh - 70px);display:grid;grid-template-columns:clamp(340px,31vw,430px) minmax(0,1fr)}
+aside{display:flex;flex-direction:column;min-height:0;border-right:1px solid #bdbda9;overflow:auto;background:var(--paper);z-index:2;box-shadow:4px 0 13px #142d2310}
+.block{padding:17px 22px;border-bottom:1px solid var(--rule)}
+.tabs{display:flex;align-items:center;border-bottom:1px solid var(--rule);margin-bottom:17px;gap:20px}.tabs button{padding:0 0 10px;border:0;border-bottom:3px solid transparent;border-radius:0;font-size:15px;color:var(--mute)}.tabs button.active{border-color:var(--red);color:var(--red);font-weight:700}.tabs button:hover{background:none;color:var(--red)}
+.control{position:relative;display:flex;gap:9px;align-items:center;margin-bottom:9px}.control>label{flex-shrink:0;width:27px;text-align:center;color:white;border-radius:50%;height:27px;line-height:27px;font-size:13px;background:var(--cool);box-shadow:0 0 0 2px var(--paper)}.control.to>label{background:var(--red)}.control:focus-within>label{box-shadow:0 0 0 2px #d4bc8f}
+.control input,select{border-radius:5px;border:1px solid #c0c9b7;padding:8px 9px;background:#fffef9;width:100%;min-width:0;line-height:1.5}.control input{flex:1}.ctrlstack{display:flex;align-items:center;gap:9px}.ctrlstack>div{flex:1;min-width:0}.ctrlstack>button{padding:0;width:32px;height:38px;font-size:19px;flex-shrink:0;margin-top:-8px}
+.suggest{position:absolute;z-index:8;top:calc(100% + 4px);left:28px;right:-32px;background:#fffef9;max-height:246px;overflow:auto;border:1px solid #bec6b5;box-shadow:0 7px 23px #183f3126;border-radius:6px}.suggest:empty{display:none}.suggest button{display:block;text-align:left;width:100%;border:0;border-radius:0;padding:8px 10px}.suggest button.hi{background:#dfe9dd}.suggest em,.mini{font-size:12px;font-style:normal;color:var(--mute)}.suggest span{display:block;padding:9px}
+.flex{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}.prefs{display:flex;gap:6px;flex-wrap:wrap;margin-top:3px}.prefs button{font-size:13px;flex-grow:1;padding:6px}.prefs .active{background:var(--dark);color:white;border-color:var(--dark)}
+#guidance select{margin-top:8px}#keywords{width:100%;padding:8px;background:white;border:1px solid var(--rule);border-radius:4px}
+#about{margin-top:10px;font-size:12px;color:var(--mute)}#summary{background:linear-gradient(to bottom,#f1efe2,#faf6eb)}#lead{font:700 18px/1.5 var(--serif);color:var(--dark);overflow-wrap:anywhere}
+.numbers{display:flex;justify-content:space-between;gap:12px;padding-top:10px}.numbers div{flex:1}.numbers small{display:block;font-size:12px;color:var(--mute)}.numbers strong{display:block;font:600 24px/1.25 Georgia,"Cambria",serif;font-variant-numeric:tabular-nums;color:var(--dark)}.numbers strong i{font:12px/1.6 system-ui;font-style:normal;margin-left:4px}
+#how{padding-top:8px;font-size:13px;line-height:1.7;overflow-wrap:anywhere}#how strong{color:var(--red)}
+label.scrub{display:flex;justify-content:space-between;align-items:center;font-weight:600}input[type=range]{width:100%;accent-color:var(--red);margin:9px 0 7px;cursor:pointer}
+#profile{display:block;width:100%;height:74px;cursor:crosshair;margin:6px 0 2px}#foot{display:flex;justify-content:space-between;align-items:center;gap:5px}#point{font:600 14px/1.4 Consolas,monospace}#stepbtn{display:flex;gap:3px}#stepbtn button{padding:2px 6px;font-size:12px}.linebtn{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.linebtn button,.compact{padding:6px 8px;font-size:12px}.primary{background:var(--dark);color:white;border-color:var(--dark)}
+#details p{margin:9px 0;font-size:13px}.xtra{padding:12px 0;border-top:1px solid var(--rule)}.xtra:last-child{padding-bottom:0}h2{font:700 17px/1.55 var(--serif);letter-spacing:1px}#marks{font-size:13px;line-height:1.6}.move{display:grid;grid-template-columns:1fr auto;text-align:left;width:100%;border:0;border-radius:0;border-bottom:1px solid #e1e4d8;gap:5px}.move em{color:var(--mute);font:12px/1.7 Consolas}.move.sel{background:#e5eadd}.tip{font-size:12px;color:var(--mute);line-height:1.65}
+#stage{position:relative;overflow:hidden;display:flex;min-height:0;background:#dfe5d1;isolation:isolate}#map{display:block;width:100%;height:100%;touch-action:none;cursor:grab}#map.dragging{cursor:grabbing}#map.cross{cursor:crosshair}
+.float{position:absolute;background:#fffdf4f5;color:var(--ink);box-shadow:0 2px 11px #12352921;border:1px solid #aab299;border-radius:6px;display:flex;align-items:center;gap:5px}.float button{border-color:transparent;background:transparent}.float button:hover,.float .active{background:#dee7d9}
+#maptools{left:17px;top:16px;padding:3px;gap:0}#maptools button{padding:5px 9px;font-size:13px}#maptools span{height:18px;border-left:1px solid var(--rule)}#zoom{right:17px;top:16px;flex-direction:column;padding:3px;gap:1px}#zoom button{font-size:21px;padding:1px 10px;line-height:29px}#zoom i{font:12px/1.8 var(--serif);color:var(--red);font-weight:700}#legend{left:17px;bottom:14px;font-size:12px;padding:6px 11px;gap:12px}.dot{display:inline-block;width:9px;height:9px;margin-right:5px;border-radius:50%;background:var(--cool)}.dot.b{background:var(--red)}.dot.g{background:#efc880;border:1px solid #634832}.dot.trace{background:#e35527;width:18px;height:4px;vertical-align:2px}
+#scale{bottom:16px;right:17px;flex-direction:column;font:12px/1.4 Consolas,monospace;padding:4px 9px;gap:2px}#rule{height:6px;border:2px solid var(--ink);border-top:0}
+#where{position:absolute;bottom:57px;right:17px;background:#173f38e8;color:white;border-radius:4px;font:13px/1.6 Consolas,monospace;padding:2px 8px;pointer-events:none}
+#busy{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--dark);padding:13px 22px;color:white;border-radius:5px;max-width:90%;z-index:5;box-shadow:0 4px 28px #19342840}#notice{position:absolute;left:16px;right:72px;top:71px;background:#173f38ed;color:white;line-height:1.7;padding:8px 13px;border-radius:4px;max-width:470px;pointer-events:none}
+dialog{width:min(510px,93vw);max-height:84dvh;padding:24px 26px;background:var(--paper);color:var(--ink);border:1px solid #c7c9b0;border-radius:9px;box-shadow:0 20px 80px #0d241c55}dialog::backdrop{background:#172f2d70}dialog p{margin:10px 0 13px}dialog h2{font-size:20px}dialog code{overflow-wrap:anywhere}details summary{cursor:pointer;font-weight:bold}#clipboard{width:100%;padding:12px;font:15px/1.6 Consolas,monospace}
+[hidden]{display:none!important}
+@media(max-width:940px){.edition{display:none}.block{padding:13px 15px}.numbers strong{font-size:21px}#maptools{left:9px;top:9px}#zoom{right:9px;top:9px}#scale{right:9px;bottom:10px}#legend{left:9px;bottom:10px;gap:9px}.headnav{gap:10px}}
+@media(max-width:740px){header{height:57px;padding:0 14px}h1{font-size:19px;letter-spacing:1px}h1 span{font-size:15px;margin-left:7px;padding-left:8px;letter-spacing:0}.headnav a{display:none}.brand{gap:10px}.seal{width:28px;height:30px}main{height:auto;display:flex;flex-direction:column}#stage{order:-1;height:42dvh;min-height:279px;max-height:520px}aside{border:0;box-shadow:none;overflow:visible}.block{padding:13px 17px}.tabs{margin-bottom:12px}#legend{gap:8px;padding:5px 6px;font-size:11px}#maptools button{font-size:12px;padding:4px 6px}#zoom button{font-size:18px;line-height:24px;padding:2px 7px}#scale{font-size:11px}#where{bottom:50px}#notice{top:53px;left:9px;right:60px;font-size:12px}#point{font-size:13px}.suggest{max-height:204px}#busy{padding:8px 13px;width:max-content}.headnav button{font-size:12px;padding:5px 7px}}
+</style>
+<body>
+<header><div class="brand"><div class="seal" aria-hidden="true">三園<br>步輿</div><h1>圆明园三园<span>寻路图</span></h1></div>
+<div class="headnav"><span class="edition">第 __VERSION__ 版　·　JAVA 1.20.1</span><a href="三园漫游.html">回总图</a><a id="toWalk" href="三园步行.html">逐格导览</a><button id="help">用法</button></div></header>
+<main><aside>
+<div class="block">
+<nav class="tabs" aria-label="路线类别"><button id="custom" class="active">自选起讫</button><button id="guided">游戏导览线</button></nav>
+<div id="finder">
+<div class="ctrlstack"><div>
+<div class="control"><label for="from">起</label><input id="from" aria-autocomplete="list" aria-controls="fromList" autocomplete="off" placeholder="地名或编号"><div id="fromList" class="suggest"></div></div>
+<div class="control to"><label for="to">终</label><input id="to" aria-autocomplete="list" aria-controls="toList" autocomplete="off" placeholder="地名或编号"><div id="toList" class="suggest"></div></div>
+</div><button id="swap" title="交换起点和终点" aria-label="交换起点和终点">⇅</button></div>
+<div class="prefs"><button class="active" id="roads">优先走铺路</button><button id="plain">步数最少</button></div>
+<div id="about">输入地名或编号筛选，也可在图上选取落脚点。</div>
+</div>
+<div id="guidance" hidden><input id="keywords" type="search" aria-label="按线号或名称查找" placeholder="搜线号、地名或途中景物"><select aria-label="选择导览线" id="guide"></select>
+<div class="prefs" style="margin-top:10px"><button class="active" id="there">去程</button><button id="back">回程</button></div></div>
+</div>
+<div class="block" id="summary"><div class="mini" id="context">载入地形与方块路网</div><div id="lead" aria-live="polite"></div>
+<div class="numbers" id="numbers"></div><div id="how"></div></div>
+<div class="block" id="scrubber" hidden>
+<label class="scrub" for="slider"><span id="doing">沿线高程</span><span id="count" class="mini"></span></label>
+<canvas id="profile" aria-label="沿线高程，可点击选择"></canvas>
+<input type="range" id="slider" min="0" value="0" max="1" aria-label="选择当前步">
+<div id="foot"><span id="point"></span><div id="stepbtn"><button id="prev" aria-label="后退一步">−1</button><button id="next" aria-label="前进一步">+1</button><button id="follow">居中</button></div></div>
+</div>
+<div class="block" id="actions">
+<div class="linebtn"><button id="copy" class="primary" disabled>复制起点指令</button><button id="copyend" disabled>复制终点指令</button><button id="save" disabled>导出坐标</button></div>
+<p class="tip" id="copytip" style="padding-top:7px" role="status">传送需允许指令。游戏内金点与青箭只对应导览线。</p>
+</div>
+<div class="block" id="recents"><h2>沿途可看</h2><div id="details"></div></div>
+<div class="block"><details id="turns"><summary>逐段走法</summary><div class="tip" style="margin:6px 0">点击一行移到该段起点。坐标顺序为 X、脚面 Y、Z。</div><div id="marks"></div></details></div>
+<div class="block"><details open><summary>推荐路线</summary><div id="examples" class="linebtn" style="padding-top:10px"></div></details></div>
+<div class="block"><p class="tip" id="scope"></p></div></aside>
+<section id="stage" aria-label="三园方块地图">
+<canvas id="map" aria-label="可拖动地图，滚轮或双指缩放，双击放大" tabindex="0"></canvas>
+<div id="maptools" class="float"><button id="fit">看全线</button><button id="whole">全园</button><span></span><button id="pickA">定起点</button><button id="pickB">定终点</button><span></span><button id="pins" aria-pressed="true" class="active">地名</button></div>
+<div id="zoom" class="float"><i>↑ 北</i><button id="plus" aria-label="放大">+</button><button id="minus" aria-label="缩小">−</button></div>
+<div id="legend" class="float"><span><i class="dot"></i>起点</span><span><i class="dot b"></i>终点</span><span id="linekey"><i class="dot trace"></i>步行线</span><span><i class="dot g"></i>当前位置</span></div>
+<div id="where" hidden></div><div id="scale" class="float"><span id="ruletext"></span><span id="rule"></span></div>
+<div id="busy" role="status">正在读取本地路网…</div><div id="notice" hidden></div>
+</section>
+</main>
+<dialog id="helpBox"><form method="dialog"><div class="flex"><h2>怎么在三园寻路</h2><button>关闭</button></div></form>
+<p><b>自选起讫</b>　输入景名或 G 编号，选中一项即计算。也可用图上的“定起点”“定终点”，点击要走的地方。自选坐标向周围 12 格内最近的可达落脚点吸附。重叠楼层优先入口所在高度附近，楼内请尽量按景名选择。</p>
+<p><b>走哪条路</b>　“优先走铺路”偏好正式铺面、台阶和已核验路线。“步数最少”按东西南北相邻步数取最短路。都从打包后的方块碰撞体计算，玩家宽 0.6 格、高 1.8 格，不使用跳跃、游泳、飞行或开门。过殿、穿廊和踏草地都有可能。坡道按楼梯朝向检查，图上方格中心脚面可相差一整格。</p>
+<p><b>游戏导览线</b>　这里的线路有固定起讫点。复制去程或回程指令，进入存档后按 T 粘贴执行。导览线会亮三分钟，可用 <code>/function ywalk:stop</code> 收起。自选路线只能复制传送指令或导出坐标。</p>
+<p><b>两处不通时</b>　两片步行范围之间最接近的可站位置用空心圈标出。距离为直线间隔，可能隔水、隔墙或上下错层，不能据此认定曾有桥路。移动、行船、多人碰撞与方块更新仍需实机判断。</p>
+<p class="tip">底图以方块俯视绘成。旧图未能确定的坡脚、铺面和走法属于游戏设计。水平格坐标用于定位，传送至方块中心时 X、Z 分别加 0.5。地图获焦后可用方向键平移，+ / − 缩放。</p></dialog>
+<dialog id="copyBox"><form method="dialog"><div class="flex"><h2>选中后复制指令</h2><button>关闭</button></div></form><p><input readonly id="clipboard"></p></dialog>
+<script id="meta" type="application/json">__META__</script>
+<script id="worker" type="text/plain">__WORKER__</script>
+<script id="binary" type="text/plain">__BINARY__</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),nav=JSON.parse(el('meta').textContent);
+const raster=new Image();raster.src='data:image/webp;base64,__SCENE__';
+const cols=5632,rows=4096,canvas=el('map'),ctx=canvas.getContext('2d'),profile=el('profile');
+const money=n=>n.toLocaleString('en-US'),short=y=>Math.round(y*1000)/1000;
+let points=[],stops=nav.rows.map(([i,name,p,k,id,b,note,source])=>({i,name,p,k,id,b,note,source,title:nav.names[p-1]})),by=new Map(stops.map(t=>[t.i,t]));
+let guides=nav.tracks.map(([i,name,ends,ids,a,b,code,tips,note])=>({i,name,ends,ids,a,b,code,tips,note}));
+let openRoute=false,lean=false,reverse=false,route=guides[945]||guides[0],ready=false,job=0,ui=0,msg=0,off=false;
+let A=by.get(368),B=by.get(358),zA,zB,selection=null,lines=[],cut=[],progress=0,corner=[],panindex=0,mode='',menus=[],hit=[],staging=false;
+let vw=1,vh=1,dx=0,dy=0,zoom=1,fitAll=false,showNames=true;
+const item=(k,v,cl)=>{let t=document.createElement(k);if(v!=null)t.textContent=v;if(cl)t.className=cl;return t};
+const text=(k,v)=>el(k).textContent=v,hide=(k,v=true)=>el(k).hidden=v,toggle=(k,v)=>{el(k).classList.toggle('active',v);el(k).setAttribute('aria-pressed',String(v))},set=(k,f)=>el(k).onclick=f;
+function button(title,func,cls){let q=item('button',title,cls);q.onclick=func;return q}
+function status(t,delay=2800){clearTimeout(msg);text('notice',t);hide('notice',!t);if(delay)msg=setTimeout(()=>hide('notice'),delay)}
+function error(t){hide('busy',false);text('busy',t);staging=false}
+function label(t){return t.i?'G'+t.i+'　'+t.name:t.name}
+const coord=p=>[p[0],p[1],p[2]].join(' / ');
+function number(v,u){let t=item('strong',v);t.append(item('i',u));return t}
+function facts(pairs){let panel=el('numbers');panel.replaceChildren();for(let [label,value,unit]of pairs){let d=item('div');d.append(item('small',label),number(value,unit));panel.append(d)}}
+function selectStop(which,t){
+ if(!t)return;
+ if(which==='A')A=t;else B=t;
+ findPath();
+}
+function sync(){
+ for(const [id,t]of [['from',A],['to',B]]){el(id).value=label(t);el(id+'List').replaceChildren()}
+}
+function bindList(id,which){
+ const field=el(id),opt=el(id+'List');let options=[],index=0;
+ const choose=()=>{let entry=options[index];if(entry){field.value=label(entry);field.blur();selectStop(which,entry)}};
+ function high(){[...opt.children].forEach((t,i)=>t.classList.toggle('hi',i===index));opt.children[index]?.scrollIntoView({block:'nearest'})}
+ function list(value){
+   let k=value.trim().toLowerCase().replace(/[ #　]/g,'').replace(/^g0*/,'');
+   if(!k)options=[368,358,357,232,189,342,1457,1458,1459,1460,1,819].map(i=>by.get(i)).filter(Boolean);
+   else{
+     const numerical=/^\d+$/.test(k);
+     options=stops.filter(t=>numerical?(t.i+'').startsWith(k):[t.name,t.title,t.k].join(' ').toLowerCase().includes(k));
+     options.sort((a,b)=>{let rank=t=>t.i+''===k||t.name===k?0:t.name.includes(k)?1:2;return rank(a)-rank(b)||a.i-b.i});
+     options=options.slice(0,75);
+   }
+   opt.replaceChildren();index=0;
+   for(const [i,t]of options.entries()){
+     let b=button('G'+t.i+' · '+t.name,()=>{index=i;choose()});b.append(item('em','　'+t.title));
+     b.onpointerdown=e=>e.preventDefault();opt.append(b)
+   }
+   if(!options.length)opt.append(item('span','没有匹配的可到访地物'));else opt.firstChild.classList.add('hi');
+   opt.scrollTop=0;
+ }
+ field.onfocus=()=>{field.select();list('')};
+ field.oninput=()=>list(field.value);
+ field.onblur=()=>{opt.replaceChildren();field.value=label(which==='A'?A:B)};
+ field.onkeydown=e=>{
+   if(e.isComposing)return;
+   if(e.key==='Enter'){e.preventDefault();choose()}else if(e.key==='Escape'){field.blur()}
+   else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();index=Math.min(options.length-1,Math.max(0,index+(e.key==='ArrowDown'?1:-1)));high()}
+ };
+}
+bindList('from','A');bindList('to','B');
+function fillGuides(){
+ let q=el('keywords').value.trim().replace(/^#/,'');let out=el('guide');out.replaceChildren();
+ let all=guides.filter(x=>!q||[x.i,x.name,...x.ends,...x.ids.map(i=>by.get(i)?.name)].join(' ').includes(q));
+ for(let t of all){let option=item('option',String(t.i).padStart(3,'0')+'　'+t.name);option.value=t.i;out.append(option)}
+ if(!all.length){let opt=item('option','未找到相应线路');opt.value=0;out.append(opt);out.disabled=true;return}
+ out.disabled=false;out.value=(all.find(t=>String(t.i)===q)||all.find(t=>route===t)||all[0]).i
+}
+el('keywords').onkeydown=e=>{if(!e.isComposing&&e.key==='Enter'){clearTimeout(filterTimer);el('guide').onchange()}};
+el('guide').onchange=()=>{let k=Number(el('guide').value);if(k){route=guides[k-1];reverse=false;findPath()}};
+function switchTab(flag){
+ clearTimeout(filterTimer);openRoute=flag;toggle('custom',!flag);toggle('guided',flag);
+ hide('finder',flag);hide('guidance',!flag);hide('pickA',flag);hide('pickB',flag);
+ if(flag){el('keywords').value='';fillGuides()}findPath()
+}
+set('custom',()=>switchTab(false));set('guided',()=>switchTab(true));set('roads',()=>{lean=false;findPath()});set('plain',()=>{lean=true;findPath()});
+set('swap',()=>{[A,B]=[B,A];findPath()});set('there',()=>{reverse=false;findPath()});set('back',()=>{reverse=true;findPath()});
+for(let [title,a,b] of [['门外过北桥',946],['书屋临水',948],['杏花池北',950],['湛清轩岛桥',952],['五间廊桥',954],['溪口看扇',941],['西堤过桥',1],['两桥之间',1458,1459],['隔水相望',357,358],['御前殿门',1,14]]){
+ if(b&&!by.has(b))continue;
+ el('examples').append(button(title,()=>{if(b){A=by.get(a);B=by.get(b);switchTab(false)}else{route=guides[a-1];reverse=false;switchTab(true)}if(innerWidth<741)scrollTo(0,0)}))
+}
+function usingWorker(){
+ const u=URL.createObjectURL(new Blob([el('worker').textContent],{type:'text/javascript'}));
+ const worker=new Worker(u);worker.onerror=()=>error('无法运行本地寻路，请使用新版 Edge 或 Chrome 打开。');URL.revokeObjectURL(u);
+ return worker
+}
+const worker=usingWorker();
+function setMode(k=''){mode=k;toggle('pickA',k==='A');toggle('pickB',k==='B');canvas.classList.toggle('cross',!!k);if(k)status('请点图上的'+(k==='A'?'起点':'终点')+'，再按一次按钮可取消。',0);else status('',0)}
+function findPath(){
+ sync();setMode();toggle('plain',lean);toggle('roads',!lean);toggle('back',reverse);toggle('there',!reverse);
+ if(!ready)return;
+ const id=++job;staging=true;clearTimeout(ui);
+ ui=setTimeout(()=>{text('busy','正在沿可站立的方块查找…');hide('busy',false)},180);
+ for(let id of ['copy','copyend','save'])el(id).disabled=true;
+ if(openRoute)worker.postMessage({type:'guide',id,a:route.a,b:route.b,code:route.code,back:reverse});
+ else worker.postMessage({type:'route',id,a:A.id,b:B.id,plain:lean});
+}
+worker.onmessage=e=>{
+ const r=e.data;
+ if(r.type==='error'){clearTimeout(ui);error(r.error);return}
+ if(r.type==='boot'){
+   if(r.size!==nav.stats.cells)return error('本页所附坐标与路径版本不符');
+   ready=true;stops.forEach((t,i)=>{t.pt=r.pts[i]});text('scope','本页收录 '+money(stops.length)+' 处可到访地物、'+guides.length+' 条游戏导览线。用成品 ZIP 的 '+money(nav.chunks)+' 个区块重算，保留有到访点或导览线的 '+nav.sizes.length+' 片步行范围。Y 表示站立处脚面的游戏高度。');
+   findPath();return;
+ }
+ if(r.type==='audit'){document.documentElement.dataset.edges=r.edges;return}
+ if(r.id!==job)return;
+ if(r.type==='pick'){
+    let aim=selection;setMode();
+    if(!r.pt)return status('周围 12 格未找到可用脚位，请在干岸或桥面上另选。');
+    let p=r.pt,t={id:p[3],name:'坐标 '+coord(p),pt:p};
+    selectStop(aim,t);return;
+ }
+ staging=false;clearTimeout(ui);hide('busy');
+ lines=r.points||[];cut=r.gap||[];progress=0;
+ zA=lines[0]||r.ab[0];zB=lines[lines.length-1]||r.ab[1];
+ renderInfo();fit();readStep(0);showQuery();
+};
+function readQuery(){
+ let q=new URLSearchParams(location.hash.slice(1));
+ let i=Number(q.get('g'));
+ if(i>0&&guides[i-1]){route=guides[i-1];reverse=q.get('r')==='1';openRoute=true}
+ else{A=by.get(Number(q.get('a')))||A;B=by.get(Number(q.get('b')))||B;lean=q.get('fast')==='1'}
+}
+function showQuery(){
+ let slug=openRoute?'g='+route.i+'&r='+Number(reverse):A.i&&B.i?'a='+A.i+'&b='+B.i+'&fast='+Number(lean):'';
+ try{history.replaceState(null,'',location.href.split('#')[0]+(slug?'#'+slug:''))}catch{}
+}
+function launch(){
+ readQuery();switchTab(openRoute);
+ const data=el('binary'),src=atob(data.textContent.trim()),arr=new Uint8Array(src.length);
+ for(let i=0;i<arr.length;i++)arr[i]=src.charCodeAt(i);
+ data.remove();
+ worker.postMessage({type:'boot',pack:arr.buffer,tags:stops.map(t=>t.id),sides:nav.sides},[arr.buffer]);
+}
+function nudge(i){let p=lines[i],q=lines[i+1];if(!q)return '到达';
+ const v=q[0]===p[0]?(q[2]<p[2]?'北':'南'):(q[0]<p[0]?'西':'东');
+ return '向'+v+(p[1]===q[1]?'行':p[1]<q[1]?'上阶':'下阶')}
+function details(t,tag){
+ let block=item('div',null,'xtra'),title=item('h2',tag+' · '+(t.i?t.name:'自选位置'));block.append(title);
+ if(t.i){let line=item('div','G'+t.i+'　'+t.title+'　'+t.b+'　依据'+t.source,'mini');block.append(line,item('p',t.note));
+ const img=item('img');img.loading='lazy';img.alt=t.name+' · 站位视角';img.src='地物/'+String(t.i).padStart(4,'0')+'.webp';img.style='width:100%;display:block;aspect-ratio:8/5;border-radius:5px;margin-bottom:8px;object-fit:cover';img.onerror=()=>img.hidden=true;
+ let photo=item('a');photo.href=img.src;photo.target='_blank';photo.append(img);block.append(photo)
+ }
+ block.append(item('div',coord(t.pt),'mini'));el('details').append(block);
+}
+function renderInfo(){
+ el('toWalk').href='三园步行.html'+(openRoute?'#'+route.i+(reverse?'-back':''):'');
+ const none=lines.length===0;let titleA=A.name,titleB=B.name;
+ if(openRoute){titleA=route.ends[Number(reverse)];titleB=route.ends[1-Number(reverse)]}
+ hide('scrubber',none);hide('turns',none||lines.length<2);
+ hide('linekey',none);
+ text('copy',openRoute?'复制路标指令':'复制起点指令');text('copyend','复制终点指令');
+ text('copytip',openRoute?'在游戏中按 T 粘贴指令，跟着青箭前行。':'传送需允许指令。自选路线可导出坐标。');
+ for(let id of ['copy','copyend','save'])el(id).disabled=false;
+ el('save').disabled=none;
+ const v=nav.sizes[zA[4]];
+ text('lead',openRoute?route.name:titleA+' → '+titleB);
+ text('context',openRoute?'第 '+route.i+' 线　'+(reverse?'回程':'去程'):none?'步行范围分开':'同一片路网　·　连通 '+money(v[0])+' 处地物');
+ const d=el('details');d.replaceChildren();
+ if(openRoute){
+    d.append(item('p',route.note));
+    const p=route.ids[+reverse],q=route.ids[1-(+reverse)];details(by.get(p),'相关地物');if(p!==q)details(by.get(q),'相关地物');
+ }else{details(A,'起点');if(A.id!==B.id)details(B,'终点')}
+ let box=el('how');box.replaceChildren();el('turns').open=false;
+ if(none){
+    let gap=Math.hypot(...cut[0].slice(0,3).map((x,i)=>x-cut[1][i]));
+    facts([['起点一侧',v[0],'处'],['终点一侧',nav.sizes[zB[4]][0],'处'],['最近间隔',short(gap.toFixed(1)),'格']]);
+    box.append(item('strong','两边没有连续步行线。'),item('p','空心圈标出两侧最接近的可站位置。可能隔着水、墙、楼层或高差。'));
+    let row=item('div',null,'linebtn');row.style.marginTop='8px';row.append(button('看断开处',()=>fitPoints(cut,14)),button('看两端',()=>fit()));
+    box.append(row);for(let p of cut)box.append(item('div',coord(p),'mini'));
+    return;
+ }
+ let min=1e4,max=0,climb=0;
+ for(let j=0;j<lines.length;j++){let p=lines[j];min=Math.min(min,p[1]);max=Math.max(max,p[1]);if(j)climb+=Math.max(0,p[1]-lines[j-1][1])}
+ facts([['单程步数',money(lines.length-1),'步'],['累计上升',short(climb),'格'],['最高脚面',short(max),'Y']]);
+ let verb=lean?'取四邻相接的最短路线，可能穿过草地或房间。':'优先沿铺石、木板、台阶和已校验的小路走。';
+ if(openRoute)box.append(item('p',titleA+' → '+titleB,'mini'),item('p',route.tips[+reverse]));
+ else if(lines.length===1)box.append(item('p','起终点在同一个落脚位置。'));
+ else{
+  const straight=Math.hypot(zA[0]-zB[0],zA[2]-zB[2]);
+  if(lines.length>straight*3.5&&lines.length>90)box.append(item('strong','绕行较远。'));
+  box.append(document.createTextNode(verb+' 脚面在 Y '+short(min)+' 至 '+short(max)+' 之间。'))
+ }
+ el('slider').max=lines.length-1;el('slider').disabled=lines.length<2;
+ const marks=el('marks');marks.replaceChildren();corner=[];let a=0;
+ for(let i=1;i<lines.length;i++){
+    let p=lines[a],r=lines[i],q=lines[i-1],s=lines[i+1];
+    if(s&&s[0]-r[0]===r[0]-q[0]&&s[2]-r[2]===r[2]-q[2])continue;
+    let t=a,k=button(nudge(a).slice(0,2)+' '+(i-a)+' 步',()=>{readStep(t);centerStep()},'move');
+    k.append(item('em',coord(r)));corner.push({a,i,k});a=i;
+ }
+ makeTurns();
+}
+function makeTurns(){let marks=el('marks');marks.replaceChildren();for(let t of corner)marks.append(t.k)}
+function readStep(t){
+ if(!lines.length){paint();return}
+ progress=Math.min(Math.max(Math.round(t),0),lines.length-1);
+ el('slider').value=progress;text('point',coord(lines[progress]));text('count',progress+' / '+(lines.length-1)+' 步');
+ text('doing',progress===lines.length-1?'到达终点':'下一步 · '+nudge(progress));
+ el('prev').disabled=progress===0;el('next').disabled=progress===lines.length-1;
+ if(el('turns').open)for(let t of corner)t.k.classList.toggle('sel',progress>=t.a&&progress<t.i);
+ elevation();paint();
+}
+el('turns').ontoggle=()=>{if(el('turns').open)readStep(progress)};
+el('slider').oninput=e=>readStep(+e.target.value);set('prev',()=>readStep(progress-1));set('next',()=>readStep(progress+1));set('follow',()=>centerStep());
+function centerStep(){let p=lines[progress];if(!p)return;dx=p[0];dy=p[2];zoom=Math.max(zoom,8);paint()}
+function download(){
+ if(!lines.length)return;
+ const body='\uFEFF步数,X,脚面Y,Z,下一步\r\n'+lines.map((p,i)=>[i,p[0],p[1],p[2],nudge(i)].join(',')).join('\r\n');
+ let uri=URL.createObjectURL(new Blob([body],{type:'text/csv;charset=utf-8'}));let a=item('a');a.download='三园寻路·'+(openRoute?'第'+route.i+'线'+(reverse?'回程':'去程'):zA[0]+'-'+zB[0])+'·第__VERSION__版.csv';a.href=uri;a.click();setTimeout(()=>URL.revokeObjectURL(uri),1600)
+}
+async function copyTo(end){
+ let t=end?B:A,p=end?zB:zA;
+ let cmd=openRoute&&!end?'/function ywalk:go/'+(route.i*2-1+Number(reverse)):!openRoute&&t.i?'/function ymy:geo/g'+String(t.i).padStart(4,'0'):'/tp @s '+(p[0]+.5)+' '+p[1]+' '+(p[2]+.5);
+ try{await navigator.clipboard.writeText(cmd);text('copytip','已复制 '+cmd)}
+ catch{el('clipboard').value=cmd;el('copyBox').showModal();el('clipboard').select()}
+}
+set('save',download);set('copy',()=>copyTo(false));set('copyend',()=>copyTo(true));
+function setupCanvas(c,w,h){
+ let scale=Math.min(devicePixelRatio||1,2);let a=Math.max(1,Math.round(w*scale)),b=Math.max(1,Math.round(h*scale));
+ if(c.width!==a||c.height!==b){c.width=a;c.height=b}
+ let g=c.getContext('2d');g.setTransform(scale,0,0,scale,0,0);return g
+}
+function elevation(){
+ let w=profile.clientWidth,h=profile.clientHeight;if(!w||!lines.length)return;
+ let g=setupCanvas(profile,w,h);g.clearRect(0,0,w,h);
+ let span=lines.map(p=>p[1]),lo=Math.min(...span),hi=Math.max(...span);
+ if(hi-lo<2){hi+=1;lo-=1}
+ let u=i=>36+i*(w-43)/Math.max(1,lines.length-1),v=t=>h-12-(t-lo)*(h-23)/(hi-lo);
+ g.font='11px Consolas,monospace';g.textBaseline='middle';
+ for(let y of [lo,hi]){
+   let b=v(y);g.fillStyle='#527263';g.fillText('Y'+short(y),0,b);g.strokeStyle='#cdd2c4';g.lineWidth=1;g.beginPath();g.moveTo(35,b);g.lineTo(w-6,b);g.stroke()
+ }
+ g.beginPath();g.moveTo(u(0),v(span[0]));
+ for(let j=1;j<span.length;j++){g.lineTo(u(j),v(span[j-1]));g.lineTo(u(j),v(span[j]))}
+ g.strokeStyle='#1b6153';g.lineWidth=1.8;g.stroke();g.lineTo(u(span.length-1),h-7);g.lineTo(36,h-7);g.closePath();g.fillStyle='#49867526';g.fill();
+ let t=u(progress);g.strokeStyle='#a2472b';g.lineWidth=1;g.beginPath();g.moveTo(t,6);g.lineTo(t,h-6);g.stroke();g.fillStyle='#a84224';g.beginPath();g.arc(t,v(span[progress]),4,0,7);g.fill()
+}
+profile.onclick=e=>readStep((e.offsetX-36)*(lines.length-1)/(profile.clientWidth-43));
+const visible=(x,z)=>[vw/2+(x-dx)*zoom,vh/2+(z-dy)*zoom],world=(x,y)=>[(x-vw/2)/zoom+dx,(y-vh/2)/zoom+dy],plot=p=>visible(p[0],p[2]),clamp=(v,low,high)=>Math.max(low,Math.min(high,v));
+let frame=0;
+function resize(){
+ vw=canvas.clientWidth;vh=canvas.clientHeight;
+ if(!vw||!vh)return;
+ setupCanvas(canvas,vw,vh);
+ if(!lines.length&&!cut.length)fullView();else if(fitAll)fullView();else fit();
+ elevation()
+}
+function fullView(){fitAll=true;dx=cols/2-.5;dy=rows/2-.5;zoom=Math.min(vw/(cols+72),(vh-70)/rows);paint()}
+function fit(){if(!zA||!zB)return fullView();fitPoints(lines.length?lines:[zA,zB,...cut],24)}
+function fitPoints(seq,margin){
+ fitAll=false;let l=1e9,r=-l,t=l,b=-l;
+ for(let p of seq){l=Math.min(l,p[0]);r=Math.max(r,p[0]);t=Math.min(t,p[2]);b=Math.max(b,p[2])}
+ dx=(l+r)/2;dy=(t+b)/2;
+ zoom=Math.min((vw-66)/(r-l+margin*2),(vh-98)/(b-t+margin*2),21);
+ if(zoom<=0)zoom=1;paint()
+}
+function zoomOn(x,y,factor){
+ fitAll=false;let [u,v]=world(x,y);
+ zoom=clamp(zoom*factor,Math.min(vw/cols,(vh-64)/rows)*.82,56);
+ dx=u-(x-vw/2)/zoom;dy=v-(y-vh/2)/zoom;
+ dx=clamp(dx,-100,cols+100);dy=clamp(dy,-100,rows+100);paint()
+}
+function paint(){if(!frame)frame=requestAnimationFrame(draw)}
+function draw(){
+ frame=0;
+ let g=ctx;
+ g.fillStyle='#d8ddca';g.fillRect(0,0,vw,vh);
+ let [ox,oy]=visible(-.5,-.5);
+ if(raster.complete&&raster.naturalWidth){
+  g.imageSmoothingEnabled=zoom<3;g.imageSmoothingQuality='high';
+  g.drawImage(raster,ox,oy,cols*zoom,rows*zoom);
+  g.fillStyle='rgba(248,243,222,.11)';g.fillRect(ox,oy,cols*zoom,rows*zoom)
+ }
+ if(zoom>=11){
+   let [x,y]=world(0,0);
+   g.strokeStyle='rgba(26,48,38,.12)';g.lineWidth=.8;g.beginPath();
+   for(let i=Math.floor(x);i<x+vw/zoom+2;i++){let u=visible(i-.5,0)[0];g.moveTo(u,0);g.lineTo(u,vh)}
+   for(let i=Math.floor(y);i<y+vh/zoom+2;i++){let v=visible(0,i-.5)[1];g.moveTo(0,v);g.lineTo(vw,v)}g.stroke()
+ }
+ let rule=[1,2,5,10,20,25,50,100,200,250,500,1000].filter(n=>n*zoom<(vw<470?59:93)).at(-1)||1;
+ el('rule').style.width=rule*zoom+'px';text('ruletext',rule+' 格');
+ hit=[];
+ if(!zA)return;
+ g.lineJoin='round';g.lineCap='round';
+ if(lines.length>1){
+   let path=new Path2D();let lp=plot(lines[0]);path.moveTo(...lp);
+   for(let i=1;i<lines.length;i++)path.lineTo(...plot(lines[i]));
+   for(let [width,stroke]of [[8.4,'rgba(49,46,33,.38)'],[6.4,'#fff8dd'],[3.4,'#c94c26']]){g.strokeStyle=stroke;g.lineWidth=width;g.stroke(path)}
+   if(progress){
+     g.beginPath();g.moveTo(...lp);for(let i=1;i<=progress;i++)g.lineTo(...plot(lines[i]));g.strokeStyle='#095947';g.lineWidth=3.4;g.stroke();
+   }
+   let last=lp;
+   for(let j=1;j<lines.length-2;j++){
+     const p=plot(lines[j]),d=Math.hypot(p[0]-last[0],p[1]-last[1]);if(d<78)continue;
+     let q=plot(lines[Math.min(lines.length-1,j+Math.max(1,Math.floor(4/zoom)))]);last=p;
+     g.save();g.translate(...p);g.rotate(Math.atan2(q[1]-p[1],q[0]-p[0]));g.beginPath();g.moveTo(5,0);g.lineTo(-4,-5);g.lineTo(-2,0);g.lineTo(-4,5);g.closePath();g.strokeStyle='#fff6db';g.lineWidth=2;g.stroke();g.fillStyle=j<=progress?'#095947':'#bf4422';g.fill();g.restore()
+   }
+ }
+ const occupied=[[0,0,Math.min(vw,330),67],[vw-68,0,vw,151],[0,vh-59,Math.min(vw,300),vh],[vw-116,vh-75,vw,vh]];
+ const clear=(x,y,w,h)=>x>2&&y>3&&x+w<vw-3&&y+h<vh-3&&occupied.every(([u,v,r,b])=>x+w+4<u||y+h+4<v||x-4>r||y-4>b);
+ function round(x,y,w,h,r=4){g.beginPath();g.roundRect(x,y,w,h,r)}
+ function tag(x,y,name,col,active=false,t=null){
+   g.font=(active?'600 13':'12')+'px "Microsoft Yahei",sans-serif';
+   let text=name;
+   const cap=Math.min(vw-28,active?234:124);
+   while(text.length>2&&g.measureText(text).width>cap-17)text=text.slice(0,-2)+'…';
+   const width=Math.ceil(g.measureText(text).width)+14,height=active?25:21;
+   let tried=[[x+13,y-height-9],[x-width-13,y-height-9],[x+13,y+9],[x-width-13,y+9],[x-width/2,y-height-20],[x-width/2,y+18]];
+   if(!active)tried=tried.slice(0,3);
+   for(let [u,v] of tried){
+     if(active){u=clamp(u,4,vw-width-4);v=clamp(v,5,vh-height-5)}
+     if(!clear(u,v,width,height))continue;
+     occupied.push([u,v,u+width,v+height]);
+     if(active){g.strokeStyle=col;g.lineWidth=1.4;g.beginPath();g.moveTo(x,y);g.lineTo(clamp(x,u+4,u+width-4),v+height/2);g.stroke()}
+     round(u,v,width,height,4);g.fillStyle=active?col:'rgba(254,252,239,.89)';g.fill();
+     g.strokeStyle=active?'#fff6de':'rgba(101,104,74,.45)';g.lineWidth=1;g.stroke();
+     g.fillStyle=active?'white':'#16382f';g.textBaseline='middle';g.textAlign='left';g.fillText(text,u+7,v+height/2+.5);
+     if(t)hit.push({x:u,y:v,w:width,h:height,t});return true;
+   }
+   return false;
+ }
+ function circle(x,y,r,color,stroke,line=2){g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.fillStyle=color;g.fill();g.lineWidth=line;g.strokeStyle=stroke;g.stroke()}
+ let e1=openRoute?route.ends[Number(reverse)]:A.name,e2=openRoute?route.ends[1-Number(reverse)]:B.name;
+ const ends=[[zA,e1,'#175b4c','起'],[zB,e2,'#97372b','终']];
+ for(let [p]of ends){let [x,y]=plot(p);occupied.push([x-9,y-9,x+9,y+9])}
+ if(lines.length>2&&progress>0&&progress<lines.length-1){let [x,y]=plot(lines[progress]);occupied.push([x-9,y-9,x+9,y+9])}
+ for(let [p,name,col,ch] of ends){
+   let [x,y]=plot(p);if(x<0||y<0||x>vw||y>vh)continue;
+   tag(x,y,name,col,true);
+ }
+ if(cut.length){
+   for(let [j,p]of cut.entries()){
+    let [x,y]=plot(p);circle(x,y,9,'rgba(255,243,217,.25)','#fff7e1',5);circle(x,y,8,'transparent',j?'#97372b':'#175b4c',2);
+    tag(x,y,j?'终点侧边界':'起点侧边界','#664e31',true)
+   }
+ }
+ if(showNames){
+   let near=[];
+   for(let t of stops){
+     let p=t.pt,[x,y]=plot(p);
+     if(x<5||y<7||x>vw-5||y>vh-5||p[3]===zA[3]||p[3]===zB[3])continue;
+     let rank=t.title===t.name||t.name.includes('·')&&t.name.endsWith(t.title)?0:t.k==='桥梁'?1:t.k==='园门'?2:3;
+     near.push({x,y,t,rank});
+   }
+   near.sort((a,b)=>a.rank-b.rank||a.t.i-b.t.i);
+   let shown=0;
+   for(let {x,y,t,rank}of near){
+     const small=zoom<.5;
+     if(shown>vw*vh/(small?18500:13700))break;
+     if(small&&rank>0||zoom<1&&rank>=2)continue;
+     if(!clear(x-2,y-2,5,5))continue;
+     if(tag(x,y,t.name,'#315545',false,t)){
+       circle(x,y,3.4,rank===1?'#99472a':'#23574d','#fcf4d8',1.4);
+       hit.push({x:x-7,y:y-7,w:14,h:14,t});occupied.push([x-4,y-4,x+4,y+4]);shown++;
+     }
+   }
+ }
+ for(let [p,name,col,ch]of ends){
+    let [x,y]=plot(p);circle(x,y,11.8,col,'#fff3d6',2.4);g.font='bold 12px sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillStyle='white';g.fillText(ch,x,y+.5)
+ }
+ if(progress>0&&progress<lines.length-1){let p=plot(lines[progress]);circle(...p,8.1,'#e9b75f','#fff9ed',2.5);circle(...p,5.4,'#ffe6a1','#643923',2.1)}
+}
+let pointers=new Map(),startDrag=null,pinch=0,lastDown=0;
+function pos(e){let b=canvas.getBoundingClientRect();return [e.clientX-b.left,e.clientY-b.top]}
+function distance(){let [a,b]=pointers.values();return Math.hypot(a[0]-b[0],a[1]-b[1])}
+canvas.onpointerdown=e=>{
+ const p=pos(e);canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,p);
+ if(pointers.size===1)startDrag={x:p[0],y:p[1],dx,dy,moved:false};
+ else{startDrag=null;pinch=distance()}
+};
+canvas.onpointermove=e=>{
+ let p=pos(e),[u,v]=world(...p);
+ hide('where',false);text('where','X '+Math.round(u)+'  Z '+Math.round(v));
+ if(!pointers.has(e.pointerId))return;
+ pointers.set(e.pointerId,p);
+ if(pointers.size===2){
+   let [a,b]=pointers.values(),d=distance();if(pinch>0)zoomOn((a[0]+b[0])/2,(a[1]+b[1])/2,d/pinch);pinch=d;
+ }else if(startDrag&&pointers.size===1){
+   let h=p[0]-startDrag.x,l=p[1]-startDrag.y;
+   if(Math.hypot(h,l)>4||startDrag.moved){
+      startDrag.moved=true;fitAll=false;canvas.classList.add('dragging');dx=clamp(startDrag.dx-h/zoom,-100,cols+100);dy=clamp(startDrag.dy-l/zoom,-100,rows+100);paint()
+   }
+ }
+};
+canvas.onpointerleave=()=>hide('where');
+canvas.onpointercancel=e=>{pointers.delete(e.pointerId);startDrag=null;canvas.classList.remove('dragging');hide('where')};
+canvas.onpointerup=e=>{
+ let tap=!!startDrag&&!startDrag.moved&&pointers.size===1;
+ startDrag=null;pointers.delete(e.pointerId);canvas.classList.remove('dragging');if(!tap||!ready||staging)return;
+ let p=pos(e),[u,v]=world(...p);let name=hit.find(t=>t.x<=p[0]&&p[0]<=t.x+t.w&&t.y<=p[1]&&p[1]<=t.y+t.h)?.t;
+ if(mode){
+   if(name){selectStop(mode,name);return}
+   selection=mode;
+   worker.postMessage({type:'pick',id:++job,x:u,z:v});return;
+ }
+ let now=performance.now();
+ if(now-lastDown<290){zoomOn(...p,1.9);lastDown=0;return}lastDown=now;
+ if(name){status('G'+name.i+' · '+name.name+'　'+coord(name.pt)+'　'+name.b);return}
+ if(!lines.length)return;
+ let j=0,best=1e10;
+ for(let i=0;i<lines.length;i++){let [x,y]=plot(lines[i]),d=Math.hypot(p[0]-x,p[1]-y);if(d<best){best=d;j=i}}
+ if(best<25)readStep(j);
+};
+canvas.addEventListener('wheel',e=>{e.preventDefault();zoomOn(...pos(e),Math.exp(-clamp(e.deltaY,-180,180)*.0028))},{passive:false});
+canvas.onkeydown=e=>{
+ if(e.key==='Escape'){setMode();return}
+ let delta={ArrowLeft:[-1,0],ArrowUp:[0,-1],ArrowRight:[1,0],ArrowDown:[0,1]}[e.key];
+ if(delta){dx+=delta[0]*48/zoom;dy+=delta[1]*48/zoom;e.preventDefault();paint()}
+ if(['+','=','-'].includes(e.key)){e.preventDefault();zoomOn(vw/2,vh/2,e.key==='-'?0.65:1.55)}
+};
+set('plus',()=>zoomOn(vw/2,vh/2,1.5));set('minus',()=>zoomOn(vw/2,vh/2,1/1.5));set('fit',fit);set('whole',fullView);
+set('pins',()=>{showNames=!showNames;toggle('pins',showNames);paint()});
+set('pickA',()=>setMode(mode==='A'?'':'A'));set('pickB',()=>setMode(mode==='B'?'':'B'));
+set('help',()=>el('helpBox').showModal());
+raster.onload=paint;
+new ResizeObserver(resize).observe(el('stage'));
+el('keywords').onsearch=()=>{if(!el('keywords').value)fillGuides()};
+let filterTimer=0;
+el('keywords').oninput=()=>{clearTimeout(filterTimer);fillGuides();if(el('guide').value&&Number(el('guide').value)>0)filterTimer=setTimeout(()=>el('guide').onchange(),350)};
+resize();launch();
+</script></body></html>

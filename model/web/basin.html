@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect fill='%23134c50' width='40' height='40' rx='9'/%3E%3Cpath d='M5 30h30M20 30V8M7 25Q7 4 20 27Q33 4 33 25' stroke='%23f8e7ae' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<title>谐奇趣 · 两池水法 | 圆明园三园</title>
+<link rel="stylesheet" href="谐奇趣/水院.css">
+</head>
+<body>
+<header>
+<div class="headline">
+<a class="home" href="三园漫游.html"><span aria-hidden="true">←</span> 三园漫游</a>
+<div class="brand"><svg class="crest" viewBox="0 0 70 72" role="img" aria-label="水花纹章"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+<path d="M6 58q14-3 17 4h24q3-7 17-4M12 65Q23 68 35 68T58 65M35 62V14m-2 36C20 3 7 26 7 50m30 0c13-47 26-24 26 0M32 38C20 14 27 6 35 3c8 3 15 11 3 35M22 52q13 5 26 0M27 44q8 4 16 0M9 53q9-3 11 5m41-5q-9-3-11 5"/></g></svg>
+<div><h1>谐奇趣</h1><span>长春园　·　西洋楼</span></div></div>
+<button class="enter" id="openGame">进园指令 <b aria-hidden="true">↗</b></button>
+</div>
+<nav aria-label="谐奇趣专题" id="tabs">
+<a href="#model">南北水法</a><a href="#evidence">旧影叠看</a><a href="#paper">图档细读</a><a href="#trail">穿楼一周</a><a href="#album">园中取景</a>
+</nav>
+</header>
+<main>
+<section id="model" class="view">
+<div class="layout">
+<div>
+<div id="stage" class="stage" data-key="south">
+<div class="mhead"><div class="switch" id="pondTabs"><button data-key="south">南池 · 翻尾石鱼</button><button data-key="north">北池 · 三层水法</button></div>
+<button class="plain" id="reset">复位</button></div>
+<div id="port"><canvas id="objectView" aria-label="旋转查看水法。用方向键旋转，加减键缩放。" tabindex="0"></canvas><img id="still" hidden alt="水池模型备用图"></div>
+<div class="metrics"><span class="ruler" id="ruler"></span><span id="scaleInfo"></span></div>
+<div class="stagefoot"><div class="tool"><button id="closer" aria-label="放大">＋</button><button id="farther" aria-label="缩小">−</button><button id="rotate">转一周</button></div>
+<span id="ang"></span><button id="night">暮色</button></div>
+</div>
+<div class="subbar"><span id="engine"></span><span>拖动转向，滚轮或双指缩放</span></div>
+</div>
+<aside class="info">
+<div class="over" id="over"></div>
+<h2 id="workName"></h2><p id="desc"></p>
+<div id="numbers" class="numbers"></div>
+<div class="unit"><h3>从哪儿看</h3><div class="pills" id="snap"></div></div>
+<div class="unit"><h3>拆看细部 <span id="counts"></span></h3>
+<div id="parts" class="pills"></div>
+<p id="partText" class="small"></p>
+<div class="row" id="tools"><button id="wet">显水束</button><button id="flow">看水花</button><button id="isolate">单看此件</button><button id="base">显底座</button></div>
+<label class="range" for="cut"><span>水平剖切</span><input id="cut" type="range" min="0" max="100" value="100"><output id="height">全部</output></label>
+</div>
+<div class="jump"><a href="#evidence" id="checkImage">对照原件 →</a><button data-cmd="/function ymy:xie">复制入园指令</button></div>
+</aside>
+</div>
+<div class="rowline"><span>构件取自 Java 版交付存档。色彩和投影为近似显示，水束上的亮点用于示意流向。</span><span id="footprint"></span></div>
+</section>
+<section id="evidence" class="view" hidden>
+<div class="splitHead"><h2>把模型放回画面</h2><div class="switch" id="alignTabs"></div></div>
+<div class="layout">
+<div><div class="comparison" id="comparison">
+<img id="original" alt="原册局部"><img id="projection" alt="同视角的实际存档模型投影">
+<svg id="marks" aria-label="原图和模型位置"></svg><div id="divider"></div>
+</div>
+<div class="cmpCtrl"><button id="reveal">左右分看</button><input type="range" id="opacity" min="0" max="100" value="65" aria-label="模型显示程度"><output id="alpha">65%</output><button id="labels">标出量点</button></div>
+<p id="srcCap" class="small"></p></div>
+<aside class="info"><h3 id="alignment"></h3><p id="alignNote"></p>
+<div id="cal"></div><p class="small" id="calNote"></p>
+<div class="jump"><button id="toMesh">回到立体模型</button><a href="#paper">读图档 →</a></div></aside></div>
+</section>
+<section id="paper" class="view" hidden>
+<div class="splitHead"><h2>两池各据何图</h2><div class="row"><button id="prevPaper">上一幅</button><span id="paperN"></span><button id="nextPaper">下一幅</button></div></div>
+<div id="paperItems" class="pills"></div>
+<div class="layout">
+<div><div id="desk" class="desk"><img alt="" id="paperImg" tabindex="0"></div><div class="subbar"><span id="paperSize"></span><div class="row"><button id="paperScale">看大图</button><button id="paperReset">适合窗口</button></div></div></div>
+<aside class="info">
+<div id="paperSource" class="over"></div><h3 id="paperTitle"></h3><p id="paperNote"></p>
+<h4>落在园里</h4><p id="paperEffect"></p><details><summary>册名、页序与裁框</summary><div id="trace" class="small"></div></details>
+<div class="jump"><button id="paperLook">看相应景物</button><button id="paperPair">与另一图对读</button></div>
+</aside></div>
+</section>
+<section id="trail" class="view" hidden>
+<div class="splitHead"><h2>两层往返，走一整圈</h2><div class="switch" id="trailTabs"><button>上层去北池</button><button>下层回南池</button></div></div>
+<div class="trailGrid">
+<div class="mapframe"><div class="map" id="map"><img id="pathMap" alt="谐奇趣两池与正楼俯视图"><svg id="lineMap" viewBox="0 0 109 188" aria-label="逐格游线"></svg><span class="north">↑ 北</span></div></div>
+<div class="trip">
+<div class="subbar"><b id="titleWalk"></b><div id="mapLayer" class="switch"><button>随脚步</button><button>屋面</button><button>楼上</button><button>楼下</button></div></div>
+<img id="walker" alt="实际脚位前方的景色"><div class="subbar"><span id="shotCaption"></span><span>点路线跳步</span></div>
+<div id="elevation" class="profile"><svg id="profile" viewBox="0 0 600 72" preserveAspectRatio="none" aria-label="层高剖面"></svg></div>
+<input id="track" type="range" min="0" max="322" value="0" aria-label="脚步进度">
+<div class="subbar"><div class="row"><button id="trailPlay">开始走</button><button id="prevStep">−1</button><button id="nextStep">+1</button><button id="reverse">反向</button></div>
+<span id="stepInfo"></span></div>
+<div id="trailPlaces" class="pills"></div><p id="walkNote"></p>
+<div class="jump"><button id="walkCmd">复制本线指令</button><button id="continue">继续到另一池</button></div></div>
+</div>
+<p class="small">上下两段均按 Java 方块碰撞形状复核。图中以北为上，遇室内段可以切换剖面。露天的站点取完整屋面，剖面省去展示件。视角按沿途定点切换，具体游路为本次设计。</p>
+</section>
+<section id="album" class="view" hidden>
+<div class="splitHead"><h2 id="sceneTitle"></h2><div id="modes" class="switch"><button>日景</button><button>暮色</button><button>整格版</button><button>并看</button></div></div>
+<div class="layout">
+<div><div class="frame" id="gallery"><img id="viewImg" alt="当前机位"><img id="plainPhoto" alt="同机位整格版" hidden><div id="curtain" hidden></div></div>
+<div class="subbar"><button id="prevScene">上一景</button><div id="lens"></div><button id="nextScene">下一景</button></div>
+<input hidden type="range" id="pairPos" value="50" min="0" max="100" aria-label="日景和整格版对照位置">
+</div>
+<aside class="info"><div class="over" id="serial"></div><p id="viewNote"></p>
+<div class="jump"><button id="copyView"></button><button id="magnify">看大图</button></div>
+<div id="abTabs" class="pills"></div><div id="thumbs"></div>
+</aside></div>
+<p class="small">由本版方块和展示件计算的图像。整格版显示 Archivox 总装的几何。画面使用近似色、光照和透明度，取景视野角为本页所选。</p>
+</section>
+</main>
+<footer><span>圆明园三园　/　长春园西洋楼</span><span>模型一格合半米　·　Java 1.20.1</span></footer>
+<dialog id="game"><form method="dialog"><button class="close" aria-label="关闭">×</button></form><h2>到谐奇趣</h2><p>在本版 Java 存档中使用指令。先回主世界，点一条复制。选好站位等细件出现，再演示主景水花。</p><div id="quickCmd"></div><p class="small">两池各自控制。收起水束会暂停相应池的水花，也会改变附近其他玩家看到的水景。望远镜只在主动领取时加入物品栏。</p></dialog>
+<dialog id="zoom"><button class="close" aria-label="关闭大图">×</button><img id="large" alt="放大查看"><div id="bigLabel"></div></dialog>
+<output id="toast" aria-live="polite"></output>
+<script src="谐奇趣/回读.js"></script><script src="谐奇趣/光影.js"></script><script src="谐奇趣/投影.js"></script><script src="谐奇趣/两池.js"></script></body></html>

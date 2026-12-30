@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>洋门与夹道 · 观水法</title>
+<link rel="stylesheet" href="洋门与夹道/洋门.css"></head>
+<body>
+<header><div class="wrap">
+<div class="brand"><span class="seal" aria-hidden="true">长春<br>园记</span><div><span class="over">西洋楼　/　观水法</span><h1>洋门与夹道</h1></div></div>
+<nav id="tabs" aria-label="内容"><a href="#model">门上细部</a><a href="#compare">铜版对读</a><a href="#walk">走向泽兰堂</a><a href="#plates">原图出处</a></nav>
+<nav class="out"><a href="观水法.html">石屏</a><a href="方塔与盆树.html">方塔</a><a href="三园漫游.html#geo-1403">三园总图 ↗</a></nav>
+</div></header>
+<main class="wrap">
+<section id="model" aria-label="旋转与分层">
+<div class="stage">
+<div class="pane" id="live"><canvas id="cast" tabindex="0" aria-label="三维洋门和夹门。点击构件查看档案。方向键旋转，按住 Shift 平移，加减键缩放。"></canvas><img id="still" hidden alt="">
+<div class="legend"><div id="modelTag"></div><small id="engine">正在读取存档</small></div>
+<div class="tbar" id="tbar"><button id="fit" title="恢复本视图">复位</button><button id="rotate" aria-pressed="false">环看</button><button id="dragMode" aria-pressed="false">平移</button><button id="less" aria-label="缩小">−</button><button id="more" aria-label="放大">＋</button></div>
+<div id="angle"></div></div>
+<div class="caption" id="gesture">点击构件读编号，拖动转看。按住 Shift 平移，双指或滚轮缩放，双击复位。</div>
+</div>
+<aside><div class="eyebrow"><span>从观水法到泽兰堂</span><span id="edition"></span></div>
+<div class="flex"><h2 id="modelName"></h2><div class="chips" id="castSide"></div></div>
+<p id="modelNote"></p>
+<div class="controls">
+<div class="flex"><label>单看 <select id="filter" aria-label="显示部位"></select></label><button id="tint" aria-pressed="false">标出部位</button><button id="night" aria-pressed="false">暗底</button></div>
+<label>上下拆分<input id="lift" type="range" min="0" max="225" value="0"><output id="rise"></output></label>
+<label>照明方位<input id="sun" type="range" min="-180" max="180" value="4"><output id="degrees"></output></label>
+</div>
+<div id="reader" aria-live="polite"><b id="item">点选门上的石件</b><span id="location">可读出这件构件在存档里的材质、编号与中心坐标。</span></div>
+<div id="scopes" class="chips"></div><div id="presets" class="tiles"></div>
+<p class="fine" id="figures"></p>
+<div class="links"><a href="#compare">与第十六图对读 ↗</a><a href="#walk">在游戏中看 ↗</a></div>
+</aside></section>
+
+<section id="compare" hidden aria-label="铜版和投影对读">
+<div class="stage"><div class="pane" id="paper">
+<div id="fitFrame"><img id="print" alt=""><img id="tracing" alt=""><svg id="ticks" xmlns="http://www.w3.org/2000/svg"></svg></div>
+<div class="legend"><div id="plotTag"></div><small>第十六图 · 局部</small></div>
+<div class="tbar"><button id="marks" aria-pressed="true">校点</button><button id="original">原刻</button><button id="overlay">叠看</button><button id="projection">投影</button></div>
+</div><div class="caption spread"><span><b class="dot"></b>原图读点　<b class="box"></b>模型投影</span><span id="scale"></span></div></div>
+<aside><div class="eyebrow"><span>铜版第十六图</span><a href="资料回查.html#200">原件 200 ↗</a></div>
+<div class="flex"><h2>沿轮廓校读</h2><div id="plotSide" class="chips"></div></div>
+<div class="flex" id="chooseLens"><div class="chips"><button id="parallel">平行投影</button><button id="perspective">局部透视</button></div><a href="#model" id="locate">转看这个部位 ↗</a></div>
+<div class="flex" id="returnRow"><div class="chips"><button id="prevEd">第 47 版</button><button id="thisEd">第 48 版</button></div><div class="chips"><button id="frontPoint">正面六点</button><button id="sidePoint">回檐四点</button></div></div>
+<label class="slider">叠入模型<input id="alpha" type="range" min="0" max="100" value="46"><output id="opacity"></output></label>
+<div class="flex"><strong id="pointTitle"></strong><div class="pair"><button id="backPoint" aria-label="上一校点">‹</button><button id="nextPoint" aria-label="下一校点">›</button></div></div>
+<div id="macro"><div><canvas id="ink" width="352" height="178"></canvas><small>原刻</small></div><div><canvas id="modelInk" width="352" height="178"></canvas><small id="inkVersion">第 48 版</small></div></div>
+<div class="metrics"><span id="dx"></span><span id="dy"></span><span id="delta"></span></div>
+<p id="pointNote"></p><p class="fine" id="sourceXY"></p>
+<div id="returnStats"><div class="spread"><strong>两版同框</strong><span>中位偏差 · 像素</span></div><div class="returnCols"><div>共用 34 点<b id="commonOffset"></b></div><div>正面 6 点<b id="tabOffset"></b></div><div>回檐 4 点<b id="endOffset"></b></div></div><p class="fine" id="changePoint" aria-live="polite"></p></div>
+<div class="grid" id="points"></div>
+<p class="fine" id="fitNote"></p>
+<details><summary>两种投影怎样取框</summary><p class="fine">第 47 版每侧 36 点，第 48 版每侧 40 点。两版沿用同一画框、焦距和原图读点。正面六点是两门各自从中央向两端数的第一、第三和第九片，均在共用点内。第 1、2 点取自冠尖之间和槛口中央，用来定高，统计只算余下 34 或 38 点。第 37 至 40 点依次落在画中可见的四片侧檐垂饰，另一端依对称关系补绘。以可见券腹的深度估计侧角，以檐口和门槛的平均斜度估计高低。原图的纸缝、刀痕、树篱遮挡和读点选择都会影响结果。</p>
+<p class="fine">平行投影沿同一方向看各点。局部透视借用方塔和阶前双器十对读点估算的焦距，重新对准本门。全图并非测量照片，两者都无法同时对齐每处细节。表内距离单位为原图像素，向右和向下为正。</p></details>
+<div class="links"><a href="洋门与夹道/洋门量读.csv" download>下载两种投影量读表 ↓</a><a href="#plates" id="seeRef">另一印本 ↗</a></div>
+<div class="links"><a href="洋门与夹道/第47至48版洋门对读.csv" download>两版对读表 ↓</a><a href="洋门与夹道/第47版洋门量读.csv" download>第 47 版量读表 ↓</a></div>
+</aside></section>
+
+<section id="walk" hidden aria-label="走向泽兰堂">
+<div class="stage"><div class="pane" id="view"><img id="scene" alt=""><a id="full" target="_blank" rel="noopener">打开大图 ↗</a></div>
+<div class="caption spread"><span id="pos"></span><span id="target"></span></div>
+<div class="footmap"><div class="flex"><h3 id="trackHead"></h3><span id="now"></span></div>
+<svg id="walkmap" viewBox="0 0 760 430" role="img" aria-label="南在上，东在左。两条线由观水法通往泽兰堂。"></svg>
+<div class="profilebox"><svg id="heights" viewBox="0 0 760 124" role="img" aria-label="台阶和夹道脚位高程"></svg>
+<label class="slider"><button id="prevStep" aria-label="后退一步">−</button><input id="distance" type="range" value="0" min="0" max="132" aria-label="沿路线逐步查看"><button id="nextStep" aria-label="前进一步">＋</button></label></div>
+<div class="flex"><b id="stageName"></b><span id="stepLoc"></span></div>
+<div class="flex floor"><span id="floorName"></span><span id="match"></span></div>
+<div id="stops"></div>
+<div class="command"><code id="walkIn"></code><button data-copy="walkIn">复制去程起点</button></div>
+<div class="command"><code id="walkOut"></code><button data-copy="walkOut">复制回程起点</button></div>
+<div class="command"><code id="trail"></code><button data-copy="trail">复制步线指令</button></div>
+<p class="fine">先在主世界靠近洋门，再执行一次步线指令。金点标出十处转折。拖动标尺查看每一步的高度和石材，选编号可查看离这一点最近的观察图。两线各自下夹门后沿墙走，分别转入泽兰堂北台两端的短径。西侧多走 16 步。</p>
+<div class="links"><a href="洋门与夹道/夹道脚位.csv" download>下载两路脚位 ↓</a><a href="泽兰堂北台.html">接看北台分阶 ↗</a><a href="三园步行.html">全部步线 ↗</a></div></div></div>
+<aside><div class="eyebrow"><span id="stepHead"></span><span>Java 1.20.1</span></div>
+<div class="flex"><h2 id="station"></h2><div class="chips" id="stepSide"></div></div>
+<p id="desc"></p>
+<div id="modes" class="chips"></div>
+<div class="command"><code id="cmd"></code><button data-copy="cmd" id="copyCmd">复制定位</button></div>
+<div class="flex"><h3>十七处实测视角</h3><div class="pair"><button id="last" aria-label="上一处">‹</button><button id="next" aria-label="下一处">›</button></div></div>
+<div class="grid" id="spots"></div>
+<h3>建筑关系 · 取景图</h3><div class="grid" id="roof"></div>
+<p id="limits" class="fine"></p>
+<div class="command"><code id="menu">/function ymy:baroque</code><button data-copy="menu">复制目录指令</button></div>
+<p class="fine">进入已开启指令的主世界，按 T 粘贴。菜单中可选东线或西线。日景、黄昏、总装图均在本机离线渲染，光影和方块贴图与游戏内有差别。</p>
+<a href="三园步行.html">浏览三园步行路线 ↗</a>
+</aside></section>
+
+<section id="plates" hidden aria-label="原图出处">
+<div class="stage"><div class="pane" id="book"><img id="originalArt" alt=""><div class="tbar"><button id="artFit">全图</button><button id="actual">原大</button><button id="artLess" aria-label="缩小原图">−</button><button id="artMore" aria-label="放大原图">＋</button></div></div>
+<div class="caption spread"><span>双指或滚轮缩放，拖动移图。双击回到全图。</span><a id="download" target="_blank" rel="noopener">打开图版 ↗</a></div></div>
+<aside><div class="eyebrow"><span>六件资料　/　十七幅图</span><span id="plateNo"></span></div>
+<h2 id="title"></h2><p id="paperNote"></p>
+<div id="evidence" class="tiles"></div>
+<h3 id="folio"></h3><p id="filename" class="fine"></p><p id="rect" class="fine"></p>
+<div class="links"><a id="allPages">从原件回查 ↗</a><a href="#compare">返回校点 ↗</a></div>
+</aside></section>
+<footer><span>乾隆朝铜版记录了早期面貌。山花归属、门背、坡长和色彩为推定。后门双扇为通行打开。至咸丰十年是否仍照图保存，尚无足够证据。</span><a href="本版校订.html">本版校订 ↗</a></footer>
+<noscript>请打开浏览器的 JavaScript。原图和取景图也可在同名文件夹内直接查看。</noscript>
+<p id="message" role="status"></p>
+</main>
+<script src="洋门与夹道/回读.js"></script><script src="洋门与夹道/光照.js"></script><script src="洋门与夹道/投影.js"></script><script src="洋门与夹道/洋门.js"></script>
+</body></html>

@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>河床与水下构件 · 三园水工图录</title><link rel="icon" href="data:,">
+<style>
+:root{--paper:#f6f3e9;--ink:#203c37;--hair:#cccbb9;--pine:#185148;--red:#a03d26;--sub:#586861;--foam:#fffcf3;--ser:"Source Han Serif SC","Songti SC",SimSun,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 system-ui,"Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+main,.top>div{width:min(1510px,94%);margin:auto}
+.top{background:#123e39;color:#fffbed;border-bottom:3px double #b4a77e}
+.top>div,nav,.row,.ctrl,.key,.links{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.top>div{padding:15px 0;gap:16px}
+.seal{border:1px solid #f8e6c4;outline:2px solid #a94a32;font:16px/1.1 var(--ser);letter-spacing:.12em;background:#a64a32;padding:3px 1px 3px 3px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--ser);letter-spacing:.06em}
+h1{font-size:clamp(21px,2.2vw,30px);font-weight:600}
+h2{font-size:clamp(19px,1.85vw,27px);font-weight:600}
+h3{font-size:18px}
+.top small{margin-left:3px;color:#d8d4b6;letter-spacing:.07em}
+a{color:var(--pine);text-decoration-thickness:1px;text-underline-offset:.22em}
+.top a{color:#e4ddbc;margin-left:auto;font-size:14px;text-decoration:none}
+a:hover{color:var(--red)}.top a:hover{color:white}
+nav{justify-content:space-between;padding:15px 0 12px;border-bottom:1px solid var(--hair)}
+button,select,input{background:var(--foam);font:inherit;line-height:1.35;border:1px solid #b9c1b1;padding:7px 11px;color:var(--ink);border-radius:4px;min-height:36px}
+button,select{cursor:pointer}
+button:hover{background:#e6e4d8}button:focus-visible,input:focus-visible,select:focus-visible,canvas:focus-visible{outline:3px solid #c46432;outline-offset:2px}
+button[aria-pressed=true]{background:var(--pine);border-color:var(--pine);color:white}
+button[disabled]{opacity:.45;cursor:default}
+select{max-width:100%;font-weight:bold;color:var(--pine)}
+.parts{display:inline-flex;align-items:center;max-width:100%;gap:0}
+.parts button{border-radius:0;margin-left:-1px}.parts button:first-child{border-radius:4px 0 0 4px;margin:0}.parts button:last-child{border-radius:0 4px 4px 0}
+.row{justify-content:space-between}.ctrl{gap:7px}
+.muted,small,.basis,.key,.micro{font-size:13px;color:var(--sub)}
+.red,.alert{color:var(--red)}b{font-weight:600}
+.heading{padding:14px 0 9px}.mini{font:14px var(--ser);letter-spacing:.13em;color:var(--red);border:1px solid #b37763;padding:4px 4px 4px 6px}
+.wall{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) 265px;gap:20px;align-items:start}
+.wall>div,.wall>section{min-width:0}
+.plate{background:#fbfaf3;border:1px solid var(--hair);box-shadow:0px 2px 5px #4144310a;position:relative}
+.mast{min-height:53px;padding:7px 12px;border-bottom:1px solid #dedcca}
+canvas{display:block;width:100%;touch-action:manipulation;cursor:crosshair;outline-offset:-2px}
+#cut,#map{height:clamp(261px,23vw,342px)}
+#legend{padding:9px 12px;min-height:62px;align-content:center;gap:3px 12px;border-top:1px solid #dedcca}
+.key span{white-space:nowrap}.swatch{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:5px;border-radius:1px;box-shadow:inset 0 0 0 1px #0001}
+#mark{display:inline-block;background:#ffe98999;border:2px solid #b84e23}
+#slice{padding:8px 12px;border-top:1px solid #dedcca;min-height:62px;font-size:14px;line-height:1.6}
+.navrow{padding:10px 0 2px;gap:7px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+#stat{font-size:14px}
+#focus{padding:11px 0}#focus b{font-size:15px}
+#read{font-size:13px;line-height:1.5}
+#read>div{padding:7px 0;border-bottom:1px dotted #b8b6a5}
+code{font-size:12px;color:#486360;display:block;overflow-wrap:anywhere;white-space:normal;line-height:1.4;padding-top:4px}
+input[type=number]{width:4.6em;padding:5px 2px;text-align:center}
+#y{width:3.3em}
+form label{font-size:13px;margin-right:3px}
+#seek{gap:6px;justify-content:space-between}
+.detail{padding:12px 14px;border-top:3px solid var(--pine);background:#e3ebe1}
+.detail .links{gap:8px 14px;margin-top:10px}
+.detail p{line-height:1.78;margin-top:8px}.detail .basis{padding-top:10px;border-top:1px solid #c5d1c3;line-height:1.7}
+#trace{margin-top:7px}#trace button{display:block;background:transparent;border:none;padding:3px 2px;font-size:13px;text-align:left;text-decoration:underline;text-underline-offset:2px;min-height:29px}
+#trace button:hover{color:var(--red)}
+[hidden]{display:none!important}
+.stack{margin:8px 0 5px;border-top:1px solid var(--hair);padding:13px 0}
+.stack .row{padding-bottom:9px}
+#layers{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}
+#layers button{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:5px 7px;min-height:50px;border-radius:2px;position:relative;text-align:left;background:var(--foam);border:1px solid #dedecf}
+#layers button:hover{border-color:#779783}
+#layers button.changed:after{content:"";position:absolute;right:3px;top:4px;width:7px;height:7px;border-radius:100%;background:var(--red)}
+#layers button[aria-pressed=true]{outline:2px solid var(--red);outline-offset:-2px;color:var(--ink);background:#f3e7dc}
+#layers button b{font-size:12px;color:var(--sub)}#layers button span{font-size:13px;max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.foot{border-top:3px double #ccc9b3;margin-top:5px;padding:16px 0 26px;display:grid;grid-template-columns:1fr .7fr;gap:20px}
+.foot .links{align-content:flex-start;gap:9px 20px;justify-content:flex-end;font-size:14px}
+@media(max-width:1170px){.wall{grid-template-columns:1fr 1.05fr;gap:14px}.detail{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:12px}.detail .basis{margin-top:0;border:0;padding-top:0}#layers{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:800px){.wall{grid-template-columns:1fr}.top>div{gap:9px}.top small{display:none}.top a{font-size:12px}.seal{font-size:13px}.detail,.foot{grid-template-columns:1fr}#layers{grid-template-columns:repeat(4,minmax(0,1fr))}.foot .links{justify-content:flex-start}.ctrl{gap:5px}#map{height:min(81vw,363px)}#cut{height:min(68vw,292px)}.heading{gap:6px}.mast button{padding:5px 9px}.top>div{padding:12px 0}.mast{min-height:48px}#legend,#slice{min-height:unset}.detail .links{font-size:14px}}
+@media(max-width:440px){button,select{padding:6px 7px;font-size:14px}#layers button{padding:4px}#layers button span{font-size:12px}.top a{max-width:6.5em}.top h1{font-size:18px}#seek{justify-content:flex-start;gap:5px}#flip{min-height:29px}#seek input{font-size:14px;width:4.3em}#seek #y{width:3em}#read>div{padding-bottom:5px}nav{padding:11px 0}.swatch{width:10px;height:10px;margin-right:3px}}
+</style>
+<header class="top"><div><div class="seal" aria-hidden="true">三園<br>水記</div><h1>河床与水下构件</h1><small>第 59、60 版　·　存档逐层对照</small><a href="../园外石路与临水码头.html">回到图册 ↗</a></div></header>
+<main>
+<nav aria-label="地点与版本">
+<div class="ctrl"><select id="case" aria-label="地点"></select><div class="parts"><button id="prev" aria-label="上一处">←</button><button id="next" aria-label="下一处">→</button></div></div>
+<div class="ctrl"><span class="muted">图面取自</span><div class="parts"><button id="old">第 59 版</button><button id="now">第 60 版</button></div></div>
+</nav>
+<div class="heading row"><div class="row"><span id="kind" class="mini"></span><h2 id="head"></h2></div><span class="muted" id="range"></span></div>
+<div class="wall">
+<section>
+<div class="plate"><div class="mast row"><h3>水线平面</h3><small>上北下南　·　Y65</small></div>
+<canvas id="map" tabindex="0" aria-label="水线平面，点击或用方向键移动查验点"></canvas>
+<div class="key" id="legend"><span><i class="swatch" id="mark"></i>核查范围</span><span><i class="swatch" style="background:#689eaa"></i>水</span><span><i class="swatch" style="background:#bca17e"></i>土砂</span><span><i class="swatch" style="background:#98aaa4"></i>石作</span><span><i class="swatch" style="background:#885839"></i>木作</span><span><i class="swatch" style="background:#9c3927"></i>剖切线</span></div>
+</div>
+<div class="navrow"><div class="parts"><button id="back">上列</button><button id="forth">下列</button></div><b id="stat" class="red"></b><button id="home">回到首列</button></div>
+<div class="micro">点平面任一格，或用键盘方向键移到相邻列。高亮位置固定在同一批坐标，便于两版比较。</div>
+</section>
+<section>
+<div class="plate"><div class="mast row"><h3>过点剖面</h3><div class="parts"><button id="ew">东西向</button><button id="ns">南北向</button></div></div>
+<canvas id="cut" tabindex="0" aria-label="过点剖面，点击或用方向键移动查验方块"></canvas>
+<div id="slice"></div></div>
+<div id="focus"><form id="seek" class="ctrl">
+<div><label for="x">X</label><input required type="number" id="x"></div>
+<div><label for="y">Y</label><input required type="number" id="y"></div>
+<div><label for="z">Z</label><input required type="number" id="z"></div>
+<button type="submit">定位</button><button type="button" id="flip" title="切换剖面与平面的版本">换版</button></form>
+<div id="read" aria-live="polite"></div></div>
+</section>
+<div class="detail"><div><h3>这一处怎么看</h3><p id="note"></p><div id="trace" hidden></div></div><div><p class="basis" id="source"></p>
+<div class="links"><a id="tag">同位置对读 ↗</a><a id="site">附近地物 ↗</a></div><p id="place" class="muted"></p></div></div>
+</div>
+<section class="stack"><div class="row"><h3 id="col">逐层选点</h3><small><b class="red">●</b> 两版方块状态有别　·　点击任一层看完整状态</small></div><div id="layers"></div></section>
+<footer class="foot"><div class="muted">第 60 版有 5,437,422 列在 Y65 见水。从水面向下检查，有 5,172 列先接池底、踏跺或涵底等人工构件，12 列先接船桨。另列同乐园还水 8 列、上下天光换材 2 列。图中每格表示一个方块，台阶、半砖与含水状态请看方块原名。尺寸是游戏格数。</div>
+<div class="links"><a download href="水下构件分区.csv">分区总表</a><a download href="存档人工水底逐列.csv">5,184 列明细</a><a download href="船桨和水底.csv">桨下河床</a><a href="../含晖园内外水路.html">含晖园三版水路 ↗</a><a href="../六段过墙水路.html">六段过墙水路 ↗</a></div>
+</footer>
+</main>
+<script>
+'use strict';
+const data=__BED__;
+const el=s=>document.getElementById(s),on=(id,fn)=>el(id).onclick=fn,txt=(id,s)=>el(id).textContent=s,
+press=(s,v)=>el(s).setAttribute('aria-pressed',String(!!v)),clip=(n,a,b)=>Math.max(a,Math.min(n,b)),num=n=>n.toLocaleString('zh-CN');
+const {Y,T,cases,names}=data,H=T-Y+1;
+let x,y,z,f,sel,v=1,ew=1,bases,pts,areas={},loc=0;
+const ink='#213f38',red='#9c3927',paper='#fbfaf3',grid='#d2d6c8';
+const palette={air:'#f5f1e6',cave_air:'#f5f1e6',stone:'#929e97',gravel:'#ad9f98',clay:'#b6b3bc',dirt:'#a97f58',water:'#689eaa',sand:'#d7bd89',grass_block:'#95a472',stone_bricks:'#778185',smooth_stone:'#c0c2b7',cobblestone:'#88897d',packed_mud:'#b49874',moss_block:'#71915a'};
+const zh={air:'空气',stone:'石头',cave_air:'洞穴空气',gravel:'沙砾',clay:'黏土块',dirt:'泥土',coarse_dirt:'砂土',water:'水',sand:'沙子',grass_block:'草方块',stone_bricks:'石砖',smooth_stone:'平滑石头',stone_brick:'石砖',stone_slab:'石头台阶',smooth_stone_slab:'平滑石台阶',cobblestone:'圆石',andesite:'安山岩',polished_andesite:'磨制安山岩',mossy_cobblestone:'苔石',moss_block:'苔藓块',packed_mud:'泥坯',tuff:'凝灰岩',grass:'草',fern:'蕨',lily_pad:'睡莲',chiseled_stone_bricks:'錾制石砖',sandstone:'砂岩',diorite:'闪长岩',polished_diorite:'磨制闪长岩',birch:'白桦木',oak:'橡木',spruce:'云杉木',dark_oak:'深色橡木',mangrove:'红树木',quartz:'石英',quartz_block:'石英块',quartz_pillar:'石英柱',dark_prismarine:'暗海晶石',calcite:'方解石',smooth_quartz:'平滑石英',cut_sandstone:'切制砂岩',smooth_sandstone:'平滑砂岩',warped:'诡异木',white_terracotta:'白色陶瓦',red_terracotta:'红色陶瓦',sugar_cane:'甘蔗',deepslate_tiles:'深板岩瓦',iron_bars:'铁栏杆',barrel:'木桶',lantern:'灯笼',white_carpet:'白色地毯',chain:'锁链',bookshelf:'书架',gold_block:'金块',lectern:'讲台',glass_pane:'玻璃板',white_stained_glass_pane:'白色玻璃板'};
+const suffix={stairs:'楼梯',slab:'台阶',planks:'板',fence:'栅栏',leaves:'叶',wood:'',trapdoor:'活板门',log:'原木',wall:'墙',button:'按钮'};
+const states=names.map(raw=>{
+ let k=raw.split('[')[0],wood=/oak|spruce|birch|mangrove|planks|warped|barrel/.test(k);
+ let color=palette[k]||(/leaves|grass|fern|moss|poppy|sugar_cane|lily|tulip|oxeye|azalea|bamboo|dandelion/.test(k)?'#7f985c':wood?'#885839':/sandstone|quartz|calcite|diorite/.test(k)?'#ddcca5':/red|copper|gold/.test(k)?'#aa6240':/deepslate|dark_prismarine/.test(k)?'#535c58':'#98aaa4');
+ let label=zh[k],s=k.split('_').pop(),base=k.slice(0,-s.length-1).replace('stripped_','');
+ if(!label&&zh[base]&&s in suffix)label=(k.startsWith('stripped_')?'去皮':'')+zh[base]+suffix[s];
+ return {raw,k,color,label:label||k,wet:raw.includes('waterlogged=true')};
+});
+function field(ix,iy,iz,ver=v){return bases[ver][((iz-f.z)*f.w+ix-f.x)*H+(iy-Y)]}
+const mat=(u,h,w,ver=v)=>states[field(u,h,w,ver)],here=(u=x,w=z)=>pts.get((w-f.z)*f.w+u-f.x);
+function read64(b){let a=atob(b),u=new Uint16Array(a.length/2);for(let j=0;j<a.length;j+=2)u[j>>1]=a.charCodeAt(j)+256*a.charCodeAt(j+1);return u}
+function init(i){
+ loc=(i+cases.length)%cases.length;f=cases[loc];el('case').value=f.key;
+ bases=f.layers.map(read64);pts=new Map(f.tiles.map((t,j)=>[t.i,{...t,j}]));
+ txt('kind',f.type);txt('head',f.title);txt('note',f.note);txt('source',f.source);
+ txt('range','X '+f.x+'–'+(f.x+f.w-1)+'　Z '+f.z+'–'+(f.z+f.h-1)+'　·　垂直 Y'+Y+'–'+T);
+ txt('site','G'+f.num+'　'+f.site+' ↗');el('site').href='../../导览/三园漫游.html#geo-'+f.num;
+ txt('place','地物站位　'+f.place.join('  /  '));
+ el('tag').hidden=!f.tag;el('tag').href='../园外石路与临水码头.html'+(f.tag?'#'+f.tag:'');
+ txt('tag',f.key==='platform'||f.key==='moon'||f.key==='north'||f.key==='south'?'此处两版对读 ↗':'附近景观对读 ↗');
+ for(let [id,min,max] of [['x',f.x,f.x+f.w-1],['y',Y,T],['z',f.z,f.z+f.h-1]])Object.assign(el(id),{min,max});
+ sel=0;
+}
+function go(u,h,w,hash=true){
+ x=clip(Math.round(u),f.x,f.x+f.w-1);y=clip(Math.round(h),Y,T);z=clip(Math.round(w),f.z,f.z+f.h-1);
+ let t=here();if(t)sel=t.j;
+ let hits=a=>a.trail&&a.trail.some(p=>p[0]===x&&p[1]===y&&p[2]===z);
+ let trail=hits(f.tiles[sel])?f.tiles[sel]:t?.trail?t:f.tiles.find(hits);
+ for(let [id,val]of Object.entries({x,y,z}))el(id).value=val;
+ press('old',!v);press('now',v);press('ew',ew);press('ns',!ew);
+ txt('stat',t?'第 '+num(t.j+1)+' / '+num(f.n)+' 列':'周边参照　·　共 '+num(f.n)+' 列');
+ for(let id of ['back','forth'])el(id).disabled=f.n<2&&!!t;
+ let s=t?(f.key==='moon'?'末石在 Y64、65。':t.trail?'木桨在 Y'+t.y+'，桨下天然底在 Y'+t.bed+'。':f.key==='platform'?'旧砖在 Y64，第 60 版河床在 Y63。':'第 60 版首层承托在 Y'+t.y+'。'):'当前选点在核查列之外。';
+ txt('slice',(ew?'东西剖面　Z '+z:'南北剖面　X '+x)+'　·　第 '+(59+v)+' 版。'+s);
+ let read=el('read');read.replaceChildren();
+ for(let n of [0,1]){
+   let r=mat(x,y,z,n),item=document.createElement('div'),code=document.createElement('code'),head=document.createElement('b');
+   head.textContent='第 '+(n+59)+' 版　'+r.label+(r.wet?'（含水）':'');
+   if(n===v)head.className='red';
+   code.textContent=r.raw;item.append(head,code);read.append(item);
+ }
+ let tr=el('trace');tr.hidden=!trail;tr.replaceChildren();
+ if(trail){
+   let b=document.createElement('b');b.textContent='从桨追到船身';tr.append(b);
+   for(let [k,p] of trail.trail.entries()){let a=document.createElement('button');a.textContent=(k+1)+'　'+p.join(' / ')+'　'+mat(...p).label;a.onclick=()=>go(...p);tr.append(a)}
+   let a=document.createElement('button');a.textContent='看桨底　Y'+trail.bed+'　'+mat(trail.x,trail.bed,trail.z).label;a.onclick=()=>go(trail.x,trail.bed,trail.z);tr.append(a)
+ }
+ txt('col','X '+x+'　Z '+z+'　·　从上往下看');
+ let layers=el('layers');
+ for(let j=0;j<H;j++){
+  let ay=T-j,b=layers.children[j],m=mat(x,ay,z);
+  b.setAttribute('aria-pressed',String(y===ay));b.classList.toggle('changed',field(x,ay,z,1)!==field(x,ay,z,0));
+  b.title='Y'+ay+'　'+m.raw;b.children[0].lastChild.textContent='Y'+ay;b.children[0].firstChild.style.background=m.color;b.children[1].textContent=m.label;
+ }
+ draw();
+ if(hash)try{history.replaceState(null,'','#'+[f.key,x,y,z,v+59,ew?'ew':'ns'].join('/'))}catch(e){}
+}
+function step(j=0){let t=f.tiles[(j+f.n)%f.n];go(t.x,t.y,t.z)}
+function choose(i){init(i);ew=1;step()}
+function tile(c,x,y,w,h,m){
+ c.fillStyle=m.color;c.fillRect(x,y,w+.16,h+.16);
+ if(m.wet){c.fillStyle='#a1d5e8';c.fillRect(x,y,w,Math.max(.5,h*.24))}
+}
+function rule(c,a,b,d,e,color,width=1){
+ c.beginPath();c.strokeStyle=color;c.lineWidth=width;c.moveTo(a,b);c.lineTo(d,e);c.stroke();
+}
+function label(c,s,u,w,align='center',color=ink){
+ c.font='12px "Microsoft YaHei",sans-serif';c.textAlign=align;c.textBaseline='middle';c.fillStyle=color;c.fillText(s,u,w)
+}
+function start(id){
+ let canvas=el(id),c=canvas.getContext('2d'),w=canvas.clientWidth,h=canvas.clientHeight,k=Math.max(1,window.devicePixelRatio||1);
+ canvas.width=Math.round(w*k);canvas.height=Math.round(h*k);c.setTransform(k,0,0,k,0,0);return [c,w,h]
+}
+function draw(){
+ if(!f)return;
+ {
+ let [c,w,h]=start('map'),a=Math.min((w-48)/f.w,(h-49)/f.h),u=(w-a*f.w)/2,b=(h-a*f.h)/2;
+ areas.map={a,u,b};let U=u+a*f.w,B=b+a*f.h;
+ for(let i=0;i<f.h;i++)for(let j=0;j<f.w;j++){
+  let px=u+a*j,pz=b+a*i;
+  let s=mat(j+f.x,65,i+f.z);
+  if(s.k==='air'){for(let yy=64;yy>=Y;yy--){s=mat(j+f.x,yy,i+f.z);if(s.k!=='air')break}}
+  tile(c,px,pz,a,a,s)
+ }
+ c.fillStyle='#f6d474af';for(let t of f.tiles)c.fillRect(u+(t.x-f.x)*a,b+(t.z-f.z)*a,a+.06,a+.06);
+ c.strokeStyle='#ad5229';c.lineWidth=Math.min(1.35,Math.max(.75,a/4));
+ c.beginPath();
+ for(let t of f.tiles){
+  let i0=u+(t.x-f.x)*a,j0=b+(t.z-f.z)*a;
+  for(let [xx,zz,m,n,p,q] of [[0,-1,0,0,1,0],[0,1,0,1,1,1],[-1,0,0,0,0,1],[1,0,1,0,1,1]]){
+   if(!here(t.x+xx,t.z+zz)){c.moveTo(i0+a*m,j0+a*n);c.lineTo(i0+a*p,j0+a*q)}
+  }
+ }
+ c.stroke();let mx=u+a*(x-f.x+.5),mz=b+a*(z-f.z+.5);
+ c.setLineDash([3,3]);
+ if(ew)rule(c,u-7,mz,U+7,mz,red,1.6);else rule(c,mx,b-7,mx,B+7,red,1.6);
+ c.setLineDash([]);
+ for(let [color,width] of [['#fff8df',4.5],[red,2]]){
+  c.beginPath();c.strokeStyle=color;c.lineWidth=width;c.arc(mx,mz,Math.max(a*.6,4),0,Math.PI*2);c.stroke()
+ }
+ label(c,'北 ↑',(u+U)/2,12);label(c,'X '+f.x,u,B+13,'left');label(c,String(f.x+f.w-1),U,B+13,'right');
+ label(c,'Z '+f.z,u,b-12,'left');label(c,'Z '+(f.z+f.h-1),U,b-12,'right');
+ }
+ {
+ let [c,w,h]=start('cut'),size=ew?f.w:f.h,q=ew?x:z,corner=ew?f.x:f.z;
+ let max=Math.floor((w-54)*H/(h-52)),n=Math.min(size,Math.max(17,max)),from=clip(q-Math.floor(n/2),corner,corner+size-n);
+ let a=Math.min((w-54)/n,(h-52)/H),u=(w-n*a)/2+7,b=(h-a*H)/2,B=b+a*H,U=u+n*a;
+ areas.cut={u,b,a,from,n};
+ for(let i=0;i<H;i++)for(let j=0;j<n;j++){let m=ew?mat(j+from,T-i,z):mat(x,T-i,j+from);tile(c,u+j*a,b+i*a,a,a,m)}
+ for(let i=0;i<=n;i++)rule(c,u+i*a,b,u+i*a,B,'#243d371c',.7);
+ for(let i=0;i<=H;i++){
+   rule(c,u,b+i*a,U,b+i*a,i===T-65?'#146b79':'#243d371c',i===T-65?1.3:.75);
+   if([T,70,65,60,Y].includes(T-i))label(c,'Y'+(T-i),u-5,b+(i+.5)*a,'right',T-i===65?'#126f82':ink)
+ }
+ let l=u+(q-from)*a,j=b+(T-y)*a;
+ c.lineWidth=1;c.strokeStyle='#972f24';c.strokeRect(l,b,a,H*a);
+ c.lineWidth=4;c.strokeStyle='#fff8df';c.strokeRect(l,j,a,a);c.lineWidth=2;c.strokeStyle=red;c.strokeRect(l,j,a,a);
+ label(c,(ew?'X ':'Z ')+q,l+a/2,b-13,'center',red);label(c,(ew?'西 ':'北 ')+from,u,B+13,'left');
+ label(c,(from+n-1)+(ew?' 东':' 南'),U,B+13,'right');
+ }
+}
+for(let o of cases){let q=document.createElement('option');q.value=o.key;q.textContent=o.title+'　'+num(o.n)+' 列';el('case').append(q)}
+for(let h=T;h>=Y;h--){
+ let b=document.createElement('button'),k=document.createElement('b'),s=document.createElement('span'),sw=document.createElement('i');
+ sw.className='swatch';k.append(sw,document.createTextNode('Y'+h));b.append(k,s);b.onclick=()=>go(x,h,z);el('layers').append(b)
+}
+el('case').onchange=()=>choose(el('case').selectedIndex);
+on('prev',()=>choose(loc-1));on('next',()=>choose(loc+1));
+on('back',()=>step(sel-(here()?1:0)));on('forth',()=>step(sel+1));on('home',()=>step());
+for(let [id,n]of [['old',0],['now',1],['flip',-1]])on(id,()=>{v=n===-1?1-v:n;go(x,y,z)});
+for(let [id,n]of [['ew',1],['ns',0]])on(id,()=>{ew=n;go(x,y,z)});
+el('seek').onsubmit=e=>{e.preventDefault();go(+el('x').value,+el('y').value,+el('z').value)};
+for(let id of ['map','cut']){
+ on(id,e=>{
+   let r=el(id).getBoundingClientRect(),{u,b,a,from,n}=areas[id],i=Math.floor((e.clientX-r.left-u)/a),j=Math.floor((e.clientY-r.top-b)/a);
+   if(id==='map'){
+    if(i<0||j<0||i>=f.w||j>=f.h)return;
+    let ax=i+f.x,az=j+f.z;go(ax,here(ax,az)?.y??y,az);
+   }else if(i>=0&&i<n&&j>=0&&j<H)go(ew?i+from:x,T-j,ew?z:i+from)
+ });
+ el(id).onkeydown=e=>{
+  if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))return;e.preventDefault();
+  let dx=(e.key==='ArrowRight')-(e.key==='ArrowLeft'),dz=(e.key==='ArrowDown')-(e.key==='ArrowUp');
+  if(id==='map')go(x+dx,y,z+dz);else go(x+ew*dx,y-dz,z+(1-ew)*dx)
+ };
+}
+function route(){
+ let [key,s,t,o,which,angle]=location.hash.slice(1).split('/');let i=cases.findIndex(a=>a.key===key);
+ init(Math.max(i,0));v=which==='59'?0:1;ew=angle==='ns'?0:1;
+ if(i>=0&&[s,t,o].every(p=>/^\d{1,5}$/.test(p)))go(+s,+t,+o);else step()
+}
+addEventListener('resize',draw);addEventListener('hashchange',route);route();
+</script>
+</html>

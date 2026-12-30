@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__TITLE__ · 圆明园三园</title>
+<style>
+:root{--ink:#193a32;--sea:#135e60;--rust:#933c23;--sand:#f6f3e9;--silk:#fffdf5;--muted:#485e50;--line:#d7dac9;--sun:#ffdc86}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--sand);font:16px/1.62 "Microsoft YaHei",sans-serif}button,input,select{font:inherit;color:inherit;accent-color:var(--sea)}a{color:var(--sea);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:var(--rust)}button,select{border:1px solid #adbbac;border-radius:5px;background:var(--silk);min-height:37px;padding:5px 12px;cursor:pointer}button:hover{border-color:var(--sea);background:#e3efe2}button[aria-pressed=true],.hot{background:var(--sea);color:white;border-color:var(--sea)}:focus-visible{outline:3px solid #cf8423;outline-offset:3px}button:disabled{cursor:default;opacity:.47}header{background:#173d34;color:#fffbeb;box-shadow:0 2px 6px #16281722}header>div,main,footer{max-width:1460px;margin:auto;padding:0 clamp(12px,3.5vw,60px)}header>div{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;min-height:52px;padding-block:10px}nav{display:flex;gap:8px 20px;flex-wrap:wrap}header a{font-size:14px;text-decoration:none;color:#edf6e7}header a:hover{color:#ffdd96}header b{letter-spacing:2px;font-size:14px}
+h1,h2,h3{font-family:"STKaiti","KaiTi","Noto Serif CJK SC","SimSun",serif;line-height:1.25;letter-spacing:.035em;margin:0}h1{font-size:clamp(32px,3vw,48px);font-weight:600}h2{font-size:clamp(21px,1.85vw,30px)}h3{font-size:22px}p,figure{margin:0}main{padding-block:24px}.top{display:flex;align-items:flex-end;gap:12px 26px;justify-content:space-between;flex-wrap:wrap;margin-bottom:15px}.eyebrow{color:var(--rust);display:block;letter-spacing:.14em;font-size:13px;font-weight:600;margin-bottom:7px}.lead{max-width:42em;color:var(--muted)}.options{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 16px}.options select{max-width:100%;min-width:220px;padding:8px 28px 8px 13px;font-weight:bold}.small,.meta,footer,.notes{font-size:14px;color:var(--muted)}.digits,.meta,output{font-variant-numeric:tabular-nums}.meta{margin-left:auto}.grid{display:grid;grid-template-columns:minmax(0,1.26fr) minmax(345px,1fr);gap:20px;align-items:start}.left,.detail{min-width:0;border:1px solid var(--line);background:var(--silk);border-radius:10px;overflow:hidden}.map{position:relative;height:clamp(370px,50vh,630px);isolation:isolate;background:#cad6bc}canvas{width:100%;height:100%;display:block;cursor:crosshair;touch-action:pan-y}.toolbar,.bar,.switch,.reading{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.toolbar{position:absolute;bottom:12px;left:12px;right:12px;justify-content:space-between;pointer-events:none}.toolbar button{pointer-events:auto;box-shadow:0 1px 4px #223a344f;padding:4px 10px;font-size:14px}.toolbar .switch{gap:4px}.bar{padding:14px 16px 8px;justify-content:space-between;gap:6px}.bar b{color:var(--rust)}.reading{padding:0 16px 12px;flex-wrap:nowrap}.reading button{padding-inline:10px;font-size:18px}.reading input{width:100%;min-width:50px;cursor:pointer;flex:1}.marks{display:flex;gap:7px;flex-wrap:wrap;padding:14px 16px;border-top:1px solid var(--line);max-height:180px;overflow:auto}.marks button{padding:5px 9px;min-height:32px;font-size:14px}.marks i{font-style:normal;opacity:.78;margin-right:6px;font-size:12px}.photo{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;background:#d3d8bd}.cap{padding:8px 16px;display:flex;gap:4px 14px;align-items:center;justify-content:space-between;background:#edf0e5;flex-wrap:wrap;font-size:14px}.place{padding:17px 20px}.place h2{margin-bottom:7px}.place p{margin-top:9px}.cta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:14px}.command{display:flex;align-items:center;gap:9px;background:#eff0e5;padding:8px 12px;margin-top:9px;border-radius:5px;flex-wrap:wrap}.command code{min-width:0;overflow-wrap:anywhere;line-height:1.4;font-size:14px}.command button{margin-left:auto;min-height:30px;font-size:13px;padding:3px 9px}.turn{font-size:14px;display:inline-block;padding:2px 9px;background:#ecdabe;color:#663512;border-radius:3px}.notice{margin-top:19px;border-top:1px solid #bdcbb7;display:grid;grid-template-columns:1.1fr 1fr;gap:26px;padding-block:22px}.notice p{margin-top:10px}.notice img{width:100%;aspect-ratio:16/9;object-fit:cover;margin-top:10px;border-radius:6px}.notice ul{margin:10px 0;padding-left:24px}.notice li{margin-bottom:7px}.notice a,.cta a{font-size:15px}.notes{margin-top:10px;overflow-wrap:anywhere}.portlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:7px;margin-top:12px}.portlist button{text-align:left}footer{border-top:1px solid var(--line);padding-block:16px 32px;overflow-wrap:anywhere}#cmdInfo{color:var(--sea);font-size:14px}
+@media(max-width:890px){.grid,.notice{grid-template-columns:minmax(0,1fr)}.map{height:clamp(365px,52vh,520px)}.meta{margin-left:0}.lead{max-width:none}main{padding-top:17px}.place{padding:13px}.notice{gap:20px}.top{align-items:flex-start}.detail .photo{max-height:470px}.marks{max-height:136px}.toolbar{bottom:8px;left:8px;right:8px}.bar,.reading,.marks{padding-inline:12px}.small{font-size:13px}}
+@media(max-width:520px){.options select{width:100%;min-width:0}.map{height:375px}.toolbar .switch{gap:3px}.toolbar button{min-height:33px;padding:4px 8px;font-size:13px}.top{gap:8px}.options{gap:7px}.options button{font-size:14px;padding-inline:9px}body{font-size:15px}nav{gap:6px 14px}header b{font-size:13px}header>div{gap:5px}main{padding-top:14px}.marks{padding-block:10px}.lead{font-size:14px}.grid{gap:13px}.meta{font-size:13px}.bar{font-size:14px}.command code{font-size:13px}}
+</style></head>
+<body class="__KEY__">
+<header><div><b>圆明园三园　／　第六十五版</b><nav><a href="六处接岸与湖上行舟.html">双版对照</a><a href="三园水陆通行图.html">逐格走线</a><a id="other"></a></nav></div></header>
+<main><div class="top"><div><span class="eyebrow" id="eyebrow"></span><h1>__TITLE__</h1></div><p class="lead" id="lead"></p></div>
+<div class="options"><select aria-label="选择路线" id="route"></select><button id="reverse">反向</button><button id="focus"></button><div class="meta" id="meta"></div></div>
+<div class="grid"><section class="left">
+ <div class="map"><canvas id="map" tabindex="0" aria-label="北向地图，点击沿线位置选点，左右键前后移动"></canvas>
+ <div class="toolbar"><div class="switch"><button id="land">地表</button><button id="water">水下</button></div><div class="switch"><button id="fit">全线</button><button id="minus" aria-label="缩小">−</button><button id="plus" aria-label="放大">＋</button></div></div></div>
+ <div class="bar"><b id="where"></b><output id="pos"></output></div>
+ <div class="reading"><button id="prev" aria-label="退一格">‹</button><input type="range" id="track" aria-label="沿路线移动" step="1" min="0"><button id="next" aria-label="进一格">›</button></div>
+ <div class="marks" id="marks"></div>
+ </section>
+ <section class="detail">
+ <a id="photoLink"><img class="photo" alt="" id="photo"></a>
+ <div class="cap"><a id="photoTitle"></a><span id="photoTag">同段机位 · 存档复读</span></div>
+ <div class="place"><h2 id="title"></h2><div class="small digits" id="coord"></div>
+ <p id="guide"></p><div class="cta" id="links"></div>
+ <p class="small" id="hint"></p><div id="cmd"></div><span role="status" id="cmdInfo"></span></div></section></div>
+ <div class="notice"><article><h3 id="infoTitle"></h3><div id="info"></div></article><article><h3 id="sourceTitle"></h3><div id="source"></div></article></div>
+</main>
+<footer>Java 1.20.1　／　北为 −Z，东为 +X。底图取自第六十五版存档解包复读。<br>SHA-256　<span id="sig"></span></footer>
+<script>
+const D=__NAVDATA__, $=id=>document.getElementById(id), sea=D.sea, rows=D.rows, ports=D.ports, view='六处接岸与湖上行舟.html#', desk='三园水陆通行图.html#';
+const loc=(t,s)=>$(t).textContent=s, link=(t,u,l)=>{$(t).href=u;loc(t,l)}, press=(n,flag)=>$(n).setAttribute('aria-pressed',String(!!flag)), clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),fix=(n,d=2)=>String(Number(n.toFixed(d)));
+let current,key,at=0,reverse=false,zoom=1,layer=0,track=[],station=[],background=[],transform,readout=-1,lastImage='',needPaint=false;
+const canvas=$('map'),ctx=canvas.getContext('2d'), sel=$('route'),scrub=$('track');
+const point=(a,i)=>{let n=Math.floor(i),f=i-n,u=a[n],v=a[n+1]||u;return u.map((x,k)=>x+(v[k]-x)*f)};
+function slot(v,d){let i=0;while(i+1<v.length-1&&v[i+1]<=d)i++;return i+clamp((d-v[i])/(v[i+1]-v[i]),0,1)}
+function spot(p,offset=0){return [p[0]+offset,p[2]+offset]}
+function label(t,x,y,align='left',fg='#fdfbec',bg='#153d36'){
+ ctx.font='600 13px Microsoft YaHei, sans-serif';let w=ctx.measureText(t).width+16;ctx.fillStyle=bg;let u=align==='left'?x:x-w;
+ ctx.fillRect(u,y,w,26);ctx.fillStyle=fg;ctx.textBaseline='middle';ctx.fillText(t,u+8,y+13)
+}
+function request(){if(!needPaint){needPaint=true;requestAnimationFrame(()=>{needPaint=false;draw()})}}
+function draw(){
+ if(!current||!track.length)return;
+ const r=canvas.getBoundingClientRect(),w=r.width,h=r.height,px=Math.min(2,devicePixelRatio||1);
+ if(w<=0||h<=0)return;canvas.width=Math.round(w*px);canvas.height=Math.round(h*px);
+ ctx.setTransform(px,0,0,px,0,0);ctx.fillStyle='#cad2b9';ctx.fillRect(0,0,w,h);
+ let fig=D.charts[current.area||'west'],b=background[layer];
+ let xx=track.map(p=>p[0]),zz=track.map(p=>p[1]),x0=Math.min(...xx),x1=Math.max(...xx),z0=Math.min(...zz),z1=Math.max(...zz);
+ let a=track[at],cen=zoom===1?[(x0+x1)/2,(z0+z1)/2]:a;
+ let k=Math.min(22,zoom*Math.min((w-68)/Math.max(23,x1-x0),(h-132)/Math.max(12,z1-z0))),sx=w/2-cen[0]*k,sz=h/2-8-cen[1]*k;
+ const X=x=>sx+k*x,Z=z=>sz+k*z;transform={sx,sz,k};
+ if(b&&b.complete&&b.naturalWidth){ctx.imageSmoothingEnabled=k<2;ctx.drawImage(b,X(fig.x),Z(fig.z),fig.w*k,fig.h*k)}
+ function stroke(pts,color,sw,dash=[]){
+   ctx.beginPath();pts.forEach(([x,z],i)=>i?ctx.lineTo(X(x),Z(z)):ctx.moveTo(X(x),Z(z)));ctx.setLineDash(dash);ctx.strokeStyle=color;ctx.lineWidth=sw;ctx.lineCap=ctx.lineJoin='round';ctx.stroke();ctx.setLineDash([])
+ }
+ for(const [name,line]of Object.entries(rows)){
+   if(name===key||line.area!==current.area||(sea&&name.endsWith('_r')))continue;
+   const off=line.di?0:.5;
+   stroke(line.steps.map(p=>spot(p,off)),'#54472e99',3);
+   stroke(line.steps.map(p=>spot(p,off)),'#fbf8e5',1.6,[5,5])
+ }
+ stroke(track,'#fffdf2',6.5);stroke(track,'#893823',3.3);if(at>0){stroke(track.slice(0,at+1),'#163d35',4);stroke(track.slice(0,at+1),'#ffda65',2.35)}
+ function dot(v,sz,fg,bg){let p=track[v];ctx.beginPath();ctx.arc(X(p[0]),Z(p[1]),sz,0,2*Math.PI);ctx.fillStyle=fg;ctx.fill();ctx.strokeStyle=bg;ctx.lineWidth=2;ctx.stroke()}
+ for(let m of station)dot(m[0],3.4,'#fffdf2','#813820')
+ dot(at,9,'#eb5226','#fffbd8');dot(at,2.5,'#fff9d9','#762a1d');
+ let t=at<track.length-1?track[at+1]:track[Math.max(0,at-1)],ang=Math.atan2(t[1]-a[1],t[0]-a[0])+(at===track.length-1?Math.PI:0);
+ ctx.save();ctx.translate(X(a[0]),Z(a[1]));ctx.rotate(ang);ctx.beginPath();ctx.moveTo(19,0);ctx.lineTo(10,5);ctx.lineTo(10,-5);ctx.closePath();ctx.fillStyle='#b93218';ctx.fill();ctx.strokeStyle='#fff8df';ctx.lineWidth=1.4;ctx.stroke();ctx.restore();
+ const currentNote=station[readout]||station[0];
+ let px0=X(a[0]),pz0=Z(a[1]),txt=currentNote[0]===at?currentNote[1]:sea&&current.di?fix(at*current.n/(track.length-1),1)+' 格':at+' 步';
+ ctx.font='600 13px Microsoft YaHei,sans-serif';const width=ctx.measureText(txt).width+18;
+ label(txt,clamp(px0+18,7,w-width-7),clamp(pz0-32,43,h-86),'left','#fff3ca','#6f301de8');
+ label('北 ↑',w-12,12,'right');let units=[1,2,5,10,20,50,100,200,500].filter(x=>x*k<Math.min(108,w*.31)).pop()||1;
+ label(units+' 格',12,12);ctx.fillStyle='#fffef9';ctx.fillRect(12,40,units*k,5);ctx.fillStyle='#14423a';ctx.fillRect(12,41,units*k,3);
+}
+function add(parent,txt,action,button=true){
+ let e=document.createElement(button?'button':'a');e.textContent=txt;if(button)e.onclick=action;else e.href=action;$(parent).append(e);return e
+}
+function command(s,l){
+ let e=document.createElement('div'),q=document.createElement('code'),b=document.createElement('button');
+ e.className='command';q.textContent='/function '+s;b.textContent=l;b.title='复制指令';
+ b.onclick=async()=>{try{await navigator.clipboard.writeText(q.textContent);loc('cmdInfo','已复制 '+q.textContent)}catch{let range=document.createRange();range.selectNodeContents(q);let h=getSelection();h.removeAllRanges();h.addRange(range);loc('cmdInfo','已选取指令，请按 Ctrl+C 复制。')}};
+ e.append(q,b);$('cmd').append(e)
+}
+function choose(k,target=0,rev=false,focus=false){
+ if(!Object.hasOwn(rows,k))return;
+ key=k;current=rows[k];reverse=rev&&!sea;sel.value=key;readout=-1;loc('cmdInfo','');
+ let boat=!!current.di,tot=boat?Math.ceil(current.n):current.n;
+ track=boat?Array.from({length:tot+1},(_,i)=>spot(point(current.steps,slot(current.di,i*current.n/tot)))):current.steps.map(p=>spot(p,.5));
+ station=current.marks.map(([i,t,v])=>[boat?Math.round(current.di[i]*tot/current.n):i,t,v]);
+ if(reverse){track.reverse();station=station.reverse().map(([i,t,v])=>[tot-i,t,v])}
+ $('marks').replaceChildren();
+ for(let [p,t]of station){let e=add('marks',t,()=>read(p));let b=document.createElement('i');b.textContent=boat?fix(p*current.n/tot,1):p;e.prepend(b)}
+ scrub.max=tot;let fig=D.charts[current.area||'west'];background=fig.tiles.map(u=>{let b=new Image;b.onload=request;b.src=u;return b});
+ loc('meta',sea?(boat?'单程 '+fix(current.n,1)+' 格　·　'+current.lights+' 个引导点':'步行 167 步　·　两处落脚'):'单程 '+current.n.toLocaleString('en')+' 步　·　双向零跳');
+ loc('reverse',sea?'换返程':reverse?'向北走':'向南走');loc('focus',sea?(boat?'到岸边':'到另一阶'):'看过水处');
+ zoom=focus?(sea?1:11):1;
+ read(target==='end'?tot:clamp(Number(target)||0,0,tot))
+}
+let saveTimer=0,pendingURL='';
+function syncURL(){
+ clearTimeout(saveTimer);saveTimer=0;
+ if(pendingURL&&location.hash!==pendingURL){try{history.replaceState(null,'',pendingURL)}catch{}}
+}
+function read(i){
+ let tot=track.length-1;at=clamp(Math.round(i),0,tot);scrub.value=at;
+ $('prev').disabled=at===0;$('next').disabled=at===tot;
+ let n=reverse?tot-at:at,boat=!!current.di,idx=0;
+ station.forEach(([x],m)=>{if(x<=at)idx=m});
+ let m=station[idx],next=station[idx+1],p=boat?point(current.steps,slot(current.di,at*current.n/tot)):current.steps[n],src=boat?Math.min(current.seg.length-1,Math.floor(slot(current.di,at*current.n/tot))):null;
+ let gps=track[at],a=track[Math.min(at+1,tot)],z=a[1]-gps[1],x=a[0]-gps[0];
+ let face=at===tot?'已到终点':['东','东南','南','西南','西','西北','北','东北'][(Math.round(Math.atan2(z,x)*4/Math.PI)+8)%8];
+ loc('where',at===tot?m[1]:face+'　'+(at===m[0]?m[1]:'往'+next[1]));
+ loc('pos',boat?fix(at*current.n/tot,1)+' / '+fix(current.n,1)+' 格':at+' / '+tot+' 步');
+ loc('coord','X '+fix(p[0])+'　'+(boat?'水面':'脚下')+' Y '+fix(p[1])+'　Z '+fix(p[2])+(boat?'　/　第 '+(src+1)+' 段':sea?'':'　/　原线 '+current.index[n].join(' · ')));
+ if(readout!==idx){
+   readout=idx;[...$('marks').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(j===idx)));
+   let b=$('marks').children[idx],row=$('marks');if(b.offsetTop-row.offsetTop-row.scrollTop<0||b.offsetTop-row.offsetTop+b.offsetHeight>row.scrollTop+row.clientHeight)row.scrollTop=b.offsetTop-row.offsetTop-8
+ }
+ let photo=m[2],name=m[1];
+ if(boat&&at>0&&at<tot){let k=at<tot/2?current.start:current.end;photo='pier-'+k;name=ports[k].name+'附近'}
+ if(photo!==lastImage){$('photo').src=D.images[photo];$('photo').alt=name+' · 本版存档实景';lastImage=photo}
+ $('photoLink').href=view+photo;
+ link('photoTitle',view+photo,name+' · 对照旧版 ↗');$('links').replaceChildren();$('cmd').replaceChildren();loc('cmdInfo','');
+ if(sea){
+   let end=at===tot,bank=end?current.end:current.start,b=ports[bank],route=D.links[bank];
+   loc('title',current.name);loc('photoTag',boat?'岸边机位 · 沿线示意':'沿岸机位 · 本版');
+   let desc=boat?(end?'在'+b.name+'减速。靠向'+({南:'北',北:'南',西:'东',东:'西'})[b.direction]+'侧，离船后走上踏步。':at===0?'从'+b.name+'面朝'+b.direction+'，朝两格外水面放船。上船后跟随水面灯点手动划行。':'本段核对的净宽为 '+fix(current.seg[src].radius*2,2)+' 格。'+(next?'再走约 '+fix((next[0]-at)*current.n/tot,1)+' 格，'+next[1]+'。':'')):(key==='east'?'先沿正阶北上至院内，再向东折向南岸。':'沿曲阶往东，入院折向西，最后向南走下正阶。');
+   loc('guide',desc+' '+(end?'上岸':'出发')+'脚位　'+b.feet.join(' / ')+'。');
+   if(end||!at)add('links','接第 '+route+' 线 ↗',desk+route,false);
+   for(let v of Object.values(rows))if(v.start===current.end&&v.key!==key)add('links','续往'+ports[v.end].name,()=>choose(v.key));
+   loc('hint',boat?'首条指令传送到起点并开启引导。续航只在原地点亮。':'此段只点亮步行线路，从脚位开始。');
+   if(boat)command('ymy:sail/'+key,'复制起点');
+   command('ymy:sail/'+key+'/resume',boat?'复制续航':'复制引路');
+   if(end)command('ymy:sail/shore/'+bank,'复制岸边菜单')
+ }else{
+   let [i,step]=current.index[n],under=current.space[n][1],head=current.space[n][0];
+   loc('title',current.name+' · '+(reverse?'南行':'北行'));
+   let which=n===current.water?'现在位于过水中点。西垣两侧的踏面和东闸路面都在 Y72。':n===current.merge?'三条走法在此共用后段。':next?'再走 '+(next[0]-at)+' 步到'+next[1]+'。':'全程走完。';
+   loc('guide',which+' '+(head==null?'上方在检测高度内无阻挡。':'此处中心净高 '+fix(head)+' 格。')+(under?'脚下有水。':''));
+   add('links','第 '+i+' 线逐格看 ↗',desk+i+'-'+step,false);
+   add('links','看穿水剖面 ↗',key==='wall'?'六处接岸与湖上行舟/西夹道五孔闸通行剖面.png':'六处接岸与湖上行舟/西垣两路与过水剖面.png',false);
+   loc('hint','第一条直达过水中点。第二条从蕊珠宫北水腹附近引向北垣，反向从北垣出发。');
+   command('ymy:crossing/'+key+'/at/'+current.water,'复制过水点');
+   command('ywalk:go/'+(reverse?3668:3667),'复制北段')
+ }
+ press('fit',zoom===1);press('water',layer);press('land',!layer);
+ pendingURL='#'+[key,at,reverse?'r':'f',layer,zoom].join('/');clearTimeout(saveTimer);saveTimer=setTimeout(syncURL,180)
+ request()
+}
+
+function boot(){
+ loc('sig',D.zip);
+ loc('eyebrow',sea?'福海　·　绮春园　·　武圣祠南洲':'明春门　·　谐奇趣　·　万花阵');
+ loc('lead',sea?'七段水程各有去回方向。先选一段，再看沿途的转向、净宽与登岸位置。镜中阁两处落脚之间须步行换岸。':'从明春门院心出发，过谐奇趣前池西口，沿万花阵西夹道折向北垣。试着切换三条路，看它们怎样从水上通过。');
+ link('other',sea?'夹道三路连走.html':'湖上行舟.html',sea?'看西夹道 ↗':'看行舟 ↗');
+ loc('infoTitle',sea?'十处泊岸和换乘':'从南岸到北垣，怎样选路');
+ loc('sourceTitle',sea?'水面可走到哪里':'一处水口，两道墙');
+ let h=$('info'),s=$('source');
+ if(sea){
+   h.innerHTML='<p>点一处岸边，查看可从该处出发的水程。镜中阁正阶只供靠岸。要在此续舟，请先走院内的 167 步换到东侧。反程的下船点也可能不同。</p><div class="portlist" id="ports"></div><p>游戏内输入 <code>/function ymy:sail</code> 选择行程，输入 <code>/function ymy:ashore</code> 接岸上路线。灯点约三分钟后熄灭，可随时原地续航。</p>';
+   for(let [k,b]of Object.entries(ports))add('ports',b.name,()=>{atBank(k);sel.focus()});
+   s.innerHTML='<p>14 条有向水线合计 6,711.362 格。红线是船心建议走法。最窄航段约 2.80 格，贴岸处留 2.20 格。短线也要减速，防止船身抵岸。</p><p>福海与镜中阁参照清代绢画和图册总图。凤麟洲绣漪轩有渡船记述，鉴碧亭绕洲一线依现成水势安排。武圣祠南二洲对读样式图与故宫藏图，保留洲间水面。水路和折点仅作游戏导引，史料不足以定出当时每段船迹。</p><p><a href="六处接岸与湖上行舟/七程往返水线.csv">下载水程分段表</a>　<a href="六处接岸与湖上行舟/河床与水下构件.html">核对河床 ↗</a></p>';
+ }else{
+   h.innerHTML='<p>三路在 X 3417、Z 368 处接上相同的最后 342 步。沿万花阵西垣北走到隔墙，再向东转。原有的过水指令会接到万花阵北折角，去北垣依照图上第 1834 线换路。</p><ul>'+Object.values(rows).map(r=>'<li><b>'+r.name+'</b>　'+r.note+'</li>').join('')+'</ul><p><a href="六处接岸与湖上行舟/明春门至北垣三线逐步.csv">下载三路逐步坐标</a>　<a href="长春园环路与五孔闸.html">沿园垣继续走 ↗</a></p>';
+   s.innerHTML='<p>西垣两侧的路在 X 3359、3366 跨水，墙身在 X 3364。南北两岸间留出 23 格水面，墙与路下方逐列复查，共 322 个水格。往东到 X 3396 是另一道墙上的五孔闸。</p><a href="六处接岸与湖上行舟.html#span-water"><img alt="从水面观察西垣下的贯通情况" src="'+D.images['span-water']+'"></a><p class="small">样 1203、样 1196 与故宫书 00005462 提示墙线和水道在这里交会。东边五孔有题签，西垣暂作单跨。石券、踏面与转角尺寸均为复原推定。</p>';
+ }
+ for(let [k,v]of Object.entries(rows))sel.add(new Option((sea&&!v.di?'步行　':'')+v.name,k))
+}
+function atBank(k){
+ if(k==='aisle')choose('mirror','end');
+ else if(k==='islet')choose('reed_r');
+ else {let q=Object.values(rows).find(r=>r.start===k&&r.di&&!r.key.endsWith('_r'))||Object.values(rows).find(r=>r.start===k&&r.di);if(q)choose(q.key)}
+}
+function fromHash(){
+ let [k,t,f,l,z]=location.hash.slice(1).split('/');
+ if(sea&&Object.hasOwn(ports,k)&&t===undefined){atBank(k);return}
+ if(k&&Object.hasOwn(rows,k)){layer=l==='1'?1:0;choose(k,t||0,f==='r');zoom=clamp(Number(z)||1,1,64);read(at)}
+ else if(sea)choose('mirror');else choose('inside',rows.inside.water,false,true)
+}
+sel.onchange=()=>{if(!sea){let k=sel.value,v=rows[k],n=reverse?current.n-at:at;
+ let m=n===current.water?v.water:n>=current.merge?v.merge+n-current.merge:Math.round(n*v.n/current.n);
+ let old=zoom;choose(k,reverse?v.n-m:m,reverse);zoom=old;read(at)
+ }else choose(sel.value)
+};
+$('reverse').onclick=()=>{
+ if(sea)choose(key==='east'?'porch':key==='porch'?'east':key.endsWith('_r')?key.slice(0,-2):key+'_r');
+ else{let v=zoom;choose(key,current.n-at,!reverse);zoom=v;read(at)}
+};
+$('focus').onclick=()=>{if(sea){zoom=current.n>180?5:1;read(track.length-1)}else{zoom=11;read(reverse?current.n-current.water:current.water)}};
+$('fit').onclick=()=>{zoom=1;read(at)};
+$('plus').onclick=()=>{zoom=Math.min(64,zoom*2);read(at)};
+$('minus').onclick=()=>{zoom=Math.max(1,zoom/2);read(at)};
+$('water').onclick=()=>{layer=1;read(at)};$('land').onclick=()=>{layer=0;read(at)};
+$('prev').onclick=()=>read(at-1);$('next').onclick=()=>read(at+1);scrub.oninput=()=>read(+scrub.value);
+canvas.onclick=e=>{if(!transform)return;let r=canvas.getBoundingClientRect(),v=transform,best=1e15,index=0;
+ track.forEach(([x,z],i)=>{let dist=Math.hypot(e.clientX-r.left-(v.sx+v.k*x),e.clientY-r.top-(v.sz+v.k*z));if(dist<best){best=dist;index=i}});read(index)};
+canvas.onkeydown=e=>{let j={ArrowLeft:-1,ArrowUp:1,ArrowRight:1,ArrowDown:-1,PageDown:20,PageUp:-20,Home:-9999,End:9999}[e.key];if(j){e.preventDefault();read(at+j)}};
+addEventListener('resize',request);addEventListener('hashchange',fromHash);boot();fromHash()
+</script></body></html>

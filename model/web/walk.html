@@ -1,0 +1,85 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>三园八线 · 近看院落</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f5eb;color:#1f3a31;font:15px/1.74 "Microsoft YaHei","PingFang SC",sans-serif;--line:#d8d2bc;--green:#163d34;--red:#903522;--serif:"Songti SC",STSong,SimSun,serif}main,header>section{width:min(1480px,93%);margin:auto}header{color:#fcf6df;background:var(--green)}
+header>section,nav,.info,.meta,.line,.links{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:9px}header>section{padding:14px 0}
+.brand{font:25px/1.4 var(--serif);letter-spacing:.06em}
+button,select{border:1px solid #48665a;color:inherit;background:none;font:inherit;cursor:pointer;min-height:38px;padding:4px 13px;border-radius:4px}nav select,nav button{background:#244c42;border-color:#799082}nav select{max-width:260px}nav button:hover,nav select:hover{background:#385b50}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #b08a44;outline-offset:2px}
+a{color:inherit;text-decoration:none;border-bottom:1px solid #c9ac75}a:hover{color:var(--red)}header a:hover{color:#fff}
+h1,h2,p,figure{margin:0}h1{font:clamp(26px,2.4vw,41px)/1.45 var(--serif);margin-bottom:9px}h2{font:22px/1.4 var(--serif);margin:5px 0 12px}
+.summary{display:grid;grid-template-columns:1fr min(43%,550px);gap:clamp(18px,4vw,88px);align-items:center;padding:24px 0}
+.intro{font-size:16px;max-width:670px}.line{justify-content:flex-start;margin-top:14px}.k{font-size:13px;letter-spacing:.1em;color:var(--red);margin-bottom:7px}.primary{background:var(--green);color:#fff8da}.primary:hover{background:#365b4b}.mini{font-size:13px;color:#616e65}
+.map{position:relative;overflow:hidden;isolation:isolate;height:207px;border:1px solid #d0c4a9;background:#cfcdaf}
+.map img{position:absolute;display:block;max-width:none}.pin{position:absolute;z-index:2;min-height:28px;width:28px;height:28px;border-radius:50%;background:#8b331b;box-shadow:0 1px 7px #2e2616b8;border:2px solid #fff2cf;transform:translate(-50%,-50%);color:white;padding:0;font:600 16px Georgia,serif}.pin.active{background:#152f29;outline:3px solid #f2bd67}.pin span{display:none}.north,.note{position:absolute;background:#19372ee0;color:#fff4d6;z-index:3;font-size:12px;letter-spacing:.04em;padding:2px 8px}.north{top:6px;right:6px}.note{bottom:6px;left:7px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.1vw,38px)}
+article{border-top:2px solid #2b5144;padding-top:9px;min-width:0;scroll-margin:20px}
+article.active{border-color:#a34929}.meta,.links{font-size:13px}.meta span{color:var(--red);letter-spacing:.05em}.links{margin:10px 0}
+.art{border:0;display:block;background:#ded8c4;position:relative}.art img{width:100%;display:block;aspect-ratio:1.6;object-fit:cover}.art:after{content:'↗';position:absolute;bottom:8px;right:8px;background:#173329de;color:#f3edce;text-align:center;font-size:15px;width:28px;height:28px;border-radius:50%}
+.desc{margin:11px 0 8px}.source{border-top:1px solid var(--line);padding-top:8px;font-size:13px;color:#5d665a}.limit{color:#87452f;font-size:13px;padding-top:4px}
+footer{padding:14px 0 26px;margin-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:9px;border-top:1px solid var(--line);font-size:13px}#msg{position:fixed;z-index:5;color:#faefd3;background:#183b34;left:50%;bottom:18px;transform:translateX(-50%);max-width:93%;padding:7px 20px;border-radius:5px;text-align:center;user-select:text}#msg:empty{display:none}
+@media(max-width:920px){.cards{grid-template-columns:1fr}article{max-width:650px;width:100%;margin:auto}.summary{gap:18px}.brand{font-size:22px}h1{font-size:24px}.intro{font-size:15px}header>section{justify-content:center}}
+@media(max-width:670px){.summary{display:block;padding:17px 0}.map{height:210px;margin-top:13px}main,header>section{width:92%}.brand{width:100%;text-align:center}nav{width:100%;gap:4px;flex-wrap:nowrap}nav select{flex:1;min-width:0;padding:4px}nav button{font-size:14px;padding-inline:7px}#msg{width:max-content}}
+@media print{header,nav,.line,.links button,#msg,.art:after{display:none}.cards{display:block}article{break-inside:avoid}.map{print-color-adjust:exact}}
+</style></head>
+<body><header><section>
+<div class="brand">三园八线 · 近看院落</div>
+<nav aria-label="游线"><button id="back">← 上一线</button><select id="routes" aria-label="八条游线"></select><button id="next">下一线 →</button></nav>
+<a href="三园漫游.html">三园漫游 ↗</a></section></header>
+<main><section class="summary">
+<div><p id="counter" class="k"></p><h1 id="name"></h1><p id="intro" class="intro"></p>
+<div class="line"><button id="take" class="primary">复制本线指令</button><a class="mini" href="三园八线.csv" download>下载坐标与图证</a></div></div>
+<div id="plan" class="map" role="group" aria-label="在平面图选择站位"><img alt="方块模型平面图" src="底图/形胜.webp"><span class="north">北 ↑</span><span id="sc" class="note"></span></div></section>
+<section id="cards" class="cards"></section><footer><span>点击地图上的数字定位看点。图示为站位，楼层见 Y 值。各点由指令抵达，未指定步行路线。</span><span>返回游戏输入 <code>/function ymy:walk</code>　·　<a href="双本对读.html">双本对读 ↗</a></span></footer></main>
+<div id="msg" role="status"></div><script>
+const all=__WALKS__, $=s=>document.getElementById(s), pad=(n,k=2)=>String(n).padStart(k,'0');
+let index=0, timer;
+function copy(r){
+ const text='/function ymy:'+r,info=ok=>{$('msg').textContent=(ok?'已复制  ':'请选中复制  ')+text;clearTimeout(timer);timer=setTimeout(()=>$('msg').textContent='',ok?2500:14000)};
+ function local(){let n=document.createElement('textarea'),ok=false;n.style="position:fixed;left:-4000px";n.value=text;document.body.append(n);n.select();try{ok=document.execCommand('copy')}catch{}n.remove();info(ok)}
+ if(navigator.clipboard?.writeText)navigator.clipboard.writeText(text).then(()=>info(true),local);else local()
+}
+function map(){
+ const plan=$('plan'),img=plan.querySelector('img'),{steps}=all[index],w=plan.clientWidth,h=plan.clientHeight;
+ const xx=steps.map(t=>t.place[0]+.5),zz=steps.map(t=>t.place[2]+.5),
+ minX=Math.min(...xx),maxX=Math.max(...xx),minZ=Math.min(...zz),maxZ=Math.max(...zz);
+ const s=Math.min((w-70)/Math.max(maxX-minX,1),(h-70)/Math.max(maxZ-minZ,1),4.1),
+ x=(w-(minX+maxX)*s)/2,z=(h-(minZ+maxZ)*s)/2;
+ img.style.cssText='left:'+x+'px;top:'+z+'px;width:'+5632*s+'px;height:'+4096*s+'px';
+ $('sc').textContent='图宽约 '+Math.round(w/s/2)+' 米';
+ plan.querySelectorAll('button').forEach(t=>t.remove());
+ steps.forEach((item,j)=>{
+   let b=document.createElement('button');b.className='pin';
+   b.style.left=x+xx[j]*s+'px';b.style.top=z+zz[j]*s+'px';b.textContent=j+1;b.title=item.name;
+   b.setAttribute('aria-label','定位第'+(j+1)+'站 '+item.name);
+   b.onclick=()=>{document.querySelectorAll('.active').forEach(t=>t.classList.remove('active'));b.classList.add('active');const target=$('p'+j);target.classList.add('active');target.scrollIntoView({block:'nearest',behavior:'smooth'})};
+   plan.append(b);
+ });
+}
+function render(){
+ const n=Number(location.hash.slice(1));
+ index=n>0&&n<9&&Number.isInteger(n)?n-1:0;
+ const r=all[index];$('routes').value=r.no;
+ $('counter').textContent='线路 '+pad(r.no)+' / 08　·　三站连看';
+ $('name').textContent=r.title;document.title=r.title+' · 三园八线';
+ $('intro').textContent=r.intro;$('take').title='/function ymy:'+r.key;$('take').onclick=()=>copy(r.key);
+ const f=$('cards');f.replaceChildren();
+ r.steps.forEach((v,i)=>{
+   const art=document.createElement('article'),file='地物/'+pad(v.id,4)+'.webp';
+   art.id='p'+i;
+   art.innerHTML='<div class="meta"><span>第 '+v.o+' 站 · G'+pad(v.id,4)+'</span><a href="三园漫游.html#geo-'+v.id+'">原卷定位 ↗</a></div><h2></h2><a class="art" href="'+file+'" target="_blank" rel="noopener"><img alt=""></a><div class="links"><button class="primary">复制到访指令</button><span class="mini">X '+v.place[0]+'　Y '+v.place[1]+'　Z '+v.place[2]+'</span></div><p class="desc"></p><p class="source"></p><p class="limit"></p>';
+   const get=q=>art.querySelector(q);
+   get('h2').textContent=v.name;get('img').src=file;get('img').alt=v.name+'到访视图';get('button').onclick=()=>copy(v.key);get('button').title='/function ymy:'+v.key;
+   get('.desc').textContent=v.look;get('.source').textContent=v.source;get('.limit').textContent=v.limit;
+   f.append(art)
+ });
+ map();
+}
+for(const r of all)$('routes').add(new Option(pad(r.no)+'  '+r.title,r.no));
+$('back').onclick=()=>location.hash=(index+7)%8+1;
+$('next').onclick=()=>location.hash=(index+1)%8+1;
+$('routes').onchange=()=>location.hash=$('routes').value;
+window.addEventListener('hashchange',render);
+window.addEventListener('resize',map);render();
+</script></body></html>

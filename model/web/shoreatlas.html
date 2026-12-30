@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>两岸桥路随行图　·　圆明园三园</title>
+<style>
+:root{--rice:#f4f1e8;--sheet:#fffcf4;--ink:#183c37;--faint:#63726a;--seal:#a03826;--rule:#ccc7b3;--gold:#946632;--dark:#113a35;--song:"Noto Serif SC","Source Han Serif SC","SimSun",serif}
+*{box-sizing:border-box}body{margin:0;background:var(--rice);color:var(--ink);font:15px/1.65 "Microsoft YaHei","PingFang SC",sans-serif}button,select,input{font:inherit;color:inherit}button,.tab{border:1px solid var(--rule);border-radius:4px;padding:6px 12px;background:var(--sheet);cursor:pointer;min-height:36px}button:hover,.tab:hover{border-color:var(--seal);color:var(--seal)}button.on,button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}button:disabled{opacity:.4;cursor:default}input[type=range]{accent-color:var(--seal);width:100%;cursor:pointer;display:block}a{color:var(--seal);text-underline-offset:4px}button:focus-visible,.tab:focus-visible,canvas:focus-visible{outline:3px solid #e69653;outline-offset:3px}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--song);font-weight:700;line-height:1.4}h1{font-size:clamp(23px,2.3vw,34px);letter-spacing:.1em}h2{font-size:clamp(21px,2vw,30px)}h3{font-size:20px}small,.muted,figcaption{color:var(--faint);font-size:13px}.wrap{width:min(1740px,96%);margin:auto}.bar{background:#143d36;color:#fffaf0;border-bottom:4px solid #b49361}.mast{display:flex;align-items:center;gap:22px;padding:18px 0}.brand{display:flex;align-items:center;gap:14px;flex-shrink:0}.seal{border:1px solid #f9d7a1;box-shadow:0 0 0 3px #983924;background:#983924;display:grid;place-items:center;padding:5px;line-height:1.12;letter-spacing:.04em;color:#fff1cb;font:700 18px/1.1 var(--song);min-width:51px}.subtitle{color:#e1d5b8;letter-spacing:.15em;font-size:12px}.mast nav{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}.mast .tab{border:1px solid #487167;color:#fcf1dc;background:transparent;white-space:nowrap;text-decoration:none;font-size:14px}.mast .tab.on{color:var(--ink);background:#fcf3e0}.mast .tab:hover{border-color:#f1d8a4}
+.panel{background:var(--sheet);border:1px solid var(--rule);border-radius:5px;overflow:hidden}.title{display:flex;align-items:center;gap:14px;padding:18px 0}.end{margin-left:auto}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.num{font:600 17px/1.4 Georgia,serif;letter-spacing:.04em;color:var(--seal)}#workspace{display:grid;grid-template-columns:minmax(210px,236px) minmax(380px,1.36fr) minmax(320px,1fr);gap:16px;align-items:start}#listBox{position:sticky;top:10px}.find{padding:12px 12px 9px;border-bottom:1px solid var(--rule)}.find input{width:100%;background:#fffdfa;padding:8px 9px;border:1px solid var(--rule);border-radius:4px}.find small{display:block;margin-top:7px}#list{overflow:auto;max-height:max(530px,calc(100vh - 273px));scrollbar-width:thin}.pick{display:flex;text-align:left;gap:10px;align-items:baseline;border:none;border-bottom:1px solid #e2ddcf;width:100%;padding:11px;border-radius:0;line-height:1.5}.pick.on{background:#f3e6d7;color:var(--ink);box-shadow:inset 4px 0 var(--seal)}.pick b{display:block;font-weight:500;font-size:14px}.pick small{font-size:12px;display:block;margin-top:3px}.pick .num{font-size:15px}.mapbar{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;padding:10px 12px}.mapbar button{padding:4px 11px;min-width:32px;font-size:14px}.stack{display:grid;gap:14px;min-width:0}.mapbox{position:relative;background:#e8e6d6;overflow:hidden;border-block:1px solid var(--rule)}canvas{display:block;max-width:100%;width:100%;touch-action:none}#routeMap{height:clamp(300px,40vh,520px);cursor:crosshair}.north{position:absolute;right:12px;top:12px;border-radius:4px;background:#fffdf1e8;box-shadow:0 1px 5px #16333030;padding:2px 8px;pointer-events:none;text-align:center;font-size:13px;line-height:1.3}.north b{color:var(--seal);display:block;font-size:17px}#scale{position:absolute;right:12px;bottom:10px;padding:2px 6px;border-bottom:3px solid var(--ink);background:#fffdf1e8;text-align:center;font-size:12px;pointer-events:none}.legend{padding:10px 13px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#08785f;outline:1px solid #fff;vertical-align:middle;margin:-2px 5px 0 0}.dot.last{background:#aa3220}.dot.now{background:#ffdc63;border:2px solid #122d32;width:12px;height:12px}.pad{padding:14px 17px}.mapread{font-size:14px;font-variant-numeric:tabular-nums}.plot{height:105px;margin-top:6px;cursor:crosshair}#pos{font:600 15px/1.6 Consolas,monospace}#step{min-width:92px;text-align:center;font-variant-numeric:tabular-nums}#range{flex:1;min-width:90px}.stepper button{padding:4px 11px}.smalltip{font-size:12px;color:var(--faint);margin-top:5px}.cap{padding:11px 16px;border-top:1px solid #e0d7bf}.art{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.block{padding:15px 17px}.block+.block{border-top:1px solid #ded6c4}.block h3{font-size:18px;margin-bottom:7px}.metatag{font-size:12px;color:var(--gold);letter-spacing:.14em;display:block;margin-bottom:5px;font-weight:600}.routebar{display:flex;gap:7px;margin-top:10px}.routebar input{font:14px/1.4 'Consolas',monospace;background:#f1eee3;border:1px solid var(--rule);border-radius:4px;padding:6px 10px;min-width:0;flex:1}.routebar button{background:#96402b;color:#fff;border-color:#96402b;white-space:nowrap}.stack details{border-top:1px solid #ded6c4;padding:12px 17px}.stack li{margin-top:6px}summary{cursor:pointer;color:var(--seal)}#sources ul{padding-left:20px;margin:0;font-size:14px}.slip{background:#f6edda;border-left:3px solid #a88851;padding:10px 14px;margin-top:11px;font-size:14px}.tagline{font-size:13px;color:var(--faint);white-space:nowrap}
+#study{padding-bottom:16px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}.cards h3{margin-bottom:6px}.comp{max-width:1270px;margin:0 auto}.copy{font-size:16px;line-height:1.95}.copy p{margin-bottom:.65em}.board{background:#edf0e5}.cards svg{width:100%;display:block;max-height:440px}.seg{font-family:var(--song);font-size:19px;margin:22px auto 9px}.facts{padding:15px;background:#f8f4e8;border-bottom:1px solid var(--rule)}table{border-collapse:collapse;text-align:right;width:100%;font-size:14px}th,td{padding:9px 7px;border-bottom:1px solid #cbc9b9}td:first-child,th:first-child{text-align:left}th{font-weight:500;color:var(--faint)}.explain{margin-top:16px}.method{margin:22px 0 30px;border-top:1px solid var(--rule);padding:13px 2px;color:var(--faint);font-size:13px}.method p{margin:3px 0}.status{font-size:12px;color:var(--seal);min-height:17px}#routeMenu{display:none}.tab.slink{color:#e9d3ab}.wide{margin-top:18px}.openable{cursor:zoom-in}dialog{border:0;padding:0;background:#16332f;color:white;width:min(96vw,1310px);max-width:96vw;border-radius:5px}dialog::backdrop{background:#0a211dd9}dialog .row{padding:8px 16px}dialog img{width:100%;max-height:82vh;object-fit:contain;display:block}dialog button{color:var(--ink)}
+@media(max-width:1100px){#workspace{grid-template-columns:1.15fr 1fr}#listBox{display:none}#routeMenu{display:flex;align-items:center;gap:12px;padding-top:13px}#choices{width:min(480px,100%);min-width:0;border-radius:4px;padding:6px 8px;border:1px solid var(--rule);background:var(--sheet)}.mast{gap:12px}.mast .tab{font-size:13px;padding:6px 9px}.title{padding:14px 0}.title .tagline{display:none}}
+@media(max-width:800px){.wrap{width:94%}.mast{align-items:flex-start;flex-direction:column;padding:14px 0 11px}.mast nav{margin-left:0;gap:6px}#workspace,.cards{grid-template-columns:minmax(0,1fr)}.title{align-items:baseline;gap:8px;flex-wrap:wrap}.title h2{flex:1;line-height:1.3}.title .row{width:100%}#routeMap{height:320px}.legend .muted{width:100%}.mapbar{padding:8px}.mapread{flex-wrap:wrap}.pick{padding:9px}.copy{font-size:15px}.pad{padding:12px}.tagline{display:none}#pos{font-size:13px}#step{min-width:75px}.status{min-height:14px}.brand{margin-left:3px}.art{max-height:430px}}
+[hidden]{display:none!important}
+</style></head><body>
+<header class="bar"><div class="wrap mast"><div class="brand"><span class="seal">三園<br>行記</span><div><div class="subtitle">圆明园三园　·　第五十三版</div><h1>两岸桥路随行图</h1></div></div>
+<nav aria-label="页面"><button class="tab on" id="viewWalk">沿线走读</button><button class="tab" id="viewBridge">棕亭桥三孔</button><button class="tab" id="viewBed">万方安和四涵</button><a class="tab slink" href="三园山水自选断面.html">地势断面 ↗</a></nav></div></header>
+<main class="wrap">
+<section id="walk"><div id="routeMenu"><select id="choices" aria-label="选择游线"></select></div>
+<div class="title"><span class="num" id="number"></span><h2 id="name"></h2><span class="tagline" id="routeTag"></span><div class="row end"><button id="forward">去程</button><button id="reverse">回程</button></div></div>
+<div id="workspace">
+<aside class="panel" id="listBox"><div class="find"><input type="search" id="search" placeholder="路线号、地名或地物号" aria-label="查找游线"><small id="result"></small></div><div id="list" role="group" aria-label="步行路线"></div></aside>
+<div class="stack">
+<section class="panel"><div class="mapbar"><strong>游线平面</strong><div class="row"><button id="smaller" title="缩小" aria-label="缩小">−</button><button id="bigger" title="放大" aria-label="放大">＋</button><button id="fit">全线</button><button id="world">全园</button></div></div>
+<div class="mapbox"><canvas id="routeMap" tabindex="0" aria-label="路线图。点选路线查看坐标，拖动平移，按左右键移动一步"></canvas><div class="north"><b>↑</b>北</div><span id="scale"></span></div>
+<div class="legend"><span><i class="dot"></i>起点</span><span><i class="dot last"></i>终点</span><span><i class="dot now"></i>脚位</span><span class="muted end">点线定位　拖动平移</span></div></section>
+<section class="panel pad"><div class="row mapread"><strong>脚面高度</strong><span id="height" class="muted"></span><output class="end" id="pos"></output></div>
+<canvas id="chart" class="plot" aria-label="脚面纵断面，拖动选择步数"></canvas>
+<div class="row stepper"><button id="prev" aria-label="上一步">−1</button><input id="range" type="range" min="0" max="1" value="0" aria-label="当前步数"><button id="next" aria-label="下一步">＋1</button><output id="step"></output></div>
+<p class="smalltip">图上每步等宽，纵向放大。高度取玩家脚面 Y，X 向东，Z 向南。</p></section></div>
+<div class="stack">
+<section class="panel"><img id="photo" class="art openable" tabindex="0" role="button" alt="模型实景，点按放大"><figcaption class="cap" id="caption"></figcaption></section>
+<section class="panel"><div class="block"><span class="metatag">沿线辨路</span><h3 id="ends"></h3><p id="tip"></p><div class="routebar"><input readonly id="cmd" aria-label="游戏指令"><button id="copy">复制指令</button></div><div class="status" id="toast" role="status"></div>
+<p class="muted">在 Java 1.20.1 中按 T 输入指令，从所选方向的起点出发。用 /function ywalk:stop 收起路标。</p><div id="extra" class="slip" hidden></div></div>
+<div class="block"><span class="metatag">图证与推拟</span><p id="note"></p></div><details id="sources"><summary>查看对应地物与图档页码</summary><div id="refs"></div></details></section></div>
+</div></section><section id="study" class="comp" hidden></section>
+<footer class="method"><p>圆明园三园复原　｜　19 条新增线、2 条旧线对读。每张实景按本版模型选定机位，移动脚位只改变地图与断面。</p>
+<p>底图和步线采用同一方块坐标。桥栏、铺石、门扇及坡脚的细部有推拟。记录以文件页为准，单幅图片不标页数。</p>
+<p><a href="两岸桥路与院门.md">阅读校勘说明</a>　·　<a href="../导览/三园步行.html">全部 924 条游线</a>　·　<a href="../导览/资料回查.html">查图与卷页</a></p></footer>
+</main>
+<dialog id="viewer"><div class="row"><span id="viewName"></span><button id="close" class="end">关闭</button></div><img id="large" alt=""></dialog>
+<script id="payload" type="application/json">__ATLAS__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('payload').textContent), $=id=>document.getElementById(id);
+const rows=data.routes, photo=n=>'data:image/webp;base64,'+data.images[n], bg=new Image(), red='#ad3d2b',jade='#006256',ink='#143b34';
+const state={no:910,rev:0,step:0,page:'walk'}, cam={x:2800,z:2048,s:1}, imgSize=[5632,4096];
+let row,path,prepared=false,userPoint=null;
+const clamp=(x,lo,hi)=>Math.max(lo,Math.min(hi,x)), str=x=>Number(x.toFixed(4)).toString();
+function canvas(id){const el=$(id),r=el.getBoundingClientRect(),p=Math.min(2,window.devicePixelRatio||1),w=r.width,h=r.height;
+ if(el.width!==Math.round(w*p)||el.height!==Math.round(h*p)){el.width=Math.round(w*p);el.height=Math.round(h*p)}
+ const c=el.getContext('2d');c.setTransform(p,0,0,p,0,0);c.clearRect(0,0,w,h);return [c,w,h]}
+function convert(pt,w,h){return [(pt[0]+.5-cam.x)*cam.s+w/2,(pt[2]+.5-cam.z)*cam.s+h/2]}
+function fit(world=false){
+ const {width:w,height:h}=$('routeMap').getBoundingClientRect(),xx=path.map(p=>p[0]),zz=path.map(p=>p[2]);
+ const [x,X,z,Z]=world?[0,5631,0,4095]:[Math.min(...xx),Math.max(...xx),Math.min(...zz),Math.max(...zz)];
+ cam.x=(X+x+1)/2;cam.z=(Z+z+1)/2;cam.s=world?Math.min(w/5632,h/4096):Math.min(8,(w-66)/(X-x+8),(h-74)/(Z-z+8));drawMap()
+}
+function drawMap(){
+ if(!prepared||state.page!=='walk')return;
+ const [c,w,h]=canvas('routeMap'),s=cam.s;
+ c.fillStyle='#ebe5d6';c.fillRect(0,0,w,h);c.imageSmoothingEnabled=s<1;
+ c.drawImage(bg,w/2-cam.x*s,h/2-cam.z*s,5632*s,4096*s);
+ c.fillStyle='rgba(255,248,226,.19)';c.fillRect(0,0,w,h);
+ const line=(pts,color,size)=>{c.beginPath();pts.forEach((p,i)=>{let a=convert(p,w,h);i?c.lineTo(...a):c.moveTo(...a)});c.strokeStyle=color;c.lineWidth=size;c.lineCap=c.lineJoin='round';c.stroke()};
+ if(s<.34)for(let k of rows)if(k.no!==row.no){line(k.paths[0],'rgba(255,255,242,.85)',3.5);line(k.paths[0],'#29695d',1.7)}
+ line(path,'#fff7d9',7);line(path,red,3.2);
+ const [mx,mz]=convert(path[state.step],w,h);
+ for(let [id,col,f] of [[0,jade,'起'],[row.steps,red,'终']]){
+   const [x,z]=convert(path[id],w,h);c.beginPath();c.arc(x,z,7,0,7);c.fillStyle=col;c.fill();c.strokeStyle='#fff9e3';c.lineWidth=2;c.stroke();
+   let u=x>30?x-28:x+10,v=z>27?z-23:z+7;
+   if(id===row.steps){const a=convert(path[0],w,h);if(Math.hypot(x-a[0],z-a[1])<47){u=x+10;v=z+5}}
+   c.fillStyle=col;c.fillRect(u,v,19,20);c.font='bold 12px sans-serif';c.fillStyle='white';c.textAlign='center';c.textBaseline='middle';c.fillText(f,u+9.5,v+10)
+ }
+ c.beginPath();c.arc(mx,mz,8.5,0,Math.PI*2);c.fillStyle='#ffdb61';c.fill();c.strokeStyle='#142e2e';c.lineWidth=2.1;c.stroke();c.beginPath();c.arc(mx,mz,2,0,Math.PI*2);c.fillStyle=ink;c.fill();
+ const l=[5,10,20,25,50,100,200,500,1000,2000].filter(x=>x*s<105).pop()||5;
+ $('scale').textContent=l+' 格';$('scale').style.width=(l*s)+'px'
+}
+function profile(){
+ const [c,w,h]=canvas('chart'),left=34,right=w-8,top=12,low=h-18;
+ const [lo,hi]=row.ys,d=hi-lo,min=lo-Math.max(.38,d*.14),max=hi+Math.max(.5,d*.14),x=i=>left+(right-left)*i/row.steps,y=a=>low-(low-top)*(a-min)/(max-min);
+ c.font='11px sans-serif';c.textAlign='right';c.textBaseline='middle';
+ const ylabels=hi===lo?[lo]:d>4?[hi,Math.round(hi+lo)/2,lo]:[hi,lo];
+ for(let a of ylabels){c.fillStyle='#5a6c63';c.fillText(str(a),left-5,y(a));c.setLineDash([3,4]);c.beginPath();c.moveTo(left,y(a));c.lineTo(right,y(a));c.strokeStyle='#c4c8b6';c.lineWidth=1;c.stroke()}
+ c.setLineDash([]);c.beginPath();path.forEach((p,i)=>i?c.lineTo(x(i),y(p[1])):c.moveTo(x(0),y(p[1])));
+ c.strokeStyle=jade;c.lineJoin='round';c.lineWidth=1.9;c.stroke();c.lineTo(right,low);c.lineTo(left,low);c.closePath();c.fillStyle='#38776821';c.fill();
+ c.fillStyle='#687b71';c.textAlign='left';c.fillText('0',left,h-6);c.textAlign='right';c.fillText(row.steps+' 步',right,h-6);
+ const i=state.step;c.strokeStyle=red;c.lineWidth=1.4;c.beginPath();c.moveTo(x(i),top-5);c.lineTo(x(i),low+2);c.stroke();
+ c.beginPath();c.arc(x(i),y(path[i][1]),4.4,0,7);c.fillStyle='#fff4db';c.fill();c.strokeStyle=red;c.lineWidth=2;c.stroke()
+}
+function jump(i,recenter=true){
+ state.step=clamp(Math.round(i),0,row.steps);$('range').value=state.step;
+ const p=path[state.step];$('pos').textContent='X '+p[0]+'　Y '+str(p[1])+'　Z '+p[2];$('step').textContent=state.step+' / '+row.steps;
+ $('prev').disabled=state.step===0;$('next').disabled=state.step===row.steps;
+ if(recenter){const {width:w,height:h}=$('routeMap').getBoundingClientRect(),[x,z]=convert(p,w,h);if(x<14||z<14||x>w-14||z>h-14){cam.x=p[0]+.5;cam.z=p[2]+.5}}
+ drawMap();profile()
+}
+function list(){
+ let key=$('search').value.toLowerCase().trim(),found=rows.filter(r=>[r.no,r.name,r.short,...r.ends,...r.refs.map(t=>'G'+t.id+' '+t.name)].join(' ').toLowerCase().includes(key));
+ $('list').replaceChildren();$('result').textContent=key?('匹配 '+found.length+' 条'):'19 条新线　·　2 条旧线';
+ found.forEach(r=>{let b=document.createElement('button');b.id='row'+r.no;b.className='pick'+(r.no===state.no?' on':'');b.innerHTML='<span class="num">'+r.no+'</span><span><b>'+r.short+'</b><small>'+r.steps+' 步　'+(r.no===873?'旧线延长':r.no===856?'旧线核名':'新增')+'</small></span>';b.onclick=()=>select(r.no,0);$('list').append(b)});
+ if(!found.length){let e=document.createElement('p');e.className='pad muted';e.textContent='可以试试 910、东门或二仙洞。';$('list').append(e)}
+}
+function select(no,rev=0){
+ row=rows.find(r=>r.no===no)||rows[0];state.no=row.no;state.rev=rev;path=row.paths[rev];state.step=0;
+ $('number').textContent='第 '+row.no+' 线';$('name').textContent=row.name;$('routeTag').textContent=row.steps+' 步';
+ $('choices').value=row.no;$('range').max=row.steps;$('height').textContent=row.ys[0]===row.ys[1]?'全程等高':'最低 '+row.ys[0]+'　最高 '+row.ys[1];
+ $('forward').setAttribute('aria-pressed',String(!rev));$('reverse').setAttribute('aria-pressed',String(Boolean(rev)));
+ $('photo').src=photo(row.no);$('caption').textContent=row.caption;$('photo').alt=row.caption;
+ $('ends').textContent=row.ends[rev]+' → '+row.ends[1-rev];$('tip').textContent=row.tips[rev];
+ $('note').textContent=row.note;$('cmd').value='/function ywalk:go/'+(row.no*2-1+rev);$('toast').textContent='';
+ $('extra').hidden=!row.extra;$('extra').textContent=row.extra||'';$('sources').open=false;$('refs').replaceChildren();
+ for(let r of row.refs){let b=document.createElement('p');b.style.marginTop='11px';b.textContent='G'+String(r.id).padStart(4,'0')+'　'+r.name+'　·　'+r.status;$('refs').append(b);
+ let ul=document.createElement('ul');for(let [id,k,v] of r.refs){let li=document.createElement('li');li.textContent='资料 '+id+(k?'，第 '+k+' 页':'，单图')+'　'+v;ul.append(li)}$('refs').append(ul)}
+ list();fit();jump(0,false);history.replaceState(null,'','#r'+row.no+(rev?'-back':''))
+}
+function zoom(q,x,y){
+ let b=$('routeMap').getBoundingClientRect(),u=(x??b.width/2)-b.width/2,v=(y??b.height/2)-b.height/2,
+ s=clamp(cam.s*q,.04,14);cam.x+=u/cam.s-u/s;cam.z+=v/cam.s-v/s;cam.s=s;drawMap()
+}
+const map=$('routeMap');
+map.onwheel=e=>{e.preventDefault();zoom(e.deltaY>0?.8:1.25,e.offsetX,e.offsetY)};
+map.onpointerdown=e=>{map.setPointerCapture(e.pointerId);userPoint=[e.clientX,e.clientY,cam.x,cam.z]};
+map.onpointermove=e=>{if(!userPoint)return;cam.x=userPoint[2]-(e.clientX-userPoint[0])/cam.s;cam.z=userPoint[3]-(e.clientY-userPoint[1])/cam.s;drawMap()};
+map.onpointercancel=()=>userPoint=null;
+map.onpointerup=e=>{
+ if(!userPoint)return;let dx=e.clientX-userPoint[0],dz=e.clientY-userPoint[1];userPoint=null;if(Math.hypot(dx,dz)>5)return;
+ let r=map.getBoundingClientRect(),best=Infinity,idx=-1,which=state.no;
+ for(let route of (cam.s<.34?rows:[row]))route.paths[state.rev].forEach((v,i)=>{let [x,z]=convert(v,r.width,r.height),d=Math.hypot(x-e.offsetX,z-e.offsetY);if(d<best){best=d;idx=i;which=route.no}});
+ if(which!==state.no){select(which,state.rev);$('row'+which)?.scrollIntoView({block:'nearest'})}jump(idx)
+};
+map.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();jump(state.step+(e.key==='ArrowLeft'?-1:1))}};
+const chartStep=e=>jump((e.offsetX-34)/($('chart').clientWidth-42)*row.steps);
+$('chart').onpointerdown=e=>{$('chart').setPointerCapture(e.pointerId);chartStep(e)};$('chart').onpointermove=e=>{if(e.buttons)chartStep(e)};
+$('search').oninput=list;$('range').oninput=()=>jump(+$('range').value);
+$('prev').onclick=()=>jump(state.step-1);$('next').onclick=()=>jump(state.step+1);
+$('fit').onclick=()=>fit();$('world').onclick=()=>fit(true);$('bigger').onclick=()=>zoom(1.7);$('smaller').onclick=()=>zoom(1/1.7);
+$('reverse').onclick=()=>select(row.no,1);$('forward').onclick=()=>select(row.no,0);
+$('choices').onchange=e=>select(+e.target.value);
+$('copy').onclick=async()=>{let el=$('cmd');try{await navigator.clipboard.writeText(el.value);$('toast').textContent='已复制'}catch(e){el.focus();el.select();$('toast').textContent=document.execCommand('copy')?'已复制':'已选中指令，按 Ctrl+C 复制。'}};
+function large(src,caption){$('large').src=src;$('large').alt=caption;$('viewName').textContent=caption;$('viewer').showModal()}
+$('photo').onclick=()=>large($('photo').src,row.caption);$('photo').onkeydown=e=>{if(e.key==='Enter')$('photo').click()};
+$('close').onclick=()=>$('viewer').close();
+
+function bridgeSVG(q){
+ const w=46,h=32,x=1092,z=2037,s=10;let content='<svg class="board" role="img" aria-label="第'+q.version+'版棕亭桥水面，北在上，行列各一格" viewBox="0 0 508 353"><rect x="29" y="18" width="460" height="320" fill="#d7c9a6"/>';
+ let px=k=>29+(k-x)*s,pz=k=>18+(k-z)*s;
+ for(let [i,line] of q.rows.entries())for(let [j,v] of [...line].entries()){
+   if(v==='.')continue;
+   content+='<rect x="'+px(x+j)+'" y="'+pz(z+i)+'" width="10" height="10" fill="'+({'~':'#307e80','|':'#66351b','-':'#96c4be'})[v]+'"><title>X '+(j+x)+' · Z '+(i+z)+'　'+({'~':'水面上方两格空','|':'桥桩','-':'水面上方有遮挡'})[v]+'</title></rect>'
+ }
+ let bays=[[1101,2045,1106,2056],[1108,2042,1120,2060],[1122,2051,1130,2064]];
+ bays.forEach(([l,b,r,d],idx)=>{let pass=q.openings[idx].passages.length;
+ content+='<rect x="'+px(l)+'" y="'+pz(b)+'" width="'+s*(r+1-l)+'" height="'+s*(d+1-b)+'" fill="none" stroke="'+(pass?'#fff1bb':'#8b3529')+'" stroke-width="2.4" stroke-dasharray="6 3"/>';
+ let cx=px((l+r+1)/2);content+='<circle cx="'+cx+'" cy="'+(pz(b)-13)+'" r="11" fill="#153d36"/><text fill="#ffe8b1" font-size="14" x="'+cx+'" y="'+(pz(b)-8)+'" text-anchor="middle">'+'西中东'[idx]+'</text>'});
+ content+='<g fill="#4f6458" font-size="10"><text x="30" y="13">X 1092</text><text x="456" y="13">1137</text><text x="5" y="28">2037</text><text x="5" y="338">2068</text><text x="227" y="13">↑ 北</text></g></svg>';
+ return '<article class="panel"><div class="facts"><h3>第 '+q.version+' 版</h3><span>'+q.surface.water[0]+' 格水面　·　'+q.surface.water[1]+' 片相连水域</span></div>'+content+'<div class="pad">'+q.openings.map((r,i)=>'西中东'[i]+'孔　'+(r.passages.length?'贯通':'中断')).join('　 ·　')+'</div></article>'
+}
+function study(mode){
+ let bed=mode==='bed',html='';
+ if(!bed){
+ html='<div class="title"><h2>棕亭桥下，水从哪里过</h2><button id="takeWalk" class="end">走第 910 线</button></div><div class="cards">'+bridgeSVG(data.comp.old)+bridgeSVG(data.comp.new)+'</div>';
+ html+='<div class="panel block explain copy"><span class="metatag">水位 Y 65　／　东西 46 格　／　南北 32 格</span><p>蓝绿色是水面，米色是岸地，深棕为桩。浅青色表示水面上方两格内有遮挡。虚框标出三处桥孔的观察范围。桥板位于更高处，未投在这张图上。</p><p>第 53 版开水 99 格，收岸 116 格。虽然水面少了 17 格，三片水已接成一片。六根木桩各从 Y 61 查至 Y 68，材料与位置一致。</p><p>从北往南逐排统计每个窗口内连通水域的格数，西、中、东三处最少分别为 1、10、4 格。西侧最窄处只能确认过水。图中没有标出可供玩家划船的安全航道。</p></div>';
+ html+='<div class="cards wide"><figure class="panel"><img class="art openable" alt="从北侧水面看桥孔与桩列" src="'+photo(160)+'"><figcaption class="cap">桥下视线　·　从北面看桩列间的水口</figcaption></figure><figure class="panel"><img class="art openable" alt="斜桥与两侧水岸" src="'+photo(910)+'"><figcaption class="cap">桥上视线　·　从西北望两岸、斜桥和转角的院墙</figcaption></figure></div>';
+ }else{
+ html='<div class="title"><h2>万方安和，四涵之下</h2><button id="takeWalk" class="end">返回步行图</button></div><div class="cards"><figure class="panel"><img class="art openable" alt="万方安和四向临水的房屋" src="'+photo(243)+'"><figcaption class="cap">万方安和　·　台下留涵，廊道在水上相连</figcaption><div class="pad"><span class="metatag">游戏内定位</span><code>/function ymy:geo/g0243</code><p>第五十三版已包含涵底修订，无需加载旧版附包。</p></div></figure>';
+ let mats=['clay','gravel','stone','sand','dirt'],sides=data.beds,bar=mats.map(k=>sides.reduce((t,a)=>t+a.layers['62'][k],0));
+ html+='<article class="panel block"><h3>四道水涵的底材</h3><p class="muted">每一列为一种材料的方块数，每道涵核对 85 格。</p><table><thead><tr><th>方位</th><th>黏土</th><th>沙砾</th><th>石头</th><th>沙</th><th>泥土</th></tr></thead><tbody>'+sides.map(a=>'<tr><td>'+a.side+'</td>'+mats.map(k=>'<td>'+a.layers['62'][k]+'</td>').join('')+'</tr>').join('')+'<tr><td>合计</td>'+bar.map(n=>'<td>'+n+'</td>').join('')+'</tr></tbody></table>';
+ html+='<svg role="img" aria-label="涵底在第62层，上有三层水和一层净空" viewBox="0 0 438 161"><rect width="438" height="161" fill="#fffcf4"/>'+['台脚与涵顶','留空','水','水','水','泥砾涵底'].map((s,i)=>'<text x="4" y="'+(24+i*23)+'" font-size="13" fill="#243e35">Y '+(67-i)+'</text><rect x="53" y="'+(9+i*23)+'" width="286" height="22" rx="2" fill="'+['#84827b','#f2eddc','#54a29f','#429294','#367984','#b8936c'][i]+'"/><text x="350" y="'+(24+i*23)+'" fill="#283f36" font-size="13">'+s+'</text>').join('')+'</svg><small>按实装高度分层示意。涵顶样式随台脚位置而异。</small></article></div>';
+ html+='<div class="panel block wide copy"><h3>底材为什么不同</h3><p>资料 1 第 229 至 233 页可核台基折口与柱网，资料 5 第 118 至 119 页可看条石和立面。画样未画出涵底的泥沙分布，故按邻水环境推拟。四道涵共换底 340 格，上方三层水共 1,020 格。</p><p>坦坦荡荡的鱼池另据资料 1 第 191、194 至 195 页保留铺石和铺沙。两处分开处理。</p></div>'
+ }
+ $('study').innerHTML=html;
+ $('takeWalk').onclick=()=>{page('walk');if(!bed)select(910,0)};
+ $('study').querySelectorAll('.openable').forEach(v=>{v.tabIndex=0;v.setAttribute('role','button');v.onclick=()=>large(v.src,v.alt);v.onkeydown=e=>{if(e.key==='Enter')v.click()}})
+}
+function page(which){state.page=which;let on=which==='walk';$('walk').hidden=!on;$('study').hidden=on;
+ for(let [b,pg] of [['viewWalk','walk'],['viewBridge','bridge'],['viewBed','bed']]){$(b).classList.toggle('on',which===pg);$(b).setAttribute('aria-pressed',String(which===pg))}
+ if(on){select(state.no,state.rev)}else{study(which);history.replaceState(null,'','#'+which)}}
+for(let [b,pg] of [['viewWalk','walk'],['viewBridge','bridge'],['viewBed','bed']])$(b).onclick=()=>page(pg);
+for(let v of rows)$('choices').add(new Option(v.no+'　'+v.short+'　'+v.steps+' 步',String(v.no)));
+window.addEventListener('resize',()=>{if(state.page==='walk'&&row){fit();profile()}});
+const hash=location.hash.slice(1),m=hash.match(/^r(\d+)(-back)?$/);if(m){state.no=+m[1];state.rev=m[2]?1:0}
+bg.onload=()=>{prepared=true;drawMap()};bg.src='data:image/webp;base64,'+data.bg;
+page(['bridge','bed'].includes(hash)?hash:'walk');
+</script></body></html>

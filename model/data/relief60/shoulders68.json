@@ -1,0 +1,624 @@
+[
+ {
+  "g": 1602,
+  "place": "宫前西横沟南曲尺院",
+  "up": [
+   0,
+   -1
+  ],
+  "steps": [
+   [
+    914,
+    68,
+    2607,
+    "dirt",
+    "grass_block",
+    "stone_brick_slab"
+   ],
+   [
+    913,
+    68,
+    2607,
+    "dirt",
+    "grass_block",
+    "stone_brick_slab"
+   ],
+   [
+    912,
+    68,
+    2607,
+    "dirt",
+    "grass_block",
+    "stone_brick_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1645,
+  "place": "澄心堂东木桥外值房",
+  "up": [
+   0,
+   1
+  ],
+  "steps": [
+   [
+    3031,
+    69,
+    3377,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    3032,
+    69,
+    3377,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    3033,
+    69,
+    3377,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1657,
+  "place": "福园东排房北口山嘴",
+  "up": [
+   0,
+   -1
+  ],
+  "steps": [
+   [
+    2053,
+    69,
+    2234,
+    "coarse_dirt",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    2052,
+    69,
+    2234,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    2051,
+    69,
+    2234,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1416,
+  "place": "后天不老东北斜木桥",
+  "up": [
+   1,
+   0
+  ],
+  "steps": [
+   [
+    1829,
+    68,
+    2288,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    1829,
+    68,
+    2289,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    1829,
+    68,
+    2290,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1627,
+  "place": "蕊珠宫门南山脚两排小屋",
+  "up": [
+   1,
+   0
+  ],
+  "steps": [
+   [
+    3370,
+    70,
+    558,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    3370,
+    70,
+    559,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    3370,
+    70,
+    560,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 510,
+  "place": "溪山罨画",
+  "up": [
+   0,
+   -1
+  ],
+  "steps": [
+   [
+    2229,
+    68,
+    1555,
+    "moss_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    2228,
+    68,
+    1555,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    2227,
+    68,
+    1555,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1643,
+  "place": "澄心堂东北沿山房列",
+  "up": [
+   0,
+   1
+  ],
+  "steps": [
+   [
+    2922,
+    68,
+    3213,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    2923,
+    68,
+    3213,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1667,
+  "place": "安澜园北溪洲东西便桥",
+  "up": [
+   -1,
+   0
+  ],
+  "steps": [
+   [
+    2522,
+    68,
+    289,
+    "grass_block",
+    "air",
+    "stone_brick_slab"
+   ],
+   [
+    2522,
+    68,
+    288,
+    "grass_block",
+    "air",
+    "stone_brick_slab"
+   ],
+   [
+    2522,
+    68,
+    287,
+    "grass_block",
+    "air",
+    "stone_brick_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1656,
+  "place": "弓河东端接墙",
+  "up": [
+   0,
+   1
+  ],
+  "steps": [
+   [
+    1487,
+    68,
+    2540,
+    "tuff",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    1488,
+    68,
+    2540,
+    "andesite",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    1489,
+    68,
+    2540,
+    "stone",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1514,
+  "place": "畅和堂东廊南折屋",
+  "up": [
+   0,
+   -1
+  ],
+  "steps": [
+   [
+    2514,
+    69,
+    3464,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    2513,
+    69,
+    3464,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1628,
+  "place": "西蓄水楼前石坪与束腰小座",
+  "up": [
+   0,
+   1
+  ],
+  "steps": [
+   [
+    3454,
+    69,
+    668,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1503,
+  "place": "大角门外北下支径",
+  "up": [
+   0,
+   1
+  ],
+  "steps": [
+   [
+    3037,
+    69,
+    2784,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    3038,
+    69,
+    2784,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    3039,
+    69,
+    2784,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1503,
+  "place": "石券桥下北岸踏脚",
+  "up": [
+   0,
+   1
+  ],
+  "steps": [
+   [
+    3053,
+    68,
+    2781,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    3054,
+    68,
+    2781,
+    "tuff",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    3055,
+    68,
+    2781,
+    "tuff",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1540,
+  "place": "西垣至刘猛将军庙越脊小径（游路推拟）",
+  "up": [
+   1,
+   0
+  ],
+  "steps": [
+   [
+    112,
+    71,
+    1033,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    119,
+    72,
+    1033,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    137,
+    73,
+    1033,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    157,
+    73,
+    1033,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    159,
+    73,
+    1033,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    167,
+    73,
+    1033,
+    "andesite",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    170,
+    72,
+    1033,
+    "tuff",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    172,
+    71,
+    1033,
+    "stone",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    174,
+    70,
+    1033,
+    "andesite",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    180,
+    69,
+    1033,
+    "tuff",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    112,
+    71,
+    1034,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    120,
+    72,
+    1034,
+    "grass_block",
+    "fern",
+    "andesite_slab"
+   ],
+   [
+    137,
+    73,
+    1034,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    157,
+    73,
+    1034,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    159,
+    73,
+    1034,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    167,
+    73,
+    1034,
+    "moss_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    169,
+    72,
+    1034,
+    "andesite",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    171,
+    71,
+    1034,
+    "andesite",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    173,
+    70,
+    1034,
+    "andesite",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    176,
+    69,
+    1034,
+    "tuff",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ },
+ {
+  "g": 1654,
+  "place": "武圣祠东洲西滩上岸踏石（游路推拟）",
+  "up": [
+   1,
+   0
+  ],
+  "steps": [
+   [
+    2874,
+    67,
+    336,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    2875,
+    67,
+    335,
+    "gravel",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    2879,
+    68,
+    336,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ],
+   [
+    2880,
+    68,
+    335,
+    "grass_block",
+    "air",
+    "andesite_slab"
+   ]
+  ]
+ }
+]

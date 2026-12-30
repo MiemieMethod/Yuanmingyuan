@@ -1,0 +1,78 @@
+{
+  "points.json": [
+    "8761c27c95f2dd355490e5332ca619028c45bb10143195cc52a3b0e63b7e243b",
+    "校核资料/观水法洋门与夹道/points.json"
+  ],
+  "overlay.json": [
+    "4d204afedd321e45bc57b5f1ef7142545cf1fa59f3fd60b046b3d7870ecb6f32",
+    "校核资料/观水法洋门与夹道/overlay.json"
+  ],
+  "洋门量读.csv": [
+    "c6869be98be419b4124fc85c6bebc6d1026fee93fc9d4d20ec470433e9326a91",
+    "校核资料/观水法洋门与夹道/洋门量读.csv"
+  ],
+  "profiles.json": [
+    "314af10fca0056bdeb8517e9c5c307ba0daf1d56874f8602b843f9a63e8efdb9",
+    "校核资料/观水法洋门与夹道/profiles.json"
+  ],
+  "fit.json": [
+    "bb66ac133468ede2b99732a468079321c2a1363568f88a137a2c283ef697b768",
+    "校核资料/观水法洋门与夹道/fit.json"
+  ],
+  "overlay0.webp": [
+    "d47af71e75ef373daa9d35eddd6c19a5f9014b6489c0cf094e8124f3b1c20ae7",
+    "导览/洋门与夹道/细部/overlay0.webp"
+  ],
+  "overlay1.webp": [
+    "3bd227a279cfb480454e1ad4daa6e5aa0dde5d29b157f2cefc2be2fd2ef3b731",
+    "导览/洋门与夹道/细部/overlay1.webp"
+  ],
+  "perspective0.webp": [
+    "504f65b4ca1dfc958ef8276f8e72b366474530ffc838835915cba4836d980c11",
+    "导览/洋门与夹道/细部/perspective0.webp"
+  ],
+  "perspective1.webp": [
+    "a89d5fc053e19acfb39d04e067557164464a2430e6cf0de6f3543123761b3dd8",
+    "导览/洋门与夹道/细部/perspective1.webp"
+  ],
+  "drip0.webp": [
+    "33065512adad34a31b3b95e5f4ba15680db2b3f486c9808dc25e3f061aefaac1",
+    "导览/洋门与夹道/细部/drip0.webp"
+  ],
+  "drip1.webp": [
+    "ab0b708f3d2db0f59b35b013ab3776be5e7201b7974accb89430ca44e21c1975",
+    "导览/洋门与夹道/细部/drip1.webp"
+  ],
+  "corner0.webp": [
+    "d35e43617a755cf49200f2c05816d0eacbea349b0b2c0c32daf7b010b7403dc7",
+    "导览/洋门与夹道/细部/corner0.webp"
+  ],
+  "corner1.webp": [
+    "e0c6c4aa95f592bf9070d578c4689e4e2f4d9b31809e3eef8ee7788502395f25",
+    "导览/洋门与夹道/细部/corner1.webp"
+  ],
+  "side0.webp": [
+    "feb24ea054b71271ca86ea819d5913daf332e1017d74bc8042304d1b817ea649",
+    "导览/洋门与夹道/细部/side0.webp"
+  ],
+  "side1.webp": [
+    "967a36850afbff3b9182b0f2dbca8f329f92ccbfc659c092e53146b49644183f",
+    "导览/洋门与夹道/细部/side1.webp"
+  ],
+  "main0.webp": [
+    "730966a57604c78ed541afebd3540660b6b735e67daa8371eeb02018a4eeabeb",
+    "导览/洋门与夹道/细部/main0.webp"
+  ],
+  "main1.webp": [
+    "2b50d3340e4a7fa1cfc75ee9386861cf4c3ec2c0f2ed96a9de0257357938d308",
+    "导览/洋门与夹道/细部/main1.webp"
+  ],
+  "elev0.webp": [
+    "b55c26777a7d8a24c1ee3a4a6e7316536ee6f8756cf7341dd77bf4857f3f5d99",
+    "导览/洋门与夹道/细部/elev0.webp"
+  ],
+  "elev1.webp": [
+    "52ed38b6dd43c697fe08ce051f85611b8d1b793070161d33adee3f93db9b3362",
+    "导览/洋门与夹道/细部/elev1.webp"
+  ]
+}

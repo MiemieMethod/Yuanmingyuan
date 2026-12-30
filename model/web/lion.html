@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>月台双狮 · 圆明园大宫门</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="大宫门/宫墙.css">
+</head>
+<body>
+<header><div class="shell bar">
+ <a href="三园漫游.html#main-1" class="return"><b>三园</b> 园中漫游</a>
+ <nav aria-label="大宫门导览">
+  <a href="#east" data-tab="figure">观铜狮</a><a href="#compare" data-tab="compare">对旧照</a><a href="#measure" data-tab="measure">辨尺度</a><a href="#walk" data-tab="walk">穿宫门</a><a href="#gallery" data-tab="gallery">看图录</a>
+ </nav>
+ <button id="game" class="ghost">游戏指令　↗</button>
+</div></header>
+<main class="shell">
+<section id="figure" class="layout">
+ <div class="studio">
+  <div class="viewer">
+   <div class="stamp"><span>乾隆二十八年后</span><b id="engrave">东座</b></div>
+   <div class="narrow" id="turntext" aria-hidden="true">南偏西</div>
+   <canvas id="model" tabindex="0" aria-label="铜狮三维模型，可拖动或用方向键旋转，用加减号缩放，按 0 复位"></canvas>
+   <div class="tools"><button id="rotate" aria-pressed="false">转看</button><button id="minus" aria-label="缩小">−</button><button id="plus" aria-label="放大">＋</button><button id="reset">复位</button></div>
+   <button class="full" id="big" aria-pressed="false" aria-label="放大画布">⛶</button>
+  </div>
+  <div class="under"><label>光向<input type="range" id="light" min="-180" max="180" value="-28"></label><span id="modelCount"></span></div>
+ </div>
+ <aside class="intro">
+  <div class="overline"><span>圆明园</span>大宫门</div>
+  <h1>月台双狮</h1>
+  <div id="choose" class="choice"><a href="#east">东狮 · 按球</a><a href="#west">西狮 · 抚幼</a></div>
+  <p id="desc"></p>
+  <div class="label"><b>转到近处</b><span>拖动转向　滚轮推近</span></div>
+  <div id="poses" class="choices"></div>
+  <div class="label"><b>查看构件</b><button class="inline" id="isolate" aria-pressed="false" disabled>只看所选</button></div>
+  <div id="layers" class="choices"></div>
+  <p class="anno" id="detail" aria-live="polite"></p>
+  <div class="bottom"><a href="#compare">与旧照叠看　→</a><button class="solid" id="lookup">到东座前</button></div>
+ </aside>
+</section>
+<section id="compare" class="layout" hidden>
+ <div class="plate">
+  <div id="stack">
+   <img src="大宫门/relic.png" alt="《谁收藏了圆明园》第64文件页上图，近代旧照">
+   <img src="大宫门/overlay.webp" id="overlay" alt="同一视线的铜狮模型">
+   <svg id="points" viewBox="0 0 1036 1040" aria-label="手读位置与模型投影"></svg>
+   <div id="cut"><span>⇄</span></div>
+  </div>
+  <div class="slider"><span id="rangeL">模型</span><input type="range" min="0" max="100" id="blend" aria-label="叠合位置" value="48"><span id="rangeR">旧照</span></div>
+ </div>
+ <aside class="intro">
+  <div class="overline"><span>图证</span>资料 571 · 文件页 64</div>
+  <h2>与一张旧照相遇</h2>
+  <p>书中将上图定在二十世纪初。按球的爪、项间的铃和两面毯尖都能辨认。照片摄于焚毁以后，背景不能用来确定大宫门的位置。</p>
+  <div class="choice" id="modes"><button>分界</button><button>叠映</button><button>原照</button></div>
+  <div class="label"><b>对在哪里</b><a href="#source/relic">图版出处　↗</a></div>
+  <div id="marks" class="choices"><button>不标点</button><button>十三处定机位</button><button>二十一条测线</button><button>九处细部</button></div>
+  <div id="result"></div>
+  <div id="checks"></div>
+  <div class="bottom"><a href="#measure">另两组尺数　→</a><button data-go="relic" class="solid">到旧照方向</button></div>
+ </aside>
+</section>
+<section id="measure" hidden>
+ <div class="spread">
+  <div class="pageleft">
+   <div class="overline"><span>尺牍</span>原书三说</div>
+   <h2>尺数从哪里量起</h2>
+   <p>书中有两组相差近半米的高度。先分清写的是哪一对，再试着分开狮身、铜座和下面的石座。这里按高、面宽、进深列数。</p>
+   <div id="measures"></div>
+   <p class="anno">两次用铜分别为 34,378 斤和 26,485 斤。用料相差约三成，壁厚与座腔却未知，不能据此放大每条边。</p>
+  </div>
+  <div class="pageright">
+   <div class="label"><b>狮身与座面</b><span>施工比例　1 米 = 2 格</span></div>
+   <div id="diagram"><svg viewBox="0 -16 640 334" id="dim" role="img" aria-label="模型正侧面与尺寸"></svg></div>
+   <div class="label"><b>把尺数放回照片</b><a href="#compare">看控制点　↗</a></div>
+   <div id="trials"></div><p class="anno" id="calnote"></p>
+  </div>
+ </div>
+</section>
+<section id="walk" class="layout" hidden>
+ <div class="routebox">
+  <div class="label"><b>大宫门 · 月台平面</b><span>北 ↑　每格半米</span></div>
+  <svg id="map" aria-label="月台步道与十处观察位置" role="group"></svg>
+  <div class="mapkey"><span>门屋</span><span>狮座</span><span>步道</span><span>机位</span></div>
+ </div>
+ <aside class="intro">
+  <div class="overline"><span>步道 426</span><span id="len"></span></div>
+  <h2>绕双狮，穿宫门</h2>
+  <div class="choice" id="directions"><button>西进东出</button><button>东进西出</button></div>
+  <p id="instruction"></p>
+  <div class="scrub"><button id="walkrun">走一遍</button><input type="range" id="place" min="0" value="0" aria-label="步道位置"><output id="step"></output></div>
+  <p class="coord" id="location"></p>
+  <div class="label"><b>十处落脚</b><a href="#gallery">看全景　↗</a></div>
+  <div id="spots" class="choices"></div>
+  <div class="spotnote"><button id="spotimage"><img id="spotthumb" alt="打开该处图版"></button><div><b id="spotname"></b><p id="spotdesc"></p></div></div>
+  <div class="bottom"><button class="ghost" id="routecmd">整条步道</button><button id="spotcmd" class="solid">到此处</button></div>
+ </aside>
+</section>
+<section id="gallery" hidden>
+ <div class="ghead"><div class="overline"><span>大宫门</span>穿门与近观</div>
+  <div id="albums" class="choices"></div>
+ </div>
+ <div class="gallerygrid">
+  <div class="glass"><button id="enlarge"><img alt="" id="photo"></button><button id="prev" aria-label="上一幅">‹</button><button id="next" aria-label="下一幅">›</button><span>点击放大</span></div>
+  <div class="caption"><b id="page"></b><h2 id="caption"></h2><p id="note"></p><p class="anno" id="origin"></p>
+   <div class="bottom"><a id="crossref" href="#compare">核对旧照</a><button id="photocmd" class="solid">到附近</button></div>
+  </div>
+ </div>
+ <div id="thumbs"></div>
+</section>
+<footer><span>三园 · 大宫门</span><span>模型取自原版展示实体，图版按方块着色另设光照。<a href="#source/plan">查地盘图</a></span></footer>
+</main>
+<dialog id="commands"><button class="close" aria-label="关闭">×</button>
+ <div class="overline"><span>原版存档</span>Java 1.20.1</div><h2 id="where">游戏指令</h2>
+ <p id="reason"></p><div id="codes"></div><p class="anno" id="copymsg" role="status">进入本版存档，再在聊天栏输入指令。</p>
+</dialog>
+<dialog id="zoom"><button class="close" aria-label="关闭大图">×</button><div><img id="large" alt=""></div><button id="native">原尺寸</button></dialog>
+<script src="大宫门/存档.js"></script><script src="大宫门/光影.js"></script><script src="大宫门/投影.js"></script><script src="大宫门/双狮.js"></script>
+</body></html>

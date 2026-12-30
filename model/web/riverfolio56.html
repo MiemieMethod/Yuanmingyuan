@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<title>三园复墙与山水关 · 圆明园三园</title>
+<style>
+:root{--paper:#f8f5ea;--tint:#ece7d7;--ink:#173d37;--dim:#59685e;--pine:#143e36;--brick:#a33321;--red:#923523;--hair:#d7cfb9;--gold:#bf9450;--song:"Noto Serif SC","Source Han Serif SC","Songti SC","SimSun",serif;--sans:system-ui,"Microsoft YaHei",sans-serif;--mono:"Cascadia Mono",Consolas,monospace}
+*{box-sizing:border-box}body,h1,h2,h3,p,figure{margin:0}body{background:var(--paper);color:var(--ink);font:15px/1.75 var(--sans)}button,a,select{color:inherit;font:inherit;text-underline-offset:.22em;cursor:pointer}button{border:1px solid transparent;background:none;padding:5px 12px;border-radius:4px;line-height:1.65}button:hover{background:#19392e10;border-color:#2f615137}a:hover{text-decoration-thickness:2px}button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #b9842e;outline-offset:2px}button:disabled{opacity:.4;cursor:default}button[aria-pressed=true],button.main{color:var(--paper);background:var(--pine)}[hidden]{display:none!important}img{max-width:100%;display:block}
+header{background:var(--pine);color:#faf4e5;border-bottom:3px solid var(--gold)}.max{margin:auto;width:min(1750px,95.2vw)}
+.h,.pager,.nav,.flex,.marks,.edition,.pair,.bottom,.pages{display:flex;align-items:center;gap:10px}.h{height:75px}.h .seal{font:700 15px/1.1 var(--song);border-radius:4px;color:#fff8d7;background:#b63321;box-shadow:0 0 0 1px #db8f66, inset 0 0 0 1px #e99877;letter-spacing:1px;padding:4px;text-align:center}.h h1{font:600 25px var(--song);letter-spacing:.1em}.h .minor{font-size:14px;color:#f4d4a5;letter-spacing:.12em;border-left:1px solid #b1bfac66;padding-left:16px;margin-left:5px}.right{margin-left:auto}.h button{font-size:14px;border-color:#e4d8b27a}.h a{text-decoration:none;font-size:14px;margin-right:12px}.h a:hover{text-decoration:underline}.h button:hover{background:#ffffff14}
+.pager{justify-content:space-between;margin:15px 0 16px}.pages{gap:4px;flex-shrink:0}.nav{gap:3px;overflow:auto;scrollbar-width:thin}.nav button{white-space:nowrap}.nav button[aria-pressed=true]{color:var(--red);background:transparent;border-color:transparent;border-radius:0;border-bottom:2px solid var(--red);font-weight:700}.nav button em{font-style:normal;font:13px var(--mono);opacity:.7;margin-left:8px}.pages button{border-color:var(--hair);padding:3px 10px}.pageN{font:15px var(--mono);padding:0 9px}.pageN b{font-size:20px;color:var(--brick)}
+main{display:grid;gap:clamp(16px,2.2vw,40px);grid-template-columns:minmax(0,1fr) clamp(338px,26vw,434px);align-items:start}.media,.story{min-width:0}#window{background:#1e3629;position:relative;aspect-ratio:16/9;overflow:hidden;user-select:none;--split:48%;border-radius:4px;isolation:isolate;touch-action:pan-y}
+#window img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}#before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}#bar{position:absolute;top:0;bottom:0;left:var(--split);width:2px;transform:translateX(-50%);box-shadow:0 0 2px #000;background:#fffbef;pointer-events:none}
+#knob{width:44px;height:44px;position:absolute;border-radius:50%;box-shadow:0 2px 8px #1c211e55;background:#fffbed;color:#12372d;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center}#knob svg{width:26px}#drag{position:absolute;z-index:3;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}#window:has(:focus-visible){outline:3px solid var(--gold);outline-offset:4px}
+.marks{position:absolute;left:13px;right:13px;top:13px;justify-content:space-between;pointer-events:none}.marks b{padding:5px 11px;font-size:13px;letter-spacing:.1em;color:#fff9e9;background:#342f27de;border-radius:3px;font-weight:500}.marks #tagR{margin-left:auto;background:#143e36e8}
+.edition{justify-content:space-between;flex-wrap:wrap;padding:12px 0}.pair{border:1px solid var(--hair);border-radius:5px;gap:0}.pair button{border-radius:3px;font-size:14px}.edition p{font-size:13px;color:var(--dim)}.edition .next{border:1px solid var(--hair);font-size:14px}
+.story{border-top:1px solid var(--gold);padding:13px 0}.where{letter-spacing:.1em;color:var(--red);font-size:13px;font-weight:600}.story h2{font:700 clamp(23px,1.9vw,34px)/1.4 var(--song);margin:7px 0 14px}.story p{font-size:15px;line-height:1.88;text-align:justify}.story .claim{margin:10px 0 19px;color:#46594d;font-size:14px}.refs{border-top:1px solid var(--hair);padding-top:12px}.refs h3,.walk h3{font:700 17px var(--song);margin:2px 0 5px}.refs h3 small{font:12px var(--sans);font-weight:400;color:var(--dim);margin-left:10px}
+#sheets{display:grid;gap:6px}#sheets button{position:relative;text-align:left;background:#fefcf5;display:flex;align-items:center;gap:12px;padding:7px 10px;border-color:#ded8c8;line-height:1.4}
+#sheets button:hover{background:#ede6d5}#sheets img{width:62px;height:48px;flex-shrink:0;object-fit:cover;box-shadow:0 1px 3px #3e2d1614}#sheets b{font-size:14px;font-weight:600}#sheets small{display:block;color:var(--dim);font-size:12px;margin-top:4px}#sheets i{font-style:normal;margin-left:auto;font-size:20px}
+.walk{margin-top:18px;border-top:1px solid var(--hair);padding-top:12px}.walk p{font-size:14px}.walk b{color:var(--red);letter-spacing:.06em}.walk a{padding:4px 8px;font-size:14px;white-space:nowrap}.line{margin-top:8px;flex-wrap:wrap}code{font:14px/1.4 var(--mono)}.walk #feedback{font-size:13px;line-height:1.7;margin-top:6px;color:var(--red);min-height:1.7em}.geo{font-size:13px;color:var(--dim);line-height:1.7}
+#strip{border-top:1px solid var(--hair);padding:14px 0 8px;display:grid;grid-template-columns:repeat(var(--total),minmax(0,1fr));gap:clamp(6px,.9vw,15px)}#strip button{display:block;position:relative;padding:0;overflow:hidden;min-width:0;text-align:left;border:none;border-radius:0}#strip button[aria-pressed=true]{background:transparent;color:var(--brick)}
+#strip button img{object-fit:cover;aspect-ratio:16/9;width:100%;border-radius:3px}#strip button:not([aria-pressed=true]) img{opacity:.78}#strip button:hover img{opacity:1}
+#strip button[aria-pressed=true]:before{content:"";position:absolute;inset:0 0 28px;border:3px solid var(--brick);box-shadow:inset 0 0 0 1px #faf1d5;border-radius:3px}
+#strip button i{position:absolute;top:5px;left:6px;font:13px var(--mono);color:white;text-shadow:0 1px 3px black;text-align:center;background:#172d267f;padding:2px 6px;border-radius:2px}#strip button small{display:block;font-size:13px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;height:28px;padding-top:4px}
+.bottom{flex-wrap:wrap;font-size:13px;color:var(--dim);gap:10px;justify-content:space-between}.bottom button{padding:1px 6px;font-size:13px}.hint{padding:14px 0 18px;margin-top:15px;color:var(--dim);font-size:13px;border-top:1px solid var(--hair);display:flex;justify-content:space-between;gap:20px}.hint a{white-space:nowrap}
+dialog{border:none;padding:0;color:var(--ink);background:var(--paper);border-radius:6px;width:min(1080px,96vw);max-height:95dvh;box-shadow:0 12px 60px #14251e66}dialog::backdrop{background:#0b221dc9}
+.dialogHead{padding:13px 19px;position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--hair)}.dialogHead h2{font:700 21px var(--song)}dialog button{border-color:var(--hair)}
+#paper{height:62dvh;background:#dfd6bf;overflow:auto;overscroll-behavior:contain}#paper img{height:100%;margin:auto;object-fit:contain;cursor:zoom-in}#paper.wide img{height:auto;width:max(100%,1230px);max-width:none;cursor:zoom-out}.tail{padding:12px 20px 16px}.tail .mini{color:var(--dim);font-size:13px;line-height:1.5}.tail .flex{margin-top:8px;flex-wrap:wrap}.tail button{font-size:13px;padding:4px 10px}#manual{width:min(650px,94vw)}.words{padding:16px 26px 20px}.words p+p{margin-top:12px}
+#full{width:min(98vw,163dvh);background:#0d2723;color:var(--paper);overflow:hidden}#full .flex{padding:9px 12px;margin:0}#full .flex button{padding:3px 10px}#full .flex button:hover{background:#ffffff17}#full .flex h2{font:600 19px var(--song)}
+@media(min-width:1580px){.story p{font-size:16px}.story .claim{font-size:15px}.story .walk p{font-size:15px}.edition p{font-size:14px}}
+@media(max-width:1240px){.nav button{padding:6px 9px}.nav button em{display:none}.h h1{font-size:23px}.edition p{display:none}main{grid-template-columns:minmax(0,1fr) min(30%,346px)}.story .claim{margin-bottom:12px}.story h2{margin-bottom:10px}#strip{grid-template-columns:repeat(var(--total),minmax(97px,1fr));overflow-x:auto}.story p,.story .claim{font-size:14px}}
+@media(max-width:930px){main{grid-template-columns:minmax(0,1fr);gap:14px}.max{width:94vw}.pager{display:block;margin:6px 0 10px}.pages{margin-top:6px;justify-content:space-between}.nav{justify-content:space-between}.nav button{font-size:14px}.h{height:62px}.h .minor{display:none}.h h1{font-size:20px}.h .seal{font-size:12px}.h a{display:none}.story{padding-top:11px}.story h2{font-size:24px}.edition{padding:8px 0}.bottom{margin-top:1px}.bottom .extra{display:none}#strip{gap:9px;display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding:8px 0 2px}#strip button{min-width:113px;scroll-snap-align:start}#strip button small{font-size:12px}.nav::-webkit-scrollbar,#strip::-webkit-scrollbar{height:0}.hint{display:block}.hint a{display:block;margin-top:8px}.story p{font-size:15px}.line{gap:6px}}
+@media(max-width:530px){.h h1{font-size:18px}.h button{padding:4px 7px;font-size:13px}.h .seal{font-size:11px}.h{height:58px;gap:8px}.nav button{font-size:13px;padding:6px}.pages button{padding:2px 8px;font-size:13px}.pager{margin-top:4px}.story h2{margin:4px 0 10px}.marks{top:6px;left:6px;right:6px}.marks b{font-size:11px;padding:3px 6px}#knob{width:34px;height:34px}.pair button,.edition .next{padding:4px 9px;font-size:13px}#paper{height:53dvh}.dialogHead h2{font-size:17px}.dialogHead{padding:10px 12px}.tail{padding:10px 15px}.bottom{font-size:12px}.hint{margin-top:6px}#full .flex h2{font-size:14px}.h h1{letter-spacing:.06em}#full .flex button{font-size:13px;padding:3px 6px}#full .flex{gap:5px}.pageN b{font-size:17px}}
+#full{max-width:100vw;max-height:99dvh;width:min(100vw,151dvh);margin:auto;border-radius:0}#large{overflow:hidden;background:#091916;position:relative}#panrow{display:flex;align-items:center;justify-content:center;gap:14px;border-top:1px solid #68765f;padding:7px 12px;font-size:13px;background:#17352c}#panrow input{min-width:0;width:min(29vw,260px);flex:1;accent-color:#efba72;cursor:ew-resize}#full .flex{height:49px}
+#large #window{transform-origin:top left;--k:1;transform:translate(var(--px,0%),var(--py,0%)) scale(var(--k))}
+#large #knob{transform:translate(-50%,-50%) scale(calc(1 / var(--k)))}
+@media(max-width:740px){#full .flex{height:auto;min-height:48px;flex-wrap:wrap;justify-content:space-around}#full .flex h2{width:100%;text-align:center;font-size:15px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}#full .flex button{margin:0;flex:1;white-space:nowrap;min-width:0}#full .flex .right{margin-left:0}}
+@media(max-height:540px){#full{width:min(100vw,calc(177.7dvh - 185px))}#full .flex{min-height:40px;flex-wrap:nowrap}#full .flex h2{display:none}}
+.direct{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:8px}.direct code{font-size:12px;color:#174b3c;user-select:all}.direct button{font-size:12px;min-height:32px;padding:3px 8px;color:var(--pine);background:#f9f6ec;border:1px solid #97ada1;border-radius:4px}
+</style></head>
+<body>
+<header><div class="max h"><div class="seal" aria-hidden="true">三園<br>合校</div><h1>三园复墙与山水关</h1><span class="minor">圆明园三园　·　同机位对读</span><div class="right"></div><a href="../导览/三园寻路图.html">三园寻路图 ↗</a><button id="info">读图说明</button></div></header>
+<div class="max">
+<div class="pager"><nav class="nav" aria-label="按区域选择" id="chapters"></nav><div class="pages"><button id="prev">← 上一景</button><span class="pageN"><b id="current">01</b> / 50</span><button id="next">下一景 →</button></div></div>
+<main>
+<div class="media">
+<figure id="holder">
+<div id="window">
+<img id="after" draggable="false"><img id="before" draggable="false">
+<div class="marks"><b id="tagL">第 55 版</b><b id="tagR">第 56 版</b></div>
+<div id="bar"><div id="knob"><svg viewBox="0 0 28 24" fill="none" aria-hidden="true"><path d="M9 5 2 12l7 7M19 5l7 7-7 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+<input id="drag" aria-label="第 55 版在左，第 56 版在右。拖动查看" type="range" min="0" max="1000" value="450" step="1">
+</div>
+</figure>
+<div class="edition"><div class="pair"><button id="old">第 55 版</button><button id="mix">叠图对照</button><button id="now">第 56 版</button></div><p>左右拖动分界线，按方向键换景</p><button id="enlarge" class="next">放大对照 ⤢</button></div>
+<div id="strip" role="group" aria-label="本组机位"></div>
+<div class="bottom"><span id="aim"></span><span id="angle" class="extra"></span></div>
+</div>
+<article class="story"><div id="where" class="where"></div><h2 id="title" aria-live="polite"></h2><p id="text"></p><p id="basis" class="claim"></p>
+<section class="refs"><h3>图档对读<small>点开看原图局部</small></h3><div id="sheets"></div></section>
+<section class="walk"><h3>到附近走一段</h3><p><b id="way"></b>　<span id="tour"></span></p><div class="line flex"><button id="copy" class="main">复制导览指令</button><a id="open">在寻路图看全线 ↗</a></div>
+<div id="feedback" role="status"></div><div class="geo"><a id="station"></a><span id="stand"></span></div><div class="geo direct"><button id="goPlace" type="button">复制直达指令</button><code id="geoCmd" aria-live="polite"></code></div></section>
+</article>
+</main>
+<footer class="hint"><span>两版均从 Java 1.20.1 成品存档中提取方块，以相同视点和日照绘制。展示实体、粒子和玩家界面未画入。图档页码按文件页计。</span><a href="三园山水自选断面.html">另看全园高低起伏 ↗</a></footer>
+</div>
+<dialog id="full" aria-labelledby="ftitle"><div id="large"></div><div id="panrow" hidden>左右<input type="range" min="0" max="100" value="50" id="viewX" aria-label="放大后左右移动">上下<input type="range" min="0" max="100" value="50" id="viewY" aria-label="放大后上下移动"></div><div class="flex"><h2 id="ftitle"></h2><button class="right" id="magnify">放大两倍</button><button id="earlier">上一景</button><button id="later">下一景</button><button id="exit">关闭</button></div></dialog>
+<dialog id="source" aria-labelledby="stitle"><div class="dialogHead flex"><h2 id="stitle"></h2><button id="shut" class="right">关闭</button></div>
+<div id="paper"><img id="print" alt="原图局部"></div><div class="tail"><p id="how"></p><p id="book" class="mini"></p><div class="flex"><button id="zoom">放大原图</button><button id="other">换另一图</button><span class="mini">局部截取，保留原图方向</span></div></div>
+</dialog>
+<dialog id="manual" aria-labelledby="mtitle"><div class="dialogHead flex"><h2 id="mtitle">怎样对照两版</h2><button id="close" class="right">关闭</button></div>
+<div class="words"><p><b>看改了什么</b>　拖动分界线，左边看第 55 版，右边看第 56 版。点击版本号可看完整一幅。方向键翻景，分界线获得焦点时用方向键微调。点放大按钮后，选择两倍显示，用下方的左右、上下滑杆移动视野，在图上拖动分界线。</p>
+<p><b>看位置与限度</b>　机位标出的 XYZ 是相机眼点，可能在水中或高处。导览指令送到所列步线的起点，直达指令送到本页地物的观察点。进入存档后允许指令，按 T 粘贴执行。相关地物另给出到访脚位。</p>
+<p><b>读史料</b>　点击图档可切换局部、放大看笔线。图上可定相对位置，不能从笔线直接量出实际桥宽、坡度或水深。步数以相邻脚位计，模型大致每两格合一米。简称和临时桥名用于定位。</p>
+<p><b>看墙与水口</b>　墙的有无和大致转向优先看图。门式、净宽和山坡高程若没有实测依据，逐处注明推拟。两版都在游戏 Y 65 层辨水面，闸孔通水不代表能乘船通过。有关底材、桥下明水和园垣连接的检查表在同目录「三园复墙与山水关」子文件夹。</p>
+<p>此页内嵌对照图和图档局部，可离线打开。若要查看寻路图、总图及全园断面，请保留原目录结构。</p></div></dialog>
+<script id="json" type="application/json">__BOOK__</script>
+<script>
+'use strict';
+const id=k=>document.getElementById(k),data=JSON.parse(id('json').textContent),cards=data.cards,put=(k,t)=>{id(k).textContent=t};
+const el=(k,t)=>{let p=document.createElement(k);if(t!=null)p.textContent=t;return p};
+const pad=n=>String(n).padStart(2,'0'),on=(k,f)=>id(k).onclick=f;
+const button=(title,f)=>{let b=el('button',title);b.onclick=f;return b};
+const marks=(b,flag)=>b.setAttribute('aria-pressed',flag?'true':'false');
+let index=0,group=-1,refN=0,guide='',mode='mix',savedSplit=450,press=null;
+const slider=id('drag'),series=id('strip'),pop=id('source'),large=id('full');
+function focusItem(which){
+ let b=which.querySelector('[aria-pressed=true]');if(!b)return;
+ if(b.offsetLeft<which.scrollLeft||b.offsetLeft+b.offsetWidth>which.scrollLeft+which.clientWidth){
+    let d=b.getBoundingClientRect().left-which.getBoundingClientRect().left;
+    which.scrollLeft=Math.max(which.scrollLeft+d-(which.clientWidth-b.offsetWidth)*.5,0)
+ }
+}
+function slide(n){
+ const v=Math.max(0,Math.min(1000,Math.round(n)));slider.value=v;
+ mode=v===0?'now':v===1000?'old':'mix';if(mode==='mix')savedSplit=v;
+ slider.setAttribute('aria-valuetext','左侧第 55 版 '+(v/10)+'%，右侧第 56 版 '+((1000-v)/10)+'%');
+ for(const k of ['old','mix','now'])marks(id(k),k===mode);
+ id('window').style.setProperty('--split',v/10+'%');id('bar').hidden=mode!=='mix';
+ id('tagL').hidden=v<205;id('tagR').hidden=v>795;
+}
+slider.oninput=()=>slide(+slider.value);
+on('old',()=>slide(1000));on('now',()=>slide(0));on('mix',()=>slide(mode==='mix'?500:savedSplit));
+slider.onpointerdown=e=>{
+ if(e.pointerType==='mouse'&&e.button!==0)return;
+ press=e.pointerId;slider.setPointerCapture(press);
+ steer(e);if(e.pointerType==='mouse'){e.preventDefault();slider.focus({preventScroll:true})}
+};
+function steer(e){let b=slider.getBoundingClientRect();slide((e.clientX-b.left)*1000/b.width)}
+slider.onpointermove=e=>{if(press===e.pointerId)steer(e)};
+slider.onpointerup=e=>{if(press===e.pointerId){steer(e);press=null}};
+slider.onlostpointercapture=slider.onpointercancel=()=>{press=null};
+function refs(key){return data.refs[key]}
+function draw(p){
+ let t=cards[p],img=el('img');img.src=t.images[1];img.alt='';img.loading='lazy';
+ let b=button(null,()=>select(p));b.title=t.title;b.append(img,el('i',pad(p+1)),el('small',t.title));b.dataset.p=p;
+ series.append(b)
+}
+data.titles.forEach((name,i)=>{
+ let b=button(name,()=>select(cards.findIndex(a=>a.ch===i)));b.append(el('em',pad(cards.filter(a=>a.ch===i).length)));id('chapters').append(b)
+});
+function select(n,historyMode=true){
+ index=(n+cards.length)%cards.length;let t=cards[index];
+ if(group!==t.ch){
+   group=t.ch;[...id('chapters').children].forEach((b,i)=>marks(b,i===group));series.replaceChildren();
+   cards.forEach((v,i)=>{if(v.ch===group)draw(i)});
+   series.style.setProperty('--total',series.children.length)
+ }
+ for(let b of series.children)marks(b,+b.dataset.p===index);
+ focusItem(series);focusItem(id('chapters'));
+ for(let [i,k] of ['before','after'].entries()){id(k).src=t.images[i];id(k).alt='第 '+(55+i)+' 版 · '+t.title}
+ put('where',data.titles[t.ch]+'　·　'+pad(index+1));put('current',pad(index+1));put('ftitle',t.title);
+ for(let k of ['title','text','basis'])put(k,t[k]);
+ let v=t.camera;
+ put('aim','眼点　'+v.slice(0,3).join(' / ')+'　　朝向　'+v.slice(3,6).join(' / '));
+ put('angle','视场角 '+v[6]+'°');
+ let list=id('sheets');list.replaceChildren();
+ t.refs.forEach((q,i)=>{let r=refs(q),b=button(null,()=>show(i));let img=el('img');img.src=r.image;img.alt='';let l=el('span');l.append(el('b',r.title),el('small','资料 '+r.src+'　·　文件第 '+r.page+' 页'));b.append(img,l,el('i','↗'));list.append(b)});
+ guide='/function ywalk:go/'+(2*t.line-1);
+ put('way','第 '+t.line+' 线');put('tour',t.route+'　·　'+t.steps+' 步');
+ put('feedback',guide);id('open').href='../导览/三园寻路图.html#g='+t.line+'&r=0';
+ put('station','G'+t.near+' '+t.name+' ↗');id('station').href='../导览/三园漫游.html#geo-'+t.near;
+ put('stand','　'+t.stand.join(' / '));
+ put('geoCmd','/function ymy:geo/g'+String(t.near).padStart(4,'0'));put('goPlace','复制直达指令');
+ document.title=t.title+' · 三园复墙与山水关';
+ if(historyMode){try{history.replaceState(null,'',location.href.split('#')[0]+'#'+t.key)}catch{}}
+}
+function show(i){
+ let a=cards[index].refs;refN=(i+a.length)%a.length;let r=refs(a[refN]);
+ put('stitle',r.title);put('how',r.hint);put('book','资料 '+r.src+'　·　文件第 '+r.page+' 页　·　'+r.file);
+ id('print').src=r.image;id('print').alt=r.title+' · 文件第 '+r.page+' 页';
+ id('paper').classList.remove('wide');id('paper').scrollTo(0,0);put('zoom','放大原图');id('other').hidden=a.length===1;
+ if(!pop.open)pop.showModal();
+}
+function zoom(){
+ let paper=id('paper'),wide=paper.classList.toggle('wide');
+ put('zoom',wide?'适合窗口':'放大原图');
+ paper.scrollTo((paper.scrollWidth-paper.clientWidth)/2,(paper.scrollHeight-paper.clientHeight)/2)
+}
+on('zoom',zoom);on('print',zoom);on('other',()=>show(refN+1));on('shut',()=>pop.close());
+on('prev',()=>select(index-1));on('next',()=>select(index+1));on('earlier',()=>select(index-1));on('later',()=>select(index+1));
+function focusArea(zoomed){
+  const q=id('window').style;
+  q.setProperty('--k',zoomed?2:1);q.setProperty('--px',zoomed?-Number(id('viewX').value)+'%':'0%');q.setProperty('--py',zoomed?-Number(id('viewY').value)+'%':'0%');
+  id('panrow').hidden=!zoomed;put('magnify',zoomed?'显示全幅':'放大两倍')
+}
+on('magnify',()=>focusArea(id('panrow').hidden));for(let k of ['viewX','viewY'])id(k).oninput=()=>focusArea(true);
+on('enlarge',()=>{id('large').append(id('window'));id('viewX').value=id('viewY').value=50;large.showModal();focusArea(innerWidth<760&&innerHeight>540);id('exit').focus({preventScroll:true})});
+on('exit',()=>large.close());large.onclose=()=>{focusArea(false);id('holder').append(id('window'))};
+on('info',()=>id('manual').showModal());on('close',()=>id('manual').close());
+on('copy',async()=>{let cmd=guide;try{await navigator.clipboard.writeText(cmd);if(cmd===guide)put('feedback','已复制 '+cmd)}catch{
+ let r=document.createRange();put('feedback',cmd);r.selectNodeContents(id('feedback'));let s=getSelection();s.removeAllRanges();s.addRange(r);put('copy','按 Ctrl+C 复制');setTimeout(()=>put('copy','复制导览指令'),2500)
+}});
+on('goPlace',async()=>{let r=id('geoCmd'),s=r.textContent;try{await navigator.clipboard.writeText(s);if(s===r.textContent)put('goPlace','已复制直达指令')}catch{let a=document.createRange();a.selectNodeContents(r);const b=getSelection();b.removeAllRanges();b.addRange(a);put('goPlace','按 Ctrl+C 复制')}});
+document.addEventListener('keydown',e=>{
+ if(e.defaultPrevented||e.ctrlKey||e.metaKey||e.altKey||e.target===slider||id('manual').open)return;
+ if(!['ArrowLeft','ArrowRight'].includes(e.key))return;
+ e.preventDefault();let k=e.key==='ArrowLeft'?-1:1;
+ if(pop.open)show(refN+k);else select(index+k)
+});
+function byKey(){let i=cards.findIndex(t=>t.key===location.hash.slice(1));select(i<0?0:i,false)}
+addEventListener('hashchange',byKey);byKey();slide(450);
+</script></body></html>

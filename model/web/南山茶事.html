@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>南山茶事 · 泽兰堂器物图录</title>
+<style>
+:root{--paper:#f7f4e9;--ink:#28221e;--line:#d9cfb9;--faded:#746652;--red:#883a25;--green:#244f47;--song:"Noto Serif SC","Songti SC","SimSun",serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font:15px/1.68 system-ui,"Microsoft YaHei",sans-serif;color:var(--ink)}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:5px}button{font:inherit;color:var(--ink);border:1px solid var(--line);padding:.42em .88em;border-radius:3px;background:#fff9;cursor:pointer}
+button:hover{border-color:var(--green);color:var(--green);background:#f3eee4}
+button:focus-visible,canvas:focus-visible,a:focus-visible{outline:3px solid #b78a44;outline-offset:3px}
+[aria-pressed=true],[aria-pressed=true]:hover{color:#fff;background:var(--green);border-color:var(--green)}
+.wrap{max-width:1540px;margin:auto;padding:0 clamp(18px,4vw,70px)}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;letter-spacing:.15em;font:600 17px var(--song)}
+.seal{font:600 18px/1 var(--song);color:var(--red);border:2px solid;padding:6px 5px;margin-right:12px;background:#fcf7ed}
+nav{display:flex;gap:24px;font-size:14px}nav a{text-decoration:none}
+h1,h2,h3{font-family:var(--song);font-weight:600;margin:0;line-height:1.45}
+h1{font-size:clamp(32px,3.7vw,56px);letter-spacing:.13em}h2{font-size:26px;letter-spacing:.09em}h3{font-size:21px}
+p{margin:.6em 0}.feature{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(320px,1fr);gap:clamp(23px,3vw,55px);padding-block:28px 36px}
+figure{margin:0}.sub{font-size:13px;color:var(--faded);letter-spacing:.05em}
+.viewer{display:flex;flex-direction:column;position:relative;min-width:0;isolation:isolate;background:radial-gradient(ellipse at 50% 40%,#fffdf5,#eee6d2);box-shadow:inset 0 0 0 1px var(--line)}
+.viewer:before{content:'';position:absolute;inset:7px;z-index:-1;border:1px solid #c2ae833c}
+.top,.tools{display:flex;align-items:center;flex-wrap:wrap;gap:5px;padding:15px 18px}.top{justify-content:space-between}.tools{justify-content:center}
+.top span{color:#79583a;font-family:var(--song);font-weight:bold;letter-spacing:.08em}
+.viewer button{background:#fdfaf2bd;font-size:14px;padding:.3em .77em}
+.viewer button[aria-pressed=true]{background:var(--green)}.stage{position:relative;flex:auto;min-height:390px;height:clamp(390px,50vh,640px)}
+canvas{width:100%;height:100%;position:absolute;inset:0;cursor:grab;touch-action:none}canvas.grabbing{cursor:grabbing}
+figcaption{padding:0 18px 15px;text-align:center;font-size:13px;color:#685944}
+aside{padding-top:6px}.kicker{font-size:13px;letter-spacing:.18em;color:var(--red);font-weight:600}.lead{color:#584c3e;margin: .8em 0 1.2em}.parts{display:grid;gap:6px;grid-template-columns:1fr 1fr}
+.parts button{text-align:left;display:flex;align-items:center;gap:8px;padding:8px;font-size:14px}.parts small{font-family:Georgia,serif;letter-spacing:.04em;opacity:.7}.parts button:last-child{grid-column:1/-1}
+.info{min-height:155px;border-block:1px solid var(--line);margin:20px 0 16px;padding:15px 0}
+#description{font-size:14px}.cmd{display:flex;gap:6px;border:1px solid var(--line);background:#fff9;align-items:center;justify-content:space-between;padding:6px 8px}
+code{font:14px/1.5 Consolas,monospace;color:var(--green);user-select:all;word-break:break-word}
+.cmd button{background:var(--green);border-color:var(--green);color:white;padding:4px 9px;white-space:nowrap}
+.notes{border-top:1px solid var(--line);padding:27px 0 30px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px}.notes img{width:100%;height:auto;display:block;aspect-ratio:1.6;object-fit:cover;margin-bottom:17px}
+.notes p{color:#564935;font-size:14px}.notes a{white-space:nowrap;display:inline-block}footer{padding:18px 0 32px;border-top:1px solid var(--line);color:var(--faded);font-size:13px}
+@media(max-width:950px){.feature{grid-template-columns:1fr;gap:20px}.stage{height:min(70vw,540px);min-height:250px}.notes{grid-template-columns:1fr 1fr}.info{min-height:0}.lead{max-width:60em}.parts{grid-template-columns:repeat(3,1fr)}.parts button:last-child{grid-column:auto}}
+@media(max-width:640px){.feature{padding-top:16px}.notes{grid-template-columns:1fr}.top,.tools{padding:10px 12px}.top{gap:6px}.top span{font-size:13px}.parts{grid-template-columns:1fr 1fr}.parts button:last-child{grid-column:1/-1}.viewer button{font-size:13px;padding:.35em .65em}nav{gap:14px}.cmd code{font-size:13px}h1{font-size:36px}figcaption{font-size:12px}.stage{min-height:232px}}
+</style></head>
+<body><div class="wrap">
+<header><div class="brand"><span class="seal">泽兰</span>长春园 · 堂中陈设</div>
+<nav><a href="三园漫游.html">三园漫游</a><a href="三园步行.html#61">南桥入山</a><a href="资料回查.html">资料回查</a></nav></header>
+<main>
+<div class="feature">
+<figure class="viewer">
+<div class="top"><span id="cap">西次间 · 全案</span><div><button data-mode="-1" aria-pressed="true">整套</button> <button data-mode="-2" aria-pressed="false">简陈</button></div></div>
+<div class="stage"><canvas id="case" role="img" aria-label="可转动的茶器模型，用方向键转动，回车恢复全案" tabindex="0"></canvas></div>
+<div class="tools"><button data-view="left" aria-label="向左转动">↶</button><button data-view="front">正面</button><button data-view="top">俯看</button><button data-view="home">复位</button><button data-view="right" aria-label="向右转动">↷</button></div>
+<figcaption>拖动或按方向键转动，点选器物单看。滚轮缩放，双击回到全案。</figcaption>
+<noscript><a href="茶案.png"><img style="max-width:100%" src="茶案.png" alt="木案与茶炉静态全图"></a></noscript>
+</figure>
+<aside><div class="kicker">长春园北岸　·　第七十一景</div><h1>南山茶事</h1>
+<p class="lead">泽兰堂以楠木本色为主。西次间靠窗设案，案上摆一对竹炉，身后茶橱分两层。点选一件，看它如何由游戏方块拼合。</p>
+<div id="parts" class="parts" aria-label="九组器物"></div>
+<div class="info" aria-live="polite"><h3 id="part"></h3><div id="count" class="sub"></div><p id="description"></p></div>
+<div class="cmd"><code id="command">/function ymytea:visit</code><button id="copy">复制入堂指令</button></div>
+<p class="sub">进屋停稳，待原有花盆出现，再点「摆案」。同一世界的游客共看一案，离开前可点「收案」。</p>
+</aside></div>
+<section class="notes">
+<article><img src="地物/1236.webp" alt="茶架及摆案前的西次间"><h3>陈设与照片</h3><p>《圆明园的故事》记堂中有竹炉、紫檀木茶具等。次页照片所示清代茶具用作同类器物参照。具体位置、组合、色泽、桌案及尺寸由本次拟定。图中为未摆案时的西次间。</p>
+<a href="__PDF__#page=186">原书第 186 页</a>　<a href="__PDF__#page=187">茶具照片</a></article>
+<article><img src="地物/1235.webp" alt="翠交轩东壁的雁来红画"><h3>东壁的《老少年》</h3><p>书中还记载翠交轩东壁悬有徐扬画作。这里以老少年又名雁来红的植物为题意新绘，分六张地图装挂。未临摹原画、款识和印章。</p>
+<a href="翠交轩东壁老少年.png">查看原版地图拼图</a><p><code>/function ymytea:art</code></p></article>
+<article><img src="图册/552.webp" alt="自翠交轩向北远望爱山楼"><h3>山楼之间</h3><p>从轩南廊向北看，内额下可望见爱山楼。楼与轩的中心相距 78 格，约 39 米。沿山路下行可回到泽兰堂，也能向南走到熙春洞和石桥。</p><a href="三园步行.html#69">沿北坡登轩</a>　<a href="三园步行.html#81">从两桥穿山</a></article>
+</section></main>
+<footer>模型来自存档同一份方块展示数据。网页用简化材质色和投影重绘，游戏实际光照会有差别。　<a href="茶案.png">查看静态全图</a>　<a href="../校核资料/泽兰堂校勘.md">读校勘说明</a></footer>
+</div>
+<script>
+__ENGINE__
+const D=__SCENE__;
+const render=teaTurntable(D), $=s=>document.querySelector(s), c=$('#case'), ctx=c.getContext('2d');
+let yaw=-19,tilt=24,zoom=1,mode=-1,shot,dirty=0,drag;
+function draw(){
+ dirty=0;
+ const q=drag?.moved,rect=c.getBoundingClientRect(),ratio=q?Math.min(1,650/rect.width):Math.min(2,1650/rect.width);
+ const W=Math.max(1,Math.round(rect.width*ratio)), H=Math.max(1,Math.round(rect.height*ratio));
+ shot=render({W,H,yaw,tilt,mode,zoom,quick:q});
+ c.width=W;c.height=H;
+ ctx.putImageData(new ImageData(shot.rgba,W,H),0,0)
+}
+function invalidate(){if(!dirty)dirty=requestAnimationFrame(draw)}
+function reset(){yaw=-19;tilt=24;zoom=1;invalidate()}
+function focusItem(id){
+ mode=id;reset();
+ const title=id<0?id===-1?'全案':'简陈':D.groups[id];
+ $('#part').textContent=title;
+ $('#cap').textContent='西次间 · '+title;
+ $('#description').textContent=id>=0?D.description[id]:id===-1?'由近而远看花口浅托、双联罐和竹炉。茶橱右上放一只暖色圆身器，下层可见深色盖碗。转到侧面看炉口和案腿的收分。':'在游戏中选择「简陈」，保留木案、小竹炉与花口托盏。无需下载模组或材质包。';
+ const count=id>=0?D.counts[id]:id===-1?D.pieces.length:D.counts[0]+D.counts[3]+D.counts[6];
+ $('#count').textContent=count+' 个方块展示部件';
+ document.querySelectorAll('[data-mode]').forEach(el=>el.setAttribute('aria-pressed',+el.dataset.mode===id?'true':'false'))
+}
+D.groups.forEach((s,j)=>{let b=document.createElement('button');b.dataset.mode=j;let n=document.createElement('small');n.textContent=String(j+1).padStart(2,'0');b.append(n,s);$('#parts').append(b)});
+for(let b of document.querySelectorAll('[data-mode]'))b.addEventListener('click',()=>focusItem(+b.dataset.mode));
+function adjust(a,b){yaw=(yaw+a)%360;tilt=Math.max(-8,Math.min(89,tilt+b));invalidate()}
+for(let b of document.querySelectorAll('[data-view]'))b.addEventListener('click',()=>{
+ let k=b.dataset.view;
+ if(k==='home')return reset();if(k==='left'||k==='right')return adjust(k==='left'?-22:22,0);
+ yaw=0;zoom=1;tilt=k==='top'?84:5;invalidate();
+});
+c.addEventListener('pointerdown',e=>{if(drag)return;c.setPointerCapture(e.pointerId);drag={id:e.pointerId,x:e.clientX,y:e.clientY,moved:false};c.classList.add('grabbing')});
+c.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+ if(!drag.moved&&Math.hypot(dx,dy)<3)return;
+ drag.moved=true;drag.x=e.clientX;drag.y=e.clientY;adjust(-dx*.5,dy*.38)
+});
+function lift(e,pick=false){
+ if(!drag||e.pointerId!==drag.id)return;
+ if(pick&&!drag.moved&&shot){
+    let r=c.getBoundingClientRect(),i=Math.floor((e.clientX-r.left)*shot.W/r.width),j=Math.floor((e.clientY-r.top)*shot.H/r.height),g=shot.hit[i+j*shot.W];
+    if(g>=0)focusItem(mode===g?-1:g)
+ }
+ drag=null;c.classList.remove('grabbing');invalidate()
+}
+c.addEventListener('pointerup',e=>lift(e,true));c.addEventListener('pointercancel',lift);c.addEventListener('lostpointercapture',lift);
+c.addEventListener('dblclick',()=>focusItem(-1));
+c.addEventListener('keydown',e=>{let a={ArrowLeft:[-12,0],ArrowRight:[12,0],ArrowUp:[0,7],ArrowDown:[0,-7]}[e.key];
+ if(a){e.preventDefault();adjust(...a)}else if(e.key==='Enter')focusItem(-1)});
+c.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.min(2.5,Math.max(.6,zoom*Math.exp(-e.deltaY*.001)));invalidate()},{passive:false});
+$('#copy').onclick=async()=>{let b=$('#copy');try{await navigator.clipboard.writeText($('#command').textContent);b.textContent='已复制'}catch{
+ let rng=document.createRange();rng.selectNodeContents($('#command'));const s=getSelection();s.removeAllRanges();s.addRange(rng);b.textContent='已选中'
+}setTimeout(()=>b.textContent='复制入堂指令',1700)};
+focusItem(-1);window.addEventListener('resize',invalidate);if(window.ResizeObserver)new ResizeObserver(invalidate).observe(c.parentElement);
+</script></body></html>

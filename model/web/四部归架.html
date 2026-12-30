@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>霞蔚楼 · 四部归架</title>
+<style>
+:root{--ink:#283f38;--paper:#f6f2e6;--red:#953721;--muted:#585e52;--rule:#c9c1ab;--light:#fdfbf4;--green:#295749}
+*{box-sizing:border-box}body{background:var(--paper);margin:0;color:var(--ink);font:15px/1.6 "Microsoft YaHei",system-ui,sans-serif}header,main,footer{max-width:1400px;width:94%;margin:auto}header,nav,.row,.inline{display:flex;align-items:center;justify-content:space-between;gap:12px}header,footer{padding:16px 0;font-size:14px;letter-spacing:.06em}header{border-bottom:1px solid var(--rule)}a{color:var(--green);text-underline-offset:4px}nav{gap:25px}h1,h2,h3,p{margin:0}h1,h2,h3,summary{font-family:STKaiti,KaiTi,"Songti SC",SimSun,serif;font-weight:500}h1{font-size:clamp(32px,3.4vw,51px);line-height:1.18;letter-spacing:.11em}h2{font-size:27px;line-height:1.3}h3{font-size:22px}button,select,input{font:inherit;color:inherit}button,select{cursor:pointer;background:transparent;border:1px solid var(--rule);padding:6px 11px;border-radius:3px}button:hover,select:hover{border-color:var(--green);background:#ebe7d8}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #bd5a2c;outline-offset:2px}button[aria-pressed=true],.solid{background:var(--green);color:white;border-color:var(--green)}.solid:hover{background:#183d34}button:disabled{cursor:default;opacity:.35}.hero{margin:24px 0 20px;display:flex;align-items:flex-end;gap:25px}.hero .stamp{writing-mode:vertical-rl;letter-spacing:.16em;font:20px/1.3 KaiTi,serif;color:var(--red);border:1px solid var(--red);outline:1px solid var(--red);outline-offset:3px;padding:4px 1px}.hero p{color:var(--muted);max-width:620px;font-size:14px;margin-left:auto}.grid{display:grid;grid-template-columns:clamp(215px,20vw,286px) minmax(264px,.79fr) minmax(370px,1.35fr);gap:clamp(18px,2.5vw,40px);align-items:start}.count{color:var(--red);font-variant-numeric:tabular-nums}.quiet,figcaption,footer,.sub{color:var(--muted);font-size:13px}.section{margin:0 0 12px;min-height:44px;border-top:2px solid var(--ink);padding-top:9px}.section b{letter-spacing:.11em}.section button{padding:3px 11px}.racklist{display:grid;gap:17px;margin-bottom:22px}.dept{border:0;padding:0}.dept:hover{background:transparent;color:var(--red)}.dept b{font-family:KaiTi,serif;font-size:24px;font-weight:500;margin-right:8px}.racklist .racks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.racks button{padding:5px 0;min-height:36px;background:#fbf9f1;position:relative}.racks button.upper{border-bottom:3px solid #558778}.racks button[aria-pressed=true]{background:var(--red);border-color:var(--red)}.racks button:hover{outline:1px solid var(--green)}.sub{border-top:1px solid var(--rule);padding-top:14px}.sub p+p{margin-top:8px}.sub b{color:var(--red)}.room{position:relative;margin:0 auto;background:#e8e1d1;aspect-ratio:44/76;max-width:355px;overflow:hidden;isolation:isolate}#plan{width:172.72727%;height:100%;position:absolute;top:0;left:-45.45455%}#track,#pins{position:absolute;inset:0;width:100%;height:100%;display:block}#track{pointer-events:none;z-index:2}#pins{z-index:3}#pins button{position:absolute;width:8.4%;height:4.85%;transform:translate(-50%,-50%);border-radius:50%;border:1px solid #543e30;color:#3e3121;background:#fff2c9;padding:0;display:grid;place-items:center;line-height:1;font:600 12px/1 system-ui}#pins button[aria-pressed=true]{background:var(--red);color:white;border:2px solid #fff;box-shadow:0 0 0 2px var(--red);z-index:1}#pins button:hover{outline:3px solid var(--green);z-index:4}.compass{position:absolute;top:1.7%;left:4%;font-weight:600;background:#fff9e6ee;padding:1px 6px;border:1px solid #806d57;border-radius:2px;z-index:3}figure{margin:0}figcaption,.caption{margin-top:8px;min-height:24px}.scene{position:relative;background:#231b16;aspect-ratio:1;overflow:hidden}#preview{width:100%;height:100%;position:absolute;inset:0;object-fit:contain}.flat{width:60%;margin:auto;height:100%;position:relative;display:none}.flat img{height:100%;width:100%;display:block}.flat.show{display:block}#tiles{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(5,1fr)}#tiles button{font-size:13px;border:1px solid #efd49f99;border-radius:0;color:white;text-shadow:0 1px 4px #000;background:transparent;padding:0}#tiles button span{background:#191410d9;padding:5px;border-radius:3px}#tiles button:hover,#tiles button[aria-pressed=true]{background:#d7bd792a;outline:2px solid #f5ce70;outline-offset:-2px}.caption{font-size:13px;line-height:1.6;min-height:2.8em}.meta{display:flex;flex-wrap:wrap;align-items:center;gap:5px 15px;font-variant-numeric:tabular-nums;margin:9px 0;color:var(--red);font-size:14px}.bar{display:flex;gap:5px;align-items:stretch}.bar input{min-width:0;flex:1;border:1px solid var(--rule);background:var(--light);padding:8px;font-size:14px;font-family:Consolas,monospace}#tip{display:block;min-height:24px;font-size:13px;margin:4px 0;color:var(--green)}.controls{gap:5px}.controls select{padding:4px}summary{font-size:23px;cursor:pointer}footer{letter-spacing:0}details{margin:16px 0;padding:14px 0;border-block:1px solid var(--rule)}.reading{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;font-size:14px;line-height:1.9;padding:14px 0}.reading b{display:block;color:var(--red)}.note{padding:10px 0}.note span{color:var(--red)}
+@media(max-width:1040px){.grid{grid-template-columns:minmax(230px,.75fr) minmax(320px,1.25fr)}.index{grid-column:1/-1}.racklist{grid-template-columns:repeat(4,1fr);margin-bottom:5px}.sub,.index .section{display:none}.hero{gap:16px;align-items:center}.hero p{max-width:52%}.reading{display:block}.reading p{margin-bottom:12px}}
+@media(max-width:690px){.grid{display:flex;flex-direction:column;gap:15px}.index,.plans,.detail{width:100%}.plans{order:3}.racklist{grid-template-columns:1fr 1fr;gap:10px}.hero{flex-wrap:wrap}.hero p{max-width:none}nav{gap:10px}header{letter-spacing:0;font-size:13px}.room{max-width:330px}.detail .section{align-items:center}.section h2{font-size:21px}.section button{padding:3px 6px}.bar input{font-size:12px}}
+</style>
+</head>
+<body>
+<header><b>长春园　含经堂东路</b><nav><a href="三园漫游.html">三园漫游</a><a href="三园步行.html">步行</a><a href="资料回查.html">查原件</a></nav></header>
+<main>
+<div class="hero"><span class="stamp">藏書</span><h1>霞蔚楼 · 四部归架</h1><p>楼内藏《四库全书荟要》有记载。此处借宫中另本的分架与函数试排，楼层、位置和装潢为推拟。选择一架，核对锁定地图与楼内视角。</p></div>
+<div class="grid">
+<section class="index">
+<div class="row section"><b>分部寻书</b><span class="count">32 架　2,000 函</span></div>
+<div class="racklist" id="depts"></div>
+<div class="sub"><p>青色下沿标出上层。数字是各部架次，图中圆签是全楼通号。</p><p><b>观书路线</b>　从下层北折间出发，经南梯登楼，回到上层北折间。</p><p><code>/function ywalk:go/191</code></p><p>看西楼供塔可走 <code>/function ywalk:go/193</code>。</p></div>
+</section>
+<section class="plans">
+<div class="row section"><b>楼内步测</b><div class="inline controls"><button id="lower">下层</button><button id="upper">上层</button></div></div>
+<div class="room"><img id="plan" alt="所选楼层的水平剖面"><svg id="track" viewBox="0 0 44 76" aria-hidden="true"></svg><div id="pins"></div><div class="compass">↑ 北</div></div>
+<div class="caption" id="directions"></div>
+</section>
+<section class="detail">
+<div class="row section"><h2 id="title"></h2><div class="inline controls"><button id="prev" aria-label="上一架">‹</button><select id="mode" aria-label="查看方式"><option>架前近景</option><option>拼回架面</option><option>逐格读图</option></select><button id="next" aria-label="下一架">›</button></div></div>
+<figure>
+<div class="scene"><img id="preview" alt=""><div class="flat" id="flat"><img id="full" alt=""><div id="tiles"></div></div></div>
+<figcaption class="row"><span id="desc"></span><a id="original" href="#" target="_blank" rel="noopener">看原图 ↗</a></figcaption>
+</figure>
+<div class="meta" id="meta"></div>
+<div class="bar"><input id="command" readonly spellcheck="false" aria-label="架前传送指令"><button id="copy" class="solid">复制指令</button></div><output id="tip" aria-live="polite"></output>
+</section>
+</div>
+<details open><summary>位置、数量与证据</summary><div class="reading">
+<p><b>原址与朝向</b>资料 3 文件页 35、38、40 和资料 5 文件页 59 至 60 用于校正凹楼的轴距和正面。楼身面西。水平图切到脚面上四格，圆签落在书架背板。步测线由下层小厅东侧起，白心点是看架脚位，短线指向架面。</p>
+<p><b>分部试排</b><a href="https://www.dpm.org.cn/ancient/archive/153326.html" target="_blank" rel="noopener">故宫博物院藏分架图</a>据以取四层、每层四摞和各部架数。<a href="https://zh.wikisource.org/zh-hans/國朝宮史續編/卷63" target="_blank" rel="noopener">《国朝宫史续编》卷六十三</a>所记为宫中另本。本页借四部函数作算例，末架仅底层置十六函。史料未证明园内照此分层或留空。</p>
+<p><b>函面与题签</b><a href="https://tcmb.culture.tw/zh-tw/detail?id=20170526000005&amp;indexCode=BOCH_CountryCulture_61" target="_blank" rel="noopener">藏品指定公告</a>所记木函约宽 34.4 厘米、高 13 厘米。图中一函占 88 × 33 像素，题签不填书名。架顶金字从右向左读。架前近景由存档对应格网离线绘制。</p>
+</div></details>
+</main>
+<footer>圆明园三园　·　Java 1.20.1　　坐标按方块中心给出。请在允许命令的配套存档使用。平面图与近景可离线查看，外部文献链接需要联网。</footer>
+<script>
+const LIB=@@DATA@@
+
+const $=id=>document.getElementById(id)
+let selected=-1,level=70,buttons=[],pins=[],tile=-1
+function button(name,action,label){
+ const b=document.createElement('button')
+ b.textContent=name;b.onclick=action;b.type='button';b.title=label||name
+ b.setAttribute('aria-label',b.title);return b
+}
+const pressed=(b,v)=>b.setAttribute('aria-pressed',String(v))
+const short=(i)=>String(i+1).padStart(2,'0')
+for(const dept of '經史子集'){
+ const rows=LIB.filter(t=>t.dept===dept),box=document.createElement('div')
+ const top=document.createElement('div');top.className='row'
+ const pick=button(dept,()=>choose(rows[0].no-1),'前往'+dept+'部第一架')
+ pick.className='dept';pick.innerHTML='<b>'+dept+'</b>'+rows.length+' 架'
+ const num=document.createElement('span'); num.className='quiet';num.textContent=rows.reduce((t,r)=>t+r.boxes,0)+' 函'
+ top.append(pick,num)
+ const rack=document.createElement('div');rack.className='racks'
+ for(const r of rows){
+  const b=button(String(r.serial),()=>choose(r.no-1),r.name+' · '+(r.back[1]===70?'下层':'上层'))
+  if(r.back[1]===78)b.className='upper'
+  buttons.push(b);rack.append(b)
+ }
+ box.append(top,rack);$('depts').append(box)
+}
+function focusTile(i){
+ tile=i
+ const r=LIB[selected],row=Math.floor(i/3),col=i%3
+ const [x,y,z]=r.back,m=r.front
+ const u=m==='west'?x-1:x+(col-1)*(m==='south'?1:-1)
+ const v=m==='west'?z+col-1:z+(m==='south'?1:-1)
+ Array.from($('tiles').children).forEach((el,j)=>pressed(el,i===j))
+ $('desc').textContent='图 '+(r.first+i)+'　行 '+(row+1)+' 列 '+(col+1)+'　挂点 '+u+' / '+(y+4-row)+' / '+v
+}
+function view(){
+ const r=LIB[selected],mode=$('mode').selectedIndex
+ $('full').src='书楼/'+r.file;$('preview').src='书楼/近看'+short(selected)+'.webp'
+ $('preview').hidden=mode!==0;$('preview').alt=r.name+'架前近景';$('full').alt=r.name+'拼图'
+ $('flat').className=mode===0?'flat':'flat show'
+ $('tiles').replaceChildren();$('tiles').style.display=mode===2?'grid':'none'
+ $('original').href=mode===0?'书楼/近看'+short(selected)+'.webp':'书楼/'+r.file
+ if(mode===2){
+  for(let i=0;i<15;i++){
+   const b=button(String(r.first+i),()=>focusTile(i),'地图 '+(r.first+i))
+   b.innerHTML='<span>'+(r.first+i)+'</span>';$('tiles').append(b)
+  }
+  focusTile(0)
+ }else {
+  tile=-1
+  $('desc').textContent=mode===0?'架前视角 · 垂直视场 70°':'从右向左读架额 · 地图 '+r.first+' 至 '+(r.first+14)
+ }
+}
+function project(p){return [p[0]+.5-4280,p[2]+.5-1494]}
+function plan(y){
+ level=y
+ pressed($('lower'),y===70);pressed($('upper'),y===78)
+ $('plan').src='书楼/平面'+y+'.webp';$('pins').replaceChildren();pins=[]
+ for(const r of LIB){
+  if(r.back[1]!==y)continue
+  const [x,z]=project(r.back)
+  const pin=button(short(r.no-1),()=>choose(r.no-1),r.name)
+  pressed(pin,r.no===selected+1)
+  pin.style.left=(x*100/44)+'%';pin.style.top=(z*100/76)+'%'
+  $('pins').append(pin);pins.push(pin)
+ }
+ const r=LIB[selected],line=r.path.filter(p=>level===70?p[1]<=74:p[1]>=74)
+ let html=''
+ if(line.length>1){
+  const pts=line.map(p=>project(p).join(',')).join(' ')
+  html='<polyline points="'+pts+'" fill="none" stroke="#1a2a24" stroke-width=".76" stroke-linecap="round" stroke-linejoin="round"/><polyline points="'+pts+'" fill="none" stroke="#89e1d1" stroke-width=".4" stroke-linecap="round" stroke-linejoin="round"/>'
+ }
+ const [px,pz]=project(r.pose),[ax,az]=project(r.back)
+ if(y===r.back[1]){
+   html+='<line x1="'+px+'" y1="'+pz+'" x2="'+ax+'" y2="'+az+'" stroke="#ffd567" stroke-width=".4"/><circle fill="#fff9de" stroke="#8a3022" stroke-width=".39" r="1.1" cx="'+px+'" cy="'+pz+'"/>'
+ }
+ $('track').innerHTML=html
+ $('directions').textContent=(y===70?'下层':'上层')+' · 脚面 Y'+y+'　'+(r.back[1]===78?(y===70?'青线向南，回折上梯。切换到上层续看。':'从南端折梯接上层。切换到下层可看前段。'):(y===78?'所选书架在下层，点圆签可换架。':'青线从楼身明间到架前。点圆签可换架。'))
+}
+function choose(i){
+ if(i<0||i>=LIB.length)return
+ selected=i
+ const r=LIB[i]
+ buttons.forEach((b,j)=>pressed(b,i===j));$('prev').disabled=i===0;$('next').disabled=i===LIB.length-1
+ $('title').textContent=r.name
+ $('meta').textContent='通号 '+short(i)+'　'+(r.back[1]===70?'下层':'上层')+'　'+({west:'面西',north:'面北',south:'面南'})[r.front]+'　'+r.boxes+' 函　厅心起步 '+r.steps+' 格'
+ const [x,y,z,yaw,pitch]=r.pose
+ $('command').value='/tp @s '+[x+.5,y,z+.5,yaw,pitch].join(' ')
+ $('tip').textContent=r.boxes<64?'集部第十架的空层是本次试排的留白。':'用左右方向键换架，或展开「逐格读图」查图号。'
+ view();plan(r.back[1])
+}
+$('mode').onchange=view
+$('prev').onclick=()=>choose(selected-1);$('next').onclick=()=>choose(selected+1)
+$('lower').onclick=()=>plan(70);$('upper').onclick=()=>plan(78)
+$('command').onclick=()=>$('command').select()
+$('copy').onclick=async()=>{
+ const s=$('command');s.focus();s.select()
+ try{await navigator.clipboard.writeText(s.value);$('tip').textContent='已复制。进入配套存档，打开聊天栏后粘贴。'}
+ catch{let ok=false;try{ok=document.execCommand('copy')}catch{}$('tip').textContent=ok?'已复制到剪贴板。':'指令已选中，按 Ctrl+C 复制。'}
+}
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName))return
+ if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();choose(selected+(e.key==='ArrowLeft'?-1:1))}
+})
+choose(0)
+</script>
+</body>
+</html>

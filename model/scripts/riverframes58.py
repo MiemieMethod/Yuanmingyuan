@@ -1,0 +1,44 @@
+"""同帧读两版发行 ZIP。按方块视图比较地基、水面和铺装。"""
+import os,sys
+from pathlib import Path
+import json,hashlib
+from PIL import Image
+root=Path(__file__).resolve().parents[1]
+tmp=root/'tmp'
+os.environ['YMY_ENTITIES']='0'
+from view import render
+import compose
+from functools import lru_cache
+import view
+compose.load_region=lru_cache(6)(compose.load_region)
+def read(p):return json.loads(p.read_bytes())
+def digest(b):return hashlib.sha256(b).hexdigest()
+v=int(sys.argv[1]);key=v-10
+cams=read(root/f'data/relief60/river-cameras{key}.json')
+sub=tmp/f'audit{v}/随墙角门与苏堤桥廊'
+out=sub/'帧'
+out.mkdir(exist_ok=True,parents=True)
+side=int(sys.argv[2])
+assert v==68 and len(cams)==96
+assert side in (v-1,v)
+src=tmp/f'audit{side}/步行网络'
+base=src/'存档复读'
+meta=read(src/'Java复读.json')
+assert meta['different']==0 and meta['tag']==f'Yuanmingyuan_1860_v{side-10}' and meta['regions']==len(meta['rows'])==88
+for row in meta['rows']:
+    compose.check()
+    assert digest((base/('{}-{}.deflate'.format(row['x'],row['z']))).read_bytes())==row['sha']
+previous=sub/f'机位{side-10}.json'
+old=read(previous) if previous.exists() else {}
+result={}
+for k,camera in cams.items():
+    compose.check()
+    path=out/f'{k}-{side}.webp'
+    reach=760 if (camera[1]>125 or k in ('arch','g1593','g1603','g1617','g1618','g1639','g1661','ridge','yard')) else 340
+    if (not path.exists() or 'renew' in sys.argv or (k in old and (old[k]['camera']!=camera or old[k].get('reach')!=reach or old[k]['zip']!=meta['zip'] or old[k]['sha256']!=digest(path.read_bytes())))):
+        render(path,camera[:3],camera[3:6],1600,900,ss=2,fov=camera[6],radius=reach,threads=6,folder=base)
+    with Image.open(path)as img:assert img.size==(1600,900);img.load()
+    result[k]=dict(camera=camera,reach=reach,zip=meta['zip'],sha256=digest(path.read_bytes()),bytes=path.stat().st_size)
+    print(side,k,path.stat().st_size,flush=True)
+(sub/f'机位{side-10}.json').write_text(json.dumps(result,indent=1,ensure_ascii=False),'utf8')
+print('PASS ZIP comparison',key,len(result),meta['chunks'],meta['zip'])

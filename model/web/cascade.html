@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>七级水帘 · 圆明三园</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23133238' d='M0 0h32v32H0z'/%3E%3Cpath fill='none' stroke='%23efc696' stroke-width='2' d='M3 27h26M6 22h20M9 17h14M12 12h8M16 4l3 4h-6Z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="水帘/水帘.css">
+</head>
+<body>
+<header>
+ <a href="三园漫游.html" class="sign" aria-label="回到三园漫游"><svg viewBox="0 0 50 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">
+ <path d="M3 43H47M7 39V20H3L8 15L13 20H9V39M43 39V20H47L42 15L37 20H41V39M13 33V25C13 12 37 12 37 25V33M12 39H38M15 35H35M17 31H33M19 27H31M21 23H29M23 19H27M25 15Q5 8 16 6Q20 3 22 8Q25 -3 28 8Q32 3 34 6Q45 8 25 15Z"/></svg>
+ <span>圆明三园<small>长春园 · 西洋楼</small></span></a>
+ <nav aria-label="七级水帘图册"><a href="#shape">观石龛</a><a href="#levels">数七级</a><a href="#compare">叠铜版</a><a href="#papers">查图证</a><a href="#walk">看实景</a></nav>
+ <div class="friends"><a href="大水法.html">鹿犬池 ↗</a><a href="双塔.html">双塔 ↗</a></div>
+</header>
+<main>
+<section id="viewer">
+ <div class="stage" id="stage">
+  <div class="border"></div>
+  <div id="caption"><span id="seal">西洋楼 · 第十五图</span><h1 id="mainTitle">七级水帘</h1></div>
+  <canvas id="model" tabindex="0" aria-label="旋转水帘模型，方向键转动，加减号缩放，Home 复位"></canvas>
+  <img id="still" hidden alt="存档回读模型" src="水帘/细部/whole.webp">
+  <div class="tools vertical" id="modelTools">
+   <button id="zoomUp" title="放大" aria-label="放大">＋</button><button id="zoomDown" title="缩小" aria-label="缩小">−</button>
+   <button id="spin" title="自动旋转" aria-pressed="false">环看</button><button id="reset">复位</button>
+  </div>
+  <div class="legend"><span id="engine">存档回读</span><span id="counts"></span></div>
+  <div id="poses" class="dock"></div>
+  <div id="tierDock" class="dock" hidden></div>
+ </div>
+ <aside>
+   <div id="shapeText">
+    <div class="label" id="kicker">大水法 · 石龛</div><h2 id="part"></h2>
+    <p id="partNote" class="prose"></p>
+    <button id="openPhoto" class="figure"><img id="mini" alt="选中细节的光影图"><span id="miniLabel"></span></button>
+   </div>
+   <div id="levelText" hidden>
+    <div class="label" id="tierStatus"></div><h2 id="tierName"></h2>
+    <div id="sectionPlot" aria-label="七层盘心标高，选择任一盘沿查看"></div>
+    <dl id="values"></dl><p id="levelNote"></p>
+    <div class="lineRow"><button id="isolate" aria-pressed="false">仅看选中一级</button><button id="allTiers">看全剖面</button></div>
+   </div>
+   <div class="division">
+    <h3>试水</h3><div class="options" id="waterModes"></div>
+    <div class="lineRow"><button id="flow" aria-pressed="false">水光演示</button><button id="highlight" aria-pressed="false">标出构件</button><button id="twilight" aria-pressed="false">入夜</button></div>
+    <label for="sun" class="slide"><span>日照方向</span><input type="range" id="sun" step="1" min="-180" max="180" value="-42"></label>
+   </div>
+   <div class="lineRow jump"><button id="toSight">到池边看 ↗</button><button id="toBook">对应原图 ↗</button></div>
+   <p class="fine" id="how">拖动转向，滚轮或双指缩放。按住 Shift 拖动可平移。平面尺度以柱距定，进深、色泽与水股为推拟。</p>
+ </aside>
+</section>
+<section id="compare" hidden>
+ <div class="pictureBoard">
+  <div class="split" id="split">
+   <img id="under" src="水帘/细部/align.webp" alt="存档实体正射图">
+   <img id="over" src="水帘/图证/wall.webp" alt="铜版画第十五图局部">
+   <svg id="marks" viewBox="0 0 1310 1404" preserveAspectRatio="none" aria-label="原图上的十九个定位点"></svg>
+   <span class="handle" id="handle" aria-hidden="true"></span>
+  </div>
+  <div class="slide ruler"><span>存档</span><input id="wipe" type="range" min="0" max="100" value="50" aria-label="左侧铜版比例"><span>铜版</span></div>
+ </div>
+ <aside><div class="label">图十五 · 资料 200 第 18 页</div><h2>把龛壁叠回原图</h2>
+  <p>拖动分界线，左看铜版，右看存档正射图。两图同宽 1,310 像素，柱间距离按 30 格对齐。切换叠印可以检查卷端与阶口的重合程度。</p>
+  <div class="options"><button id="blend" aria-pressed="false">叠印</button><button id="unwet" aria-pressed="false">收水</button><button id="dots" aria-pressed="true">校点</button></div>
+  <div class="division"><label for="point" class="label">十九处对位</label><select id="point"></select>
+  <div class="lineRow"><button id="lastMark">上一处</button><button id="nextMark">下一处</button><button id="inspectMark">放大</button></div>
+  <dl id="measure"></dl>
+  <p id="markNote"></p></div>
+  <p class="fine">这些点用来确定模型的比例和位置。差值反映模型与这一张画面的贴合程度，无法说明实物的测绘误差。第 2、4 级的盘沿被水束遮住。</p>
+  <button class="textLink" id="toOriginal">查看取景范围和文件页序 ↗</button>
+ </aside>
+</section>
+<section id="papers" hidden>
+ <div class="pictureBoard"><button id="showPaper" class="large"><img id="paper" alt="原图局部"></button><div id="paperRibbon" class="ribbon"></div></div>
+ <aside><div class="label" id="folio"></div><h2 id="refTitle"></h2><p id="refNote"></p>
+  <div class="lineRow"><button id="paperPrev">上一张</button><button id="paperNext">下一张</button><button id="paperLarge">放大原图</button></div>
+  <div class="division"><h3>九份资料 · 十五处取景</h3><select id="source"></select><p class="fine" id="sourceName"></p><dl id="record"></dl></div>
+  <p class="fine">页序按原 PDF 文件计，单幅画按原文件列名。同题铜版和相同文字只作对读。范围数值依次为左、上、右、下边界，单位为原图像素。</p>
+  <a class="textLink" href="资料回查.html">三园资料回查 ↗</a></aside>
+</section>
+<section id="walk" hidden>
+ <div class="pictureBoard"><button class="large" id="detail"><img id="photo" alt="玩家视点及辅助近摄"></button><div id="strip" class="ribbon"></div></div>
+ <aside><div class="label" id="place"></div><h2 id="viewName"></h2><p id="viewNote"></p>
+  <div class="lineRow"><button id="prevView">上一处</button><button id="nextView">下一处</button><button id="zoomView">放大</button></div>
+  <div class="division"><h3>同机位切换</h3><div class="options" id="modes"></div><p id="modeNote" class="fine"></p></div>
+  <div class="division"><select id="shot" aria-label="选择十五个落脚点或十二个辅助近景"></select><p id="sight"></p>
+   <button class="code" id="cmd" title="复制传送命令"></button><p class="fine" id="goText"></p></div>
+  <button id="demo" class="code">/function ycascade:play</button><p class="fine">在池边使用。附近玩家共用开关，演示 30 秒后保持全开。用 <code>/function ycascade:dry</code> 收帘。</p>
+ </aside>
+</section>
+</main>
+<div id="toast" role="status"></div>
+<dialog id="lightbox" aria-label="放大查看"><div class="boxTools"><strong id="boxTitle"></strong><button id="less" aria-label="缩小">−</button><button id="fit">适应</button><button id="more" aria-label="放大">＋</button><button id="close">返回</button></div>
+ <div id="scroll"><div id="boxInner"><img id="full" draggable="false" alt="放大细节"><img id="twin" hidden alt="原图叠合"></div></div></dialog>
+<script src="水帘/回读.js"></script><script src="水帘/光照.js"></script><script src="水帘/投影.js"></script><script src="水帘/图解.js"></script>
+</body></html>

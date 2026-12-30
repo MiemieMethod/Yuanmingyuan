@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三园图档 · 资料回查</title>
+<style>
+:root{--ink:#1d342e;--pine:#174f43;--light:#f6f3ec;--paper:#fffdf7;--cinn:#944730;--rule:#d4d2c6;--muted:#526459;--serif:"Songti SC","SimSun","Noto Serif CJK SC",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--light);color:var(--ink);font:15px/1.65 "Microsoft YaHei","PingFang SC",sans-serif}
+header{background:var(--pine);color:white;border-bottom:3px solid #b49c6f}
+nav,main{width:min(1440px,96%);margin:auto}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:15px 8px}
+nav h1{font:600 23px/1.3 var(--serif);letter-spacing:.14em;margin:0 auto 0 0}
+mark{color:var(--cinn);background:#f8ecd9}
+a{color:var(--pine);text-underline-offset:.2em;overflow-wrap:anywhere}
+nav a{color:#fff7df;text-decoration:none;font-size:14px}
+input,button,select{font:inherit;color:inherit}
+input,select{padding:9px 12px;background:var(--paper);border:1px solid var(--rule);border-radius:4px;width:100%;min-width:0}
+button{cursor:pointer;background:none;border:none;text-align:left;padding:0}
+button:focus-visible,input:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c78455;outline-offset:2px}
+.intro{display:flex;gap:2.2rem;align-items:center;padding:21px 10px}
+.intro p{max-width:755px;margin:0 0 0 auto;color:var(--muted);font-size:14px}
+.stat{white-space:nowrap;font-size:13px;color:var(--muted)}
+.stat b{display:block;font:normal 35px/1.25 Georgia,serif;color:var(--cinn);font-variant-numeric:tabular-nums}
+.layout{display:grid;grid-template-columns:minmax(330px,34%) 1fr;gap:22px;align-items:start}
+aside{position:sticky;top:10px;padding:14px 14px 7px;border:1px solid var(--rule);background:var(--paper)}
+.fields{display:grid;grid-template-columns:1fr 1.24fr;gap:7px;margin:7px 0}
+.fields select{font-size:14px}
+.bar{display:flex;justify-content:space-between;gap:8px;align-items:center;margin:6px 1px 10px;color:var(--muted);font-size:14px}
+.bar button{text-decoration:underline;text-underline-offset:.25em;color:var(--cinn)}
+#list{overflow:auto;height:calc(100svh - 354px);min-height:305px;scrollbar-color:#bdbdae transparent}
+.book{display:grid;grid-template-columns:3.5em minmax(0,1fr);width:100%;padding:11px 9px;border-top:1px solid var(--rule);font:16px/1.45 var(--serif)}
+.book span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.book i{grid-row:span 2;color:var(--cinn);font:17px/1.55 Georgia,serif}
+.book small{color:var(--muted);font:12px/1.8 "Microsoft YaHei",sans-serif}
+.book:hover{background:#f3efe2}
+.book[aria-current]{background:#e1ece4;box-shadow:inset 4px 0 var(--pine)}
+article{min-height:530px;padding:26px clamp(20px,3vw,52px) 44px;background:var(--paper);border:1px solid var(--rule);border-top:4px solid var(--pine);overflow-wrap:anywhere;min-width:0}
+h2{font:600 clamp(23px,2.2vw,34px)/1.5 var(--serif);margin:7px 0 12px}
+h3,summary{font:600 18px/1.7 var(--serif)}
+h3{margin:22px 0 8px}
+p{margin:.6em 0 1em}
+.note{border-left:2px solid var(--cinn);background:#faf4e8;padding:11px 16px;margin:14px 0;color:#653d2b}
+.badge{font-weight:bold;font-size:13px;color:var(--cinn);letter-spacing:.12em}
+.data{color:var(--muted);font-size:13px}
+.group{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin:10px 0 15px}
+.group a,.group button{border:1px solid #b9c9c0;text-decoration:none;padding:5px 9px;border-radius:3px;font-size:14px}
+.group a.primary{background:var(--pine);color:white;padding:7px 13px}
+.hit{display:grid;grid-template-columns:6em 1fr;gap:9px;border-top:1px solid var(--rule);padding:10px 0}
+.hit span{display:block;color:var(--muted);font-size:14px}
+.hit a{font-weight:bold;text-decoration:none}
+.hit a:first-child{font-weight:normal;color:var(--cinn);font-variant-numeric:tabular-nums}
+.hit a:hover,.group a:hover,nav a:hover{text-decoration:underline}
+details{margin:20px 0;border-top:1px solid var(--rule);padding-top:10px}
+summary{cursor:pointer}
+.doi{padding:10px 0 0;border-top:1px solid var(--rule);margin-top:28px;font-size:12px;color:var(--muted)}
+.doi code{word-break:break-all}
+
+@media(max-width:820px){nav{gap:12px}nav h1{width:100%}.intro{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:13px 6px}.intro p{grid-column:1/-1;font-size:13px;max-width:none;margin:0}.stat b{font-size:24px}.layout{display:block}aside{position:static;padding:10px;margin-bottom:14px}#list{height:178px;min-height:120px}.book{padding:8px}.fields select{font-size:13px}article{padding:17px 14px}.hit{grid-template-columns:5.3em 1fr}.hit span{font-size:13px}}
+</style>
+</head>
+<body>
+<header><nav><h1>三园图档　·　资料回查</h1><a href="三园漫游.html">三园漫游 ↗</a><a href="双本对读.html">四十景对读 ↗</a><a href="三园步行.html">步行路线 ↗</a></nav></header>
+<main>
+<div class="intro">
+<div class="stat"><b id="total"></b>资料文件</div><div class="stat"><b id="direct"></b>有直接引证</div><div class="stat"><b id="links"></b>条图文定位</div>
+<p>按资料号、书名或景名检索。选中一条资料，可由页码打开 R 盘原件，或由景名进入离线模型。页码从文件首页起算。同一底本的拆页、重印或压缩图像只作互校。</p>
+</div>
+<div class="layout">
+<aside>
+<input type="search" placeholder="找资料号、景名、图号或书名" id="find" aria-label="检索资料">
+<div class="fields"><select id="use" aria-label="取用方式"></select><select id="group" aria-label="材料类型"></select></div>
+<div class="bar"><span id="result" aria-live="polite"></span><button id="clear">清除筛选</button></div>
+<div id="list" aria-label="资料文件"></div>
+</aside>
+<article id="record" tabindex="-1"></article>
+</div>
+</main>
+<script type="application/json" id="catalog">__CATALOG__</script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id), C=JSON.parse($('catalog').textContent), esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),pad=i=>String(i).padStart(3,'0')
+const opt=(s,v)=>'<option value="'+esc(v)+'">'+esc(s)+'</option>'
+const filters={use:'how',group:'kind'}
+const norm=t=>String(t).toLowerCase().replace(/[\s.·　《》]/g,'')
+const text=C.map(q=>norm([q.file,q.kind,q.title,q.how,q.note,...q.vis.flat(),...q.alt.flat()].join('|')))
+let chosen=3
+$('total').textContent=C.length
+$('direct').textContent=C.filter(q=>q.vis.length).length
+$('links').textContent=C.reduce((s,q)=>s+q.vis.length,0).toLocaleString('zh-CN')
+for(const id in filters){
+ let options=new Map()
+ for(let q of C){let s=q[filters[id]];options.set(s,(options.get(s)||0)+1)}
+ $(id).innerHTML=opt(id==='use'?'全部取用方式':'全部资料类别','')+[...options].map(([s,n])=>opt(s+' · '+n,s)).join('')
+ $(id).onchange=()=>draw()
+}
+function find(){
+ const val=norm($('find').value),num=/^#?\d+$/.test(val)?Number(val.replace('#','')):-1
+ return C.filter(q=>(num>=0?q.i===num:text[q.i].includes(val))&&Object.keys(filters).every(id=>!$(id).value||$(id).value===q[filters[id]]))
+}
+function draw(){
+ const a=find()
+ $('result').textContent='找到 '+a.length+' 件'
+ $('list').innerHTML=a.map(q=>'<button class="book" data-id="'+q.i+'" '+(q.i===chosen?'aria-current="true"':'')+' title="'+esc(q.file)+'"><i>'+pad(q.i)+'</i><span>'+esc(q.title)+'</span><small>'+esc(q.how)+'　'+(q.pages?q.pages+' 页':'独立文件')+(q.vis.length?'　'+q.vis.length+' 条引证':'')+'</small></button>').join('')||'<p class="note">未找到符合条件的文件。可减少筛选条件。</p>'
+}
+function jump(q,p,t){
+ return '<a target="_blank" rel="noopener" href="'+esc(q.href)+(p?'#page='+p:'')+'">'+esc(t)+'</a>'
+}
+function peer(k,t){return '<a data-next="'+k+'" href="#'+pad(k)+'">'+esc(t)+'</a>'}
+function hit(r,v){
+ const [p,id,name,note]=v, page=p?'第 '+p+' 页':'原图'
+ return '<div class="hit">'+jump(r,p,page+' ↗')+'<div><a href="三园漫游.html#'+esc(id)+'">'+esc(name)+' ↗</a><span>'+esc(note)+'</span></div></div>'
+}
+function view(id){
+ const q=C[id], out=$('record'), first='<a class="primary" target="_blank" rel="noopener" href="'+esc(q.href)+'">打开原件 ↗</a>'
+ let msg='<div class="badge">资料 '+pad(id)+'　·　'+esc(q.how)+'</div><h2>'+esc(q.title)+'</h2><div class="data">'+esc(q.kind)+'　'+(q.pages?q.pages+' 个文件页':esc(q.file.split('.').pop().toUpperCase()))+'</div>'
+ msg+='<div class="group">'+first+q.group.map(k=>peer(k,'对照 '+pad(k))).join('')+'</div>'
+ msg+='<div class="note">'+esc(q.note)+'</div>'
+ if(q.pairs.length===1)msg+='<div class="group">'+q.pairs.map(([j,k,p])=>peer(k,'查合订本 '+pad(k))+jump(C[k],p,'直接定位到合订本第 '+p+' 页 ↗')).join('')+'</div>'
+ if(q.pairs.length>1)msg+='<details><summary>分合本逐页对照 · '+q.pairs.length+' 页</summary><div class="group">'+q.pairs.map(([j,k,p])=>peer(k,'第 '+j+' 页 ↔ '+pad(k)+' / '+p)).join('')+'</div></details>'
+ if(q.vis.length)msg+='<h3>直接引证 · '+q.vis.length+' 条</h3>'+q.vis.map(v=>hit(q,v)).join('')
+ if(q.alt.length)msg+='<h3>经同版或异本表互校 · '+q.alt.length+' 条</h3>'+q.alt.map(v=>hit(q,v)).join('')
+ msg+='<div class="doi">原文件　'+esc(q.file)+'<br>SHA-256　<code>'+esc(q.sha)+'</code></div>'
+ out.innerHTML=msg
+}
+function select(id,move=false){
+ if(!Number.isInteger(id)||!C[id])id=3
+ chosen=id;draw();view(id)
+ const e=$('list').querySelector('[aria-current]')
+ if(e){const list=$('list');list.scrollTop+=e.getBoundingClientRect().top-list.getBoundingClientRect().top-list.clientHeight/3}
+ if(move&&matchMedia('(max-width:820px)').matches)$('record').scrollIntoView({block:'start'})
+ else if(move&&$('record').getBoundingClientRect().top<0)$('record').scrollIntoView({block:'start'})
+}
+function clearAll(){$('find').value=$('use').value=$('group').value='';draw()}
+$('clear').onclick=clearAll
+$('find').oninput=draw
+$('list').onclick=e=>{
+ const b=e.target.closest('[data-id]')
+ if(b){const id=+b.dataset.id;if(id===chosen)select(id,true);else location.hash=pad(id)}
+}
+$('record').onclick=e=>{if(e.target.closest('[data-next]'))clearAll()}
+const current=()=>location.hash===''?3:+location.hash.slice(1)
+window.addEventListener('hashchange',()=>select(current(),true))
+select(current())
+</script>
+</body></html>

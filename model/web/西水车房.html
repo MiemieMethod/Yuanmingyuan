@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海晏堂 · 西水车房剖看</title>
+<style>
+:root{--ink:#1c352f;--soft:#536057;--line:#c5c6b9;--wash:#efefe4;--red:#96432d;--paper:#f8f7f0;--blue:#245e5b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+header,main,footer{width:min(1230px,94%);margin:auto}header{display:flex;align-items:center;justify-content:space-between;font-size:13px;letter-spacing:.12em;border-bottom:1px solid var(--line);padding:16px 0}
+a{color:var(--blue);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+h1,h2,h3{font-family:STSong,"Songti SC","Noto Serif CJK SC",SimSun,serif;font-weight:600;margin:0;letter-spacing:.06em}
+h1{font-size:clamp(32px,4vw,55px);line-height:1.13;margin:8px 0 14px}
+h2{font-size:23px}h3{font-size:18px}p{margin:.5rem 0}
+main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(350px,1fr);gap:clamp(20px,4vw,62px);padding:30px 0 40px}
+figure{margin:0;align-self:start;position:sticky;top:10px}
+button{font:inherit;cursor:pointer;color:inherit;background:none;border:1px solid var(--line);padding:6px 12px;border-radius:3px;touch-action:manipulation}
+button:hover{border-color:var(--ink)}
+button:focus-visible,[tabindex]:focus-visible,input:focus-visible{outline:3px solid #bd6c36;outline-offset:3px}
+button[aria-pressed="true"]{background:var(--ink);color:white;border-color:var(--ink)}
+button:disabled{opacity:.4}
+nav,.ruler,.chord{display:flex;align-items:center;gap:8px}
+nav{flex-wrap:wrap;justify-content:space-between;padding:0 0 12px}.tools{display:flex;gap:5px;font-size:14px}
+#frame{position:relative;aspect-ratio:1;background:#eef0e5;touch-action:manipulation;cursor:crosshair;border:1px solid #d0d2c5;overflow:hidden}
+#pic,#grid,#scope{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#grid{display:none;background-size:calc(100% / 45) calc(100% / 45);background-image:linear-gradient(to right,#223c3930 1px,transparent 1px),linear-gradient(to bottom,#223c3930 1px,transparent 1px)}
+#grid.on{display:block}
+#cross{position:absolute;border:2px solid #ffe598;outline:1px solid #162e28;box-shadow:0 0 0 3px #fce7bf66;width:calc(100% / 45);height:calc(100% / 45);pointer-events:none}
+#span,#compass{background:#f8f7f0eb;font:12px/1.2 'Consolas',monospace;position:absolute;color:var(--ink);padding:6px 8px;pointer-events:none;letter-spacing:.02em}
+#span{left:10px;bottom:10px}#compass{right:10px;top:10px}
+#span i{display:inline-block;width:calc(100% - 16px);height:6px;border:1px solid;border-top:0;margin:0 8px 2px}
+.ruler{margin:12px 0 8px}.ruler input{min-width:0;flex:1;accent-color:var(--red)}#reading{font:bold 15px monospace;white-space:nowrap;color:var(--red);min-width:58px}
+.ruler button{font-size:18px;padding:2px 12px}
+#status{font-size:14px;color:var(--soft);min-height:49px;border-top:1px solid var(--line);padding-top:9px}
+code{font:13px/1.5 Consolas,monospace;overflow-wrap:anywhere;color:#184a44;user-select:all}
+#status strong,.mini,.stamp{color:var(--red)}.mini{font:600 12px/1.35 system-ui;letter-spacing:.18em}
+.stamp{display:inline-block;border:1px solid;margin-right:9px;padding:1px 6px;border-radius:2px;font:600 13px/1.5 STSong,SimSun,serif}
+.lede{font-size:16px;line-height:1.8}
+ol{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:20px 0 18px}
+ol button{display:block;text-align:left;padding:11px 10px;width:100%}ol small{margin-right:10px;opacity:.72;font:12px monospace}
+.study{border-top:2px solid var(--ink);padding:14px 0 0;margin-top:16px}
+#note{min-height:66px;font-size:16px}#cite{color:var(--soft);font-size:14px}
+.chord{align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);justify-content:space-between}
+.chord button{font-size:13px;white-space:nowrap}
+.detail{color:var(--soft);font-size:13px;margin-top:12px}
+footer{padding:18px 0 32px;border-top:1px solid var(--line);color:var(--soft);font-size:13px}
+footer p{max-width:76em}#foot{overflow-wrap:anywhere}
+@media(min-width:900px) and (max-height:880px){main{grid-template-columns:minmax(450px,min(75vh,58%)) minmax(350px,1fr);gap:3vw}header,main,footer{max-width:calc(75vh + 565px)}figure{max-width:100%}}
+@media(max-width:870px){main{grid-template-columns:1fr;padding-top:16px;gap:20px}header{font-size:12px;letter-spacing:.02em}figure{position:static}main,header,footer{max-width:660px}ol{margin:10px 0}#note{min-height:0}h1{font-size:36px}}
+@media(max-width:430px){.tools{font-size:13px}button{padding:6px 7px}ol button{font-size:14px}ol small{margin-right:5px}#reading{font-size:13px;min-width:50px}.chord{font-size:14px}code{font-size:12px}}
+</style>
+</head>
+<body>
+<header><a href="三园漫游.html">← 三园漫游</a><span>长春园　／　西洋楼　／　海晏堂</span></header>
+<main>
+<figure>
+<nav aria-label="视图"><div class="tools"><button id="z">南立面剖切</button><button id="y">屋顶向下</button></div><div class="tools"><button id="nets" aria-pressed="false">格网</button><button id="pair">换面看此格</button></div></nav>
+<div id="frame" tabindex="0" aria-label="方块剖面。方向键移动选格，回车切换另一视角，方括号键前后剖一格。">
+<img width="990" height="990" id="pic" alt="按存档原方块绘制的西水车房剖面" src="剖面/z642.webp">
+<div id="grid"></div><div id="cross"></div><span id="span">5 米</span><span id="compass">西　←　北　→　东</span>
+</div>
+<div class="ruler">
+<button id="prev" aria-label="减小一格">−</button><input type="range" aria-label="剖切位置" id="slice" min="628" max="668" value="642"><button id="next" aria-label="增加一格">＋</button><output id="reading">Z 642</output>
+</div>
+<div id="status" aria-live="polite"></div>
+</figure>
+<section>
+<div class="mini">三园图考　·　水工</div>
+<h1>西水车房</h1>
+<p class="lede">从南面推开外墙，能看到上房里的木轮穿过楼板。向东望，紧邻夯台的水面便是锡海。轮下有一道干槽，可从东端沿石级走进去。</p>
+<ol id="chapters"></ol>
+<div class="study">
+<h2 id="title"></h2><p id="note"></p><p id="cite"></p>
+</div>
+<div class="study">
+<h3>到园里对照</h3>
+<div class="chord"><div>从南门绕架下槽<br><code>/function ywalk:go/175</code></div><button data-run="175">复制指令</button></div>
+<div class="chord"><div>从北池穿屋回到南门<br><code>/function ywalk:go/189</code></div><button data-run="189">复制指令</button></div>
+<p class="detail">进入 Java 1.20.1 存档后按 T 粘贴。末尾数字加一可反向走。两条路线均经过重新读取的成品区块。</p>
+</div>
+<div class="study">
+<h3>格数怎样读</h3>
+<p>拖动滑条逐层看进屋里。点图选一格，框下显示该层的方块。空格能看见后面或下层的物件。用「换面看此格」对照垂直与水平两张图。</p>
+<p class="detail">每格折合约半米。图面为正投影，每边 45 格。X 向东，Z 向南，Y 为方块底面。南向立面视线朝北。俯视图上北下南。图源是交付存档中的方块，材质按色样示意。</p>
+</div>
+</section>
+</main>
+<footer><p>下列资料编号和页码与<a href="资料回查.html">资料回查</a>一致。通过原版存档、成品压缩包和建模格网三次核对。回读范围为 40 个区块中的 563,200 格，图面取其局部。剖切仅控制显示，游戏内墙体保持完整。</p><p id="foot"></p></footer>
+<script>
+const D=@@DATA@@;
+const rows=[
+['南门与花窗','z',667,3976,77,667,'铜版可见','中门与两窗','先辨券门上方的扇光，再看两侧窗顶的圆饰。三间的柱轴距离依次为 7、6、7 格。门前踏棱以石带表示，窗格与花纹随比例收简。','资料 200 文件页 14、16，第十一与十三幅南北视图。填彩本 202 文件页 11、13 用于对读。'],
+['上房与台栏','z',662,3976,90,662,'图档释读','台上另有小楼','山面成对壁柱之间留出嵌花板。上房进深二丈二尺五寸，约 7.2 米，两墙柱轴取 14 格。向高池开的长面借东端铜版推想。','资料 3 文件页 103 至 105，样式雷排架 094-4 号。资料 200 文件页 15，第十二幅。'],
+['石脚与横枋','z',644,3974,80,644,'构造推拟','木轴怎样架起来','南北各设两根柱子。两道横枋托起一根南北向木轴，轴心所在格底面为 Y 81。柱脚在石槽外侧。梁架、穿楼位置和灯具均为推拟。','样图只交代房、台、池的关系。资料 3 文件页 105 对轮的位置有推论。'],
+['轮缘与木斗','z',642,3976,87,642,'构造推拟','八处斗位，静置旧轮','木斗每处横跨三格，八处共用 24 个桶方块。最低一斗与槽底间留空 8 格，这是模型取值。未补画与水槽之间的吸水管，旧轮不能提水。','资料 6 文件页 105、248，资料 152 文件页 219。乾隆六十年有拆吸水铜管的记录，另有机轮损坏、改以人力提水的记载。'],
+['轮心与木辐','z',641,3976,81,641,'构造推拟','从轮心看见后半圈','剖到轴心层，正交辐与斜辐露出。上下斗位的中心距为 12 格。辐数、轮径和斗位均未见足以定尺的原图。','静态模型便于观察结构。史料未能证明道光、咸丰时西端仍有这套完整构件。'],
+['锡海水面','y',84,3990,84,648,'尺寸对读','贮水池与夯台','图中右边是高池西端。整池在模型中长 55 格、宽 12 格、水深 3 格，共 1,980 格水。底面用铁块拟锡板色，水面比院坪高 16 格。','资料 3 文件页 105 记约 27.3 × 5.92 × 1.44 米。资料 570 文件页 153 另记 27.36 × 5.72 × 1.44 米。'],
+['槽壁侧缺','y',68,3973,68,643,'遗迹类比','长条石旁的侧缺','从画面下方找近壁宽两格的缺口。白色长条石在右边，两肩各低半格，外缘以深板岩表现暗带。再升一层，远壁可见一排短料。颜色取自模型。仅凭这片暗痕，尚不能确定水流方向。','资料 152 文件页 223 下方图 2。上图另指一件石槽。图 2 未注明东西房，将这种构造放在西房属推拟。'],
+['端阶与槽底','y',67,3979,67,641,'遗迹类比','从东端沿石阶下槽','槽外缘约 11 × 5 格，底部脚面为 Y 67，低于地坪两格。两排台阶各宽三格，石级采用半格起落。选中格上方再看一层，可见第二排。','资料 152 文件页 223 图 2 可辨石阶。台阶级数、方位、槽宽及与旧轮的相对高度未见确数。']
+];
+const $=s=>document.getElementById(s),raw=atob(D.grid),size=D.dim;
+if(raw.length!==size**3||D.bounds.join()!=='3954,62,626')throw Error('格网尺寸');
+function at(x,y,z){
+ if(x<3954||x>=3999||y<62||y>=107||z<626||z>=671)throw Error('越界');
+ return D.keys[raw.charCodeAt(((z-626)*size+y-62)*size+x-3954)];
+}
+const limits={z:[628,668],y:[66,104]},vec={x:3976,y:87,z:642};
+let axis='z',chapter=3;
+function draw(){
+ const d=vec[axis],b=limits[axis],z=axis==='z',file='剖面/'+axis+d+'.webp';
+ if($('pic').getAttribute('src')!==file)$('pic').setAttribute('src',file);
+ $('pic').alt='海晏堂西水车房，'+(z?'立剖 Z ':'平剖 Y ')+d;
+ $('reading').textContent=axis.toUpperCase()+' '+d;
+ $('slice').min=b[0];$('slice').max=b[1];$('slice').value=d;
+ $('prev').disabled=d<=b[0];$('next').disabled=d>=b[1];
+ $('z').setAttribute('aria-pressed',String(z));$('y').setAttribute('aria-pressed',String(!z));
+ $('compass').textContent=z?'西　←　向北看　→　东':'上北下南　↑ 北';
+ const other=z?'y':'z',od=vec[other];
+ $('pair').disabled=od<limits[other][0]||od>limits[other][1];
+ $('cross').style.left=(vec.x-3954)/size*100+'%';
+ $('cross').style.top=(z?106-vec.y:vec.z-626)/size*100+'%';
+ let a=at(vec.x,vec.y,vec.z),lbl=/^((cave|void)_)?air$/.test(a)?'空格':'方块';
+ const t=$('status');t.replaceChildren();
+ const coord=document.createElement('strong'),state=document.createElement('code');
+ coord.textContent='X '+vec.x+'　Y '+vec.y+'　Z '+vec.z;
+ state.textContent=a;
+ t.append(coord,'　'+lbl,document.createElement('br'),state);
+ const row=rows[chapter],flag=row[1]===axis&&row[2]===d;
+ document.querySelectorAll('#chapters button').forEach((btn,i)=>btn.setAttribute('aria-pressed',String(i===chapter&&flag)));
+ $('title').textContent=row[7];$('note').textContent=row[8];
+ $('cite').textContent=row[9];
+ const badge=document.createElement('span');badge.className='stamp';
+ badge.textContent=row[6]+' · '+row[1].toUpperCase()+row[2];
+ $('cite').prepend(badge);
+}
+function select(i){
+ chapter=i;const r=rows[i];axis=r[1];vec.x=r[3];vec.y=r[4];vec.z=r[5];draw()
+}
+function setaxis(k){
+ const b=limits[k];axis=k;vec[k]=Math.max(b[0],Math.min(b[1],vec[k]));draw()
+}
+for(const k of ['z','y'])$(k).onclick=()=>setaxis(k);
+$('pair').onclick=()=>setaxis(axis==='z'?'y':'z');
+$('nets').onclick=()=>{$('nets').setAttribute('aria-pressed',String($('grid').classList.toggle('on')))};
+$('prev').onclick=()=>{vec[axis]--;setaxis(axis)};$('next').onclick=()=>{vec[axis]++;setaxis(axis)};
+$('slice').oninput=e=>{vec[axis]=Number(e.target.value);draw()};
+const bound=i=>Math.max(0,Math.min(44,i));
+$('frame').onclick=e=>{
+ const r=$('pic').getBoundingClientRect(),i=bound(Math.floor((e.clientX-r.left)*size/r.width)),j=bound(Math.floor((e.clientY-r.top)*size/r.height));
+ vec.x=3954+i;if(axis==='z')vec.y=106-j;else vec.z=626+j;draw()
+};
+$('frame').onkeydown=e=>{
+ let i=0,j=0;
+ switch(e.key){
+ case 'ArrowLeft':i=-1;break;case 'ArrowRight':i=1;break;case 'ArrowUp':j=-1;break;case 'ArrowDown':j=1;break;
+ case '[':$('prev').click();return;case ']':$('next').click();return;case 'Enter':$('pair').click();return;default:return
+ }
+ e.preventDefault();vec.x=3954+bound(vec.x-3954+i);if(axis==='z')vec.y=106-bound(106-vec.y+j);else vec.z=626+bound(vec.z-626+j);draw()
+};
+rows.forEach((r,i)=>{
+ const item=document.createElement('li'),btn=document.createElement('button'),id=document.createElement('small');
+ id.textContent=String(i+1).padStart(2,'0');btn.append(id,r[0]);btn.onclick=()=>select(i);item.append(btn);$('chapters').append(item)
+});
+document.querySelectorAll('[data-run]').forEach(el=>el.onclick=async()=>{
+ const code=el.parentElement.querySelector('code');
+ try{await navigator.clipboard.writeText(code.textContent);el.textContent='已复制'}
+ catch{const range=document.createRange(),s=window.getSelection();range.selectNodeContents(code);s.removeAllRanges();s.addRange(range);el.textContent='按 Ctrl+C'}
+ setTimeout(()=>{el.textContent='复制指令'},2200)
+});
+$('span').style.cssText='width:calc(100% * 10 / 45);padding:3px 0;text-align:center;border-bottom:4px solid #273e32';
+$('foot').textContent='局部格网 SHA-256　'+D.digest;
+select(3);
+</script>
+</body>
+</html>

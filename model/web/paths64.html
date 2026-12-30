@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>__HEADING__ · 圆明园三园</title>
+<style>
+:root{--ink:#163f39;--rule:#c9c5af;--edge:#dedbca;--seal:#a43b29;--dark:#133936;--paper:#f6f4ec;--faint:#e8e8db;--grey:#52675c;--red:#9a402b;--jade:#266257;--song:"STZhongsong","SimSun","Songti SC",serif}
+*{box-sizing:border-box}body{font:16px/1.58 "Microsoft YaHei UI","PingFang SC",sans-serif;color:var(--ink);background:var(--paper);margin:0}main{max-width:1500px;margin:auto;padding:0 clamp(15px,3.5vw,56px) 32px}button,a,input{font:inherit;color:inherit;accent-color:var(--seal)}button,a{touch-action:manipulation}button{cursor:pointer;background:none;border:1px solid var(--rule);font-size:15px;padding:6px 14px;border-radius:3px}button:hover,a:hover{color:var(--seal);background:#ece5d4}button:disabled{cursor:default;opacity:.48}button[aria-pressed=true],#copy{color:white;background:var(--jade);border-color:var(--jade)}a{color:var(--ink);text-decoration:underline;text-underline-offset:.25em;text-decoration-color:#9a9f88}a:focus-visible,button:focus-visible,canvas:focus-visible{outline:3px solid #d18a41;outline-offset:2px}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--song);font-weight:600;line-height:1.3}h1{font-size:clamp(26px,2.2vw,36px)}h2{font-size:clamp(23px,1.9vw,32px)}h3{font-size:21px}.minor,small{font-size:14px;color:var(--grey)}header,.row,.switch,.bar,.actions,figcaption,.picks,#position,.km{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px}header{padding:19px 0 17px;border-bottom:1px solid var(--ink)}.seal{display:inline-grid;place-items:center;width:43px;height:46px;background:var(--seal);border:2px solid var(--paper);outline:1px solid var(--seal);font:600 17px/1.03 var(--song);letter-spacing:1px;color:#fff7e6}.loose{margin-left:auto}.brand{margin-left:2px;display:flex;flex-direction:column}.brand span{letter-spacing:.18em;font-size:13px}.switch{padding:12px 0;margin-bottom:14px;border-bottom:1px solid var(--rule);gap:7px}.switch button{padding:7px 13px;border-color:transparent;font:600 18px/1.3 var(--song)}.switch button i{font:13px/1.2 Georgia,serif;margin-right:7px;color:#97624d}.switch button[aria-pressed=true] i{color:#eedeac}#distance{font-feature-settings:"tnum";font-size:14px}.pair{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,1fr);gap:clamp(18px,2vw,34px)}.map{background:#e8e6d8;position:relative;overflow:hidden;border:1px solid #c8c5b3;min-height:357px}.map canvas{position:absolute;inset:0;height:100%}canvas{display:block;width:100%;touch-action:none;cursor:crosshair}.float{position:absolute;pointer-events:none;top:11px;left:12px;font-size:13px;color:var(--dark);padding:4px 10px;background:#fffdf0ed;border:1px solid #45534559}.north{position:absolute;top:13px;right:13px;font:600 17px var(--song);text-align:center;pointer-events:none;color:#163731;text-shadow:1px 0 #fff,-1px 0 #fff,0 1px #fff,0 -1px #fff}.actions{padding:7px 0 0;gap:5px}.actions button{font-size:14px;padding:4px 9px}.actions select{font-size:14px}.right{display:flex;flex-direction:column;gap:9px}.right .note{font-size:15px;min-height:3em}.picture{background:#223d38;display:block;position:relative;text-decoration:none;aspect-ratio:16/9;overflow:hidden}.picture img{width:100%;height:100%;display:block;object-fit:cover}.picture span{position:absolute;bottom:0;left:0;right:0;padding:22px 14px 10px;background:linear-gradient(transparent,#152521d9);color:white;font-size:15px}.plot{height:176px;touch-action:none}.profile{margin-top:21px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:12px 0 10px}.bar{gap:12px;margin-top:10px}input[type=range]{flex:1;min-width:84px;cursor:pointer}.advance{font-size:17px;min-width:122px;text-align:center;font-weight:600}#position{min-height:28px;font-size:15px}#position b{font-size:18px}.numbers{font-variant-numeric:tabular-nums}#spot{font-weight:600;color:var(--seal)}strong{font-weight:600}.markrow{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.markrow button{padding:5px 10px;font-size:14px}#raw{margin-left:auto;text-align:right;font-size:13px;word-break:break-all;max-width:min(420px,100%);color:#525242}.detail{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(22px,4vw,54px);padding:24px 0}#instructions,p.proof{margin:9px 0}.cmd{padding:9px 0;display:flex;gap:9px;align-items:center;flex-wrap:wrap}code{font:15px/1.35 Consolas,monospace;color:#87392d;user-select:all;overflow-wrap:anywhere}#sites p{margin:10px 0 15px;padding-left:16px;border-left:2px solid var(--rule)}#sites a{font-weight:600}footer{border-top:1px solid var(--rule);padding-top:16px;font-size:14px;color:var(--grey)}footer p{margin:7px 0;overflow-wrap:anywhere}[hidden]{display:none!important}.material{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--grey)}.material span:before{content:"";display:inline-block;margin-right:6px;width:11px;height:11px;background:var(--bg);vertical-align:-1px}.loc{margin-top:7px;font-size:14px}.pane{display:flex;flex-direction:column}.pane .map{flex:1}
+@media(max-width:920px){header .loose{margin-left:0}.switch button{font-size:16px}.pair{grid-template-columns:1fr 1fr}.actions .loose{margin-left:0}.map{min-height:324px}#raw{margin-left:0;text-align:left}.picture{margin:auto 0}.loose{font-size:14px}.detail{gap:25px}.bar{gap:6px}.bar button{font-size:14px;padding:6px 9px}}
+@media(max-width:740px){.pair,.detail{grid-template-columns:1fr}.map{min-height:min(94vw,430px)}.switch{margin-bottom:10px}.actions{padding-top:7px}header{gap:10px;padding-top:12px}.brand span{font-size:11px}header .row{font-size:14px;gap:12px}h1{font-size:23px}.advance{min-width:auto;font-size:15px}.picks .loose{margin-left:0}.actions button{padding:5px 7px}.bar input{order:6;flex-basis:100%;height:22px}.bar{justify-content:space-between}.detail{padding-top:14px}.profile{margin-top:14px}.plot{height:161px}.switch button{font-size:16px;padding:7px 8px}.markrow button{font-size:13px}.minor{font-size:13px}#position{gap:4px 13px}}
+</style></head>
+<body><main>
+<header><div class="seal" aria-hidden="true">三園<br>合校</div><div class="brand"><span>圆明园三园　／　第六十四版</span><h1 id="volume">__HEADING__</h1></div><nav class="loose row"><a href="桃花洞与三园戏台.html">同机位对读</a><a id="other"></a><a href="三园水陆通行图.html">水陆通行图</a><a href="../导览/三园漫游.html">漫游</a></nav></header>
+<nav id="tabs" class="switch" aria-label="选择路线"></nav>
+<div class="pair">
+<section class="pane"><div class="map"><canvas id="canvas" tabindex="0" aria-label="俯视路线，点选沿线位置或按方向键移步"></canvas><div class="float" id="layer"></div><div class="north">▲<br>北</div></div>
+<div class="actions"><button id="top">俯视</button><button id="see">透看水面</button><button id="cut">随脚位切层</button><button id="zoom" class="loose">跟随放大</button><button id="back">反向</button></div>
+</section>
+<section class="right">
+<div class="picks"><h2 id="route"></h2><span class="loose" id="distance"></span></div><p class="note" id="scene"></p>
+<a class="picture" id="photo"><img id="face" alt=""><span id="view"></span></a>
+<figcaption><span class="minor" id="caption">沿线近景</span><a class="loose" id="surface">核对脚下方块 ↗</a></figcaption>
+</section>
+</div>
+<section class="profile">
+<div id="position" class="numbers"><b id="step"></b><span id="spot"></span><span id="xyz"></span><span id="clearance"></span><span id="raw"></span></div>
+<canvas id="plot" class="plot" tabindex="0" aria-label="顺路线展开的剖面，可点选脚位或用方向键移动"></canvas>
+<div class="row"><div class="material" id="legend"></div><span class="minor loose" id="explain"></span></div>
+<div class="bar"><button id="prev">← 上一处</button><button id="minus">−1</button><input id="seek" type="range" min="0" value="0" aria-label="沿途位置"><button id="plus">+1</button><button id="next">下一处 →</button></div>
+<nav id="stops" class="markrow" aria-label="停看处"></nav></section>
+<div class="detail"><section><h3>在存档里走这条路</h3><p id="instructions"></p><div class="cmd"><code id="command"></code><button id="copy">复制出发指令</button></div><p id="extra" class="minor"></p><p class="loc"><a id="all"></a></p></section>
+<section><h3>图上所见与推拟</h3><p id="basis" class="proof"></p><div id="sites"></div></section></div>
+<footer><p>地图、剖面和近景来自同一份 Java 1.20.1 存档。平面北向上，地图上的圆点和剖面的竖线表示当前位置。剖面把弯路沿行进方向展开，显示每格的方块种类。楼梯、门扇和半砖按占格着色，实际脚高另取碰撞面。图中高程是游戏坐标。</p><p id="limits"></p><p id="checksum"></p></footer>
+</main><script id="walk" type="application/json">__WALK__</script>
+<script>
+'use strict';
+const el=n=>document.getElementById(n),put=(n,t)=>el(n).textContent=t,btn=(t,f)=>{let b=document.createElement('button');b.textContent=t;b.onclick=f;return b},mark=(n,v)=>el(n).setAttribute('aria-pressed',String(v)),bundle=JSON.parse(el('walk').textContent),river=bundle.mode==='water',all=bundle.routes,palette=bundle.palette,limit=(i,n)=>Math.max(0,Math.min(n,i)),dec=x=>Number(x.toFixed(3)),bank=new Map();
+let tab=0,r=all[0],index=0,cap=0,flip=false,layer=0,zoomed=false,box=null,section=null,last='',loaded=0;
+const order=x=>flip?cap-x:x,point=x=>r.pts[order(x)],nums=()=>r.marks.map(([i,t,k])=>[order(i),t,k]).sort((a,b)=>a[0]-b[0]);
+function surface(n){const o=el(n),d=Math.min(devicePixelRatio||1,2),w=o.clientWidth,h=o.clientHeight;o.width=Math.round(d*w);o.height=Math.round(d*h);const b=o.getContext('2d');b.scale(d,d);return [b,w,h]}
+function line(c,x,y,X,Y,hue,w=1){c.beginPath();c.moveTo(x,y);c.lineTo(X,Y);c.lineWidth=w;c.strokeStyle=hue;c.stroke()}
+function circle(c,x,y,d,shade,stroke,w=1.5){c.beginPath();c.arc(x,y,d,0,Math.PI*2);c.fillStyle=shade;c.fill();c.lineWidth=w;c.strokeStyle=stroke;c.stroke()}
+function photo(url){if(!bank.has(url)){let img=new Image();img.onload=()=>{loaded++;if(r.maps[layer]===url||layer===2)paint()};img.src=url;bank.set(url,img)}return bank.get(url)}
+function paint(){
+ const [c,w,h]=surface('canvas');if(!w||!h)return;
+ const [x,z,X,Z]=r.box,[u,y,v]=point(index),k=Math.floor(y),ww=X-x,hh=Z-z;
+ const img=photo(layer===2?r.layers[k]:r.maps[layer]),s=Math.min(w/(r.focus[2]-r.focus[0]),h/(r.focus[3]-r.focus[1])),a=zoomed?Math.max(s*2.45,6):s;
+ let l=zoomed?Math.max(w-ww*a,Math.min(0,w/2-(u-x)*a)):(w-ww*a)*.5,t=zoomed?Math.max(h-hh*a,Math.min(0,h/2-(v-z)*a)):(h-hh*a)*.5;
+ if(ww*a<w)l=(w-ww*a)*.5;if(hh*a<h)t=(h-hh*a)*.5;
+ const px=b=>l+(b-x)*a,pz=b=>t+(b-z)*a;
+ box={x,z,l,t,a};c.fillStyle='#e6e5d8';c.fillRect(0,0,w,h);c.imageSmoothingEnabled=a<1;
+ if(img.complete&&img.naturalWidth)c.drawImage(img,l,t,ww*a,hh*a);
+ c.lineCap='round';c.lineJoin='round';
+ const path=(i,j,color,width)=>{if(i>=j)return;c.beginPath();for(let n=i;n<=j;n++){const [g,_,q]=point(n);if(i===n)c.moveTo(px(g),pz(q));else c.lineTo(px(g),pz(q))}c.strokeStyle=color;c.lineWidth=width;c.stroke()};
+ c.setLineDash([3,4]);path(0,cap,'#fff8debf',4);c.setLineDash([]);
+ if(layer===2){path(0,cap,'#5035286e',1.5);for(let i=1;i<=cap;i++)if(Math.abs(point(i)[1]-y)<=1)path(i-1,i,i<=index?'#a0331b':'#775935',2.4)}
+ else{path(0,cap,'#fffae1ed',4.8);path(0,cap,'#654b36',2.2);path(0,index,'#a53822',3)}
+ const flags=nums();for(const [i]of flags){let [g,_,q]=point(i);circle(c,px(g),pz(q),3.7,'#fffdf0','#8a3523')}
+ if(!zoomed){
+ const labels=[];
+ for(const [i,word]of flags){
+   const [g,lv,q]=point(i),ex=px(g),ey=pz(q);
+   if(layer===2&&Math.abs(lv-y)>1)continue;
+   c.font='13px Microsoft YaHei';const lx=c.measureText(word).width+12;
+   let rect=null;
+   for(const dir of (ex<w/2?[-1,1]:[1,-1])){
+     for(const off of [0,29,-29]){
+       let x0=dir===1?ex+19:ex-19-lx,z0=ey-11+off;
+       if(x0<6||x0+lx>w-6||z0<5||z0+22>h-7||(x0<160&&(z0>h-63||z0<43))||(x0>w-88&&z0<63))continue;
+       if(labels.some(([sx,sy,ex0])=>!(sx>x0+lx+4||ex0<x0-4||sy>z0+25||sy+25<z0)))continue;
+       if(r.pts.some(([xx,a,zz])=>px(xx)>=x0-5&&px(xx)<=x0+lx+5&&pz(zz)>=z0-4&&pz(zz)<=z0+26))continue;
+       rect=[x0,z0,x0+lx,dir];break
+     }
+     if(rect)break;
+   }
+   if(!rect)continue;labels.push(rect);
+   const [x0,z0,ex0,dir]=rect;
+   line(c,ex+4*dir,ey,dir===1?x0:ex0,z0+11,'#633d2cce',1.1);c.fillStyle='#fff8e8ec';c.fillRect(x0,z0,lx,22);
+   c.fillStyle='#4d3222';c.fillText(word,x0+6,z0+16);
+ }
+ }
+ const [ox,_,oz]=point(index<cap?index+1:index-1),ang=Math.atan2(oz-v,ox-u)+(index===cap?Math.PI:0);
+ const cx=px(u),cy=pz(v);circle(c,cx,cy,7,'#9a301c','#fff7e9',2.3);c.save();c.translate(cx,cy);c.rotate(ang);c.beginPath();c.moveTo(18,0);c.lineTo(9,4);c.lineTo(9,-4);c.closePath();c.fillStyle='#982e18';c.strokeStyle='#fff7e3';c.lineWidth=2;c.stroke();c.fill();c.restore();
+ const dist=[1,2,5,10,20,50,100].filter(g=>g*a<=Math.min(w*.25,107)).pop()||1,dx=dist*a;
+ c.fillStyle='#f9f5e6ed';c.fillRect(9,h-33,dx+68,25);line(c,16,h-19,16+dx,h-19,'#264a45',2);for(let n of [0,dx])line(c,16+n,h-24,16+n,h-16,'#264a45',2);
+ c.font='13px Microsoft YaHei';c.fillStyle='#24463b';c.fillText(dist+' 格',24+dx,h-15);
+ put('layer',layer===2?'切至 Y'+(k+1)+'　／　脚高 '+dec(y):layer===1?'透看 Y65–68 水面':'屋面与岸线');
+}
+function plot(){
+ const [c,w,h]=surface('plot');if(!w||!h)return;
+ let maxY=Math.min(Math.ceil(Math.max(...r.pts.map(p=>p[1])))+(r.k?9:15),r.high),minY=Math.max(60,Math.min(...r.pts.map(p=>Math.floor(p[1])))-6);
+ const l=34,t=12,height=h-25,a=(w-44)/(cap+1),b=height/(maxY-minY+1),x=i=>l+(i+.5)*a,y=q=>t+(maxY+1-q)*b;
+ section={l,t,a,b,minY,maxY};
+ c.fillStyle='#eaeade';c.fillRect(l,t,a*(cap+1),height);
+ c.fillStyle='#425f52';c.font='12px Consolas,monospace';c.textAlign='left';
+ for(let i=0;i<=cap;i++){
+    const col=r.stack[order(i)];
+    for(let u=minY;u<=maxY;u++){
+     let [name,q]=r.bank[col.charCodeAt(u-r.low)-256];if(name==='air'||name.startsWith('air['))continue;
+     c.fillStyle=q?palette[q]:'#a3a396';c.fillRect(l+i*a,y(u+1),a+.5,b+.3)
+    }
+ }
+ for(let k=Math.ceil(minY/5)*5;k<=maxY;k+=5){
+    line(c,l,y(k),w-10,y(k),'#34483739');c.fillStyle='#405d54';c.fillText('Y'+k,2,y(k)+4)
+ }
+ for(const [color,size]of [['#fff4cd',4],['#a13521',1.9]]){
+    c.beginPath();for(let i=0;i<=cap;i++){const fy=y(point(i)[1]);if(!i)c.moveTo(l,fy);else c.lineTo(l+i*a,fy);c.lineTo(l+(i+1)*a,fy)}
+    c.strokeStyle=color;c.lineWidth=size;c.stroke()
+ }
+ for(const [n]of nums())circle(c,x(n),y(point(n)[1]),2.9,'#fff7e5','#722512',1.25);
+ const cx=x(index),cy=y(point(index)[1]);line(c,cx,5,cx,h-8,'#fffcf3',3.3);line(c,cx,5,cx,h-8,'#8d331f',1.5);circle(c,cx,cy,5.7,'#a43520','#fff5e0',1.8)
+}
+function readBlock(u){const [name,q]=r.bank[r.stack[order(index)].charCodeAt(limit(u-r.low,r.high-r.low))-256];put('raw','Y'+u+' · '+name.replace(/^minecraft:/,''))}
+function jump(n,save=true){
+ index=limit(Math.round(n),cap);el('seek').value=index;
+ const f=order(index),[x,y,z,h,b]=point(index),near=nums().reduce((a,b)=>Math.abs(index-a[0])<=Math.abs(index-b[0])?a:b);
+ put('step',r.k?'第 '+index+' / '+cap+' 步':dec(flip?r.length-r.metres[f]:r.metres[f])+' / '+r.length+' 格');
+ put('spot',(near[0]===index?'':'近 ')+near[1]);put('xyz','X '+dec(x)+'　Y '+dec(y)+'　Z '+dec(z));
+ put('clearance',(r.k?'':'水深 '+b+' 格　')+(h==null?'上方未见遮挡':(r.k?'净高 ':'水面上方 ')+dec(h)+' 格'));
+ readBlock(Math.ceil(y)-1);
+ let pic=bundle.pics[near[2]],snap=r.snaps.length?r.snaps.reduce((v,u)=>Math.abs(u[0]-f)<Math.abs(v[0]-f)?u:v):null;
+ const snapId=pic.key+(snap?'/'+snap[0]:'');
+ if(last!==snapId){
+    last=snapId;el('face').src=snap?snap[1]:pic.url;el('face').alt=snap?r.title+'　第 '+order(snap[0])+' 步附近':pic.title;
+    put('view',snap?'第 '+order(snap[0])+' 步取景　／　查看附近图证 ↗':'同段参考　／　'+pic.title+'　↗');el('photo').href='桃花洞与三园戏台.html#'+pic.key;
+    put('caption',snap?'站位 X '+Math.floor(r.pts[snap[0]][0])+' · Z '+Math.floor(r.pts[snap[0]][2]):'取景处 X '+Math.floor(pic.camera[0])+' · Z '+Math.floor(pic.camera[2]))
+ }
+ el('surface').href=r.k?'三园水陆通行图.html#'+r.k+'-'+f:'桃花洞与三园戏台.html#'+pic.key;
+ put('surface',r.k?'核对脚下方块 ↗':'查看两版画面 ↗');
+ el('prev').disabled=el('minus').disabled=index===0;el('next').disabled=el('plus').disabled=index===cap;
+ [...el('stops').children].forEach((v,i)=>v.setAttribute('aria-pressed',String(near[0]===nums()[i][0])));
+ paint();plot();
+ if(save)try{history.replaceState(null,'',location.href.split('#')[0]+'#'+r.k+'-'+f+(flip?'-r':''))}catch{}
+}
+function drawLayers(){const land=!!r.k;el('cut').hidden=!land;mark('cut',layer===2);mark('top',layer===0);mark('see',layer===1);mark('back',flip);mark('zoom',zoomed);paint()}
+function choose(i,origin=0,backwards=false,save=true,preserve=false){
+ tab=i;r=all[tab];cap=r.pts.length-1;flip=backwards;index=order(limit(origin,cap));last='';el('seek').max=cap;
+ if(!preserve){zoomed=false;layer=river?(r.k?0:1):2}
+ [...el('tabs').children].forEach((o,k)=>o.setAttribute('aria-pressed',String(tab===k)));
+ put('route',r.title);put('distance',r.k?'第 '+r.k+' 线　·　'+cap+' 步':'约 716 格　·　39 处转向与定位点');
+ put('scene',r.deck);put('instructions',r.tips[+flip]);put('command',r.cmds[+flip]);put('basis',r.note);
+ put('extra',r.k?'输入指令会到达起点「'+r.ends[+flip]+'」，沿路标可到「'+r.ends[1-Number(flip)]+'」。本页反向查看时，通行图仍按正向步序定位。':'先输入 /function ymy:peach，选「取木船」。行舟需自己掌舵。航标消失时可在菜单中点「从水面接着划」下的目的地。');
+ put('explain',r.k?'红线表示脚高。点剖面可查方块。':'红线是 Y66 水面。横向依 439 个航标展开。');
+ el('all').href=r.k?'../导览/三园寻路图.html#g='+r.k+'&r='+Number(flip):'桃花洞与三园戏台.html#peach-face';
+ put('all',r.k?'在三园寻路图中定位 ↗':'桃花洞的图样与遗迹 ↗');
+ const view=el('sites');view.replaceChildren();
+ for(const [g,title,note,spot]of r.sites){
+    let p=document.createElement('p'),a=document.createElement('a');a.href='../导览/三园漫游.html#geo-'+g;a.textContent='G'+g+'　'+title+' ↗';p.append(a,document.createTextNode('　'+note));view.append(p)
+ }
+ el('stops').replaceChildren(...nums().map(([i,t])=>btn(t,()=>jump(i))));
+ put('limits',r.k?'随脚位切层时，从脚面所在格往上一格截开，向下最多看三格。灰线是其他高度的路线。俯视略去树叶等小构件。净高按玩家宽度复核，检查至 Y118。':'航线最小净宽 3 格。通行带查了 3,373 列水，水面以上至少有四层空气。剖面按航标顺序截取中心列，沿线距离按相邻航标间的直线累加。该线用于游览，转向点和指令均为游戏设置。');
+ drawLayers();jump(order(limit(origin,cap)),save);
+}
+function seekMap(e){
+ if(!box)return;const p=el('canvas').getBoundingClientRect(),{l,t,a,x,z}=box,px=x+(e.clientX-p.left-l)/a,pz=z+(e.clientY-p.top-t)/a;
+ let cur=index,best=Infinity;
+ for(let i=0;i<=cap;i++){let [u,y,v]=point(i),delta=(u-px)**2+(v-pz)**2+Math.abs(index-i)*.000001;
+ if(layer===2)delta+=Math.min(6,Math.abs(point(index)[1]-y)*.45);
+ if(delta<best){cur=i;best=delta}}
+ jump(cur)
+}
+function seekProfile(e){
+ if(!section)return;const p=el('plot').getBoundingClientRect(),{l,t,a,b,maxY,minY}=section;
+ jump(Math.floor((e.clientX-p.left-l)/a));let y=maxY-Math.floor((e.clientY-p.top-t)/b);if(y>=minY&&y<=maxY)readBlock(y)
+}
+for(const [name,fn]of [['canvas',seekMap],['plot',seekProfile]]){
+ const cv=el(name);
+ cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);fn(e)};
+ cv.onpointermove=e=>{if(cv.hasPointerCapture(e.pointerId)&&!(zoomed&&name==='canvas'))fn(e)};
+}
+el('seek').oninput=e=>jump(+e.target.value);
+el('minus').onclick=()=>jump(index-1);el('plus').onclick=()=>jump(index+1);
+el('prev').onclick=()=>jump(nums().filter(v=>v[0]<index).pop()?.[0]??0);
+el('next').onclick=()=>jump(nums().find(v=>v[0]>index)?.[0]??cap);
+el('zoom').onclick=()=>{zoomed=!zoomed;drawLayers()};el('back').onclick=()=>choose(tab,order(index),!flip,true,true);
+['top','see','cut'].forEach((id,k)=>el(id).onclick=()=>{layer=k;drawLayers()});
+el('copy').onclick=async()=>{let q=el('command');try{await navigator.clipboard.writeText(q.textContent);put('copy','已复制')}catch{let s=getSelection(),v=document.createRange();v.selectNodeContents(q);s.removeAllRanges();s.addRange(v);put('copy','已选中，按 Ctrl+C')}setTimeout(()=>put('copy','复制出发指令'),2400)};
+document.addEventListener('keydown',e=>{if(e.altKey||e.metaKey||e.ctrlKey||e.target===el('seek'))return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();jump(index+(e.key==='ArrowLeft'?-1:1)*(e.shiftKey?10:1))}});
+put('volume',river?'桃花洞水陆两程':'三园戏台 · 从后台到台口');
+el('other').href=river?'三园戏台看台前后台.html':'桃花洞水陆两程.html';put('other',river?'三园戏台':'水陆两程');
+put('checksum','Java 存档 SHA-256　'+bundle.sha);
+for(let [i,name]of [[1,'水'],[2,'草坡'],[4,'山石'],[7,'砖与红漆'],[9,'木作与台阶'],[10,'石饰']]){
+ let q=document.createElement('span');q.textContent=name;q.style.setProperty('--bg',palette[i]);el('legend').append(q)
+}
+all.forEach((v,i)=>{let b=btn(v.tag,()=>choose(i)),num=document.createElement('i');num.textContent=('0'+(i+1)).slice(-2);b.prepend(num);el('tabs').append(b)});
+function locate(){let m=location.hash.match(/^#(\d+)-(\d+)(-r)?$/),i=m?all.findIndex(r=>r.k===+m[1]):-1;
+ if(i>=0)choose(i,+m[2],!!m[3],false);else choose(0,river?all[0].marks[6][0]:72,false,false)}
+addEventListener('hashchange',locate);addEventListener('resize',()=>{paint();plot()});locate();
+</script></body></html>

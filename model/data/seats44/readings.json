@@ -1,0 +1,192 @@
+[
+ {
+  "file": 2,
+  "page": 176,
+  "figure": 104,
+  "image": "r2_176_3370c685.webp",
+  "reference": [
+   186,
+   1535
+  ],
+  "units": 64,
+  "oppositePillars": [
+   [
+    193,
+    327
+   ],
+   [
+    194,
+    324
+   ],
+   [
+    193,
+    322
+   ]
+  ],
+  "meanPx": 131.0,
+  "blocks": 6.215,
+  "sameAxisCheck": {
+   "known": 12,
+   "baseline": [
+    324,
+    565
+   ],
+   "blocks": 6.523
+  }
+ },
+ {
+  "file": 2,
+  "page": 181,
+  "figure": 105,
+  "image": "r2_181_1930c170.webp",
+  "reference": [
+   147,
+   417
+  ],
+  "units": 12,
+  "oppositePillars": [
+   [
+    419,
+    562
+   ],
+   [
+    416,
+    561
+   ],
+   [
+    416,
+    560
+   ]
+  ],
+  "meanPx": 144.0,
+  "blocks": 6.4
+ },
+ {
+  "file": 2,
+  "page": 185,
+  "figure": 107,
+  "image": "r2_185_2340c520.webp",
+  "reference": [
+   132,
+   1414
+  ],
+  "units": 64,
+  "oppositePillars": [
+   [
+    192,
+    319
+   ],
+   [
+    198,
+    321
+   ],
+   [
+    202,
+    327
+   ],
+   [
+    195,
+    309
+   ]
+  ],
+  "meanPx": 122.25,
+  "blocks": 6.103,
+  "sameAxisCheck": {
+   "known": 19,
+   "baseline": [
+    321,
+    691
+   ],
+   "blocks": 6.278
+  }
+ },
+ {
+  "file": 2,
+  "page": 186,
+  "figure": 108,
+  "image": "r2_186_2190c418.webp",
+  "reference": [
+   108,
+   1196
+  ],
+  "units": 64,
+  "oppositePillars": [
+   [
+    183,
+    286
+   ],
+   [
+    185,
+    287
+   ],
+   [
+    189,
+    288
+   ]
+  ],
+  "meanPx": 101.33,
+  "blocks": 5.961,
+  "sameAxisCheck": {
+   "known": 19,
+   "baseline": [
+    287,
+    609
+   ],
+   "blocks": 5.979
+  }
+ },
+ {
+  "file": 2,
+  "page": 187,
+  "figure": 109,
+  "image": "r2_187_2180c530.webp",
+  "reference": [
+   88,
+   1291
+  ],
+  "units": 64,
+  "oppositePillars": [
+   [
+    152,
+    266
+   ],
+   [
+    151,
+    265
+   ],
+   [
+    154,
+    264
+   ]
+  ],
+  "meanPx": 112.67,
+  "blocks": 5.994
+ },
+ {
+  "file": 5,
+  "page": 192,
+  "figure": 168,
+  "image": "r5_192_4200c207.webp",
+  "reference": [
+   76,
+   204
+  ],
+  "units": 6,
+  "oppositePillars": [
+   [
+    361,
+    494
+   ]
+  ],
+  "meanPx": 133.0,
+  "blocks": 6.234,
+  "sameAxisCheck": {
+   "known": 12,
+   "baseline": [
+    109,
+    361
+   ],
+   "blocks": 6.333
+  }
+ }
+]

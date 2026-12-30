@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name=referrer content=no-referrer>
+<title>故宫图档对读 · 圆明三园</title>
+<style>
+:root{--paper:#f7f4eb;--ink:#203c3c;--dim:#51615c;--red:#973424;--rule:#d2cbb7;--jade:#1e544c;--warm:#e5d5ac;--title:"Source Han Serif SC","Songti SC","STSong",SimSun,serif}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.7 system-ui,"Microsoft YaHei UI",sans-serif}*{text-underline-offset:4px}a{color:var(--jade)}a:hover{color:var(--red)}button,input,select{font:inherit;color:inherit;background:#fdfbf5;border:1px solid #bcb69f;border-radius:3px;padding:.39em .84em;min-height:40px;max-width:100%}button,select{cursor:pointer}button:hover,button[aria-pressed=true]{background:var(--jade);border-color:var(--jade);color:#fff}button:disabled{opacity:.4;cursor:default}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #bb633c;outline-offset:3px}
+main,header>div{max-width:1560px;margin:0 auto;padding:0 clamp(15px,3.8vw,68px)}
+header{background:#153e3b;color:var(--paper);border-top:4px solid #a45035}header>div,.hd,.nav,.menu,.tools,.tbox,.controls,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header>div{padding-block:15px;gap:16px}header h1{font:600 clamp(23px,2.4vw,34px)/1.45 var(--title);letter-spacing:.13em;margin:0}header span{font:14px var(--title);letter-spacing:.14em;color:#e2d7b5}header a{font-size:14px;color:#f8ecd3;text-decoration:none}header a:hover{color:#fff;text-decoration:underline}header button{background:none;color:#faf2dd;border-color:#9aa79b}header button[aria-pressed=true]{background:#f1e7ce;color:#183e3a;border-color:#f1e7ce}
+.push{margin-left:auto}.hd{margin-top:19px;margin-bottom:6px}.kicker{font-size:13px;color:var(--red);font-weight:600;letter-spacing:.05em}h2,h3,h4,p{margin:0}h2{font:600 clamp(23px,2vw,32px)/1.55 var(--title);letter-spacing:.04em}h3{font:600 20px/1.6 var(--title)}h4{font:600 17px/1.5 var(--title)}.nav{margin:12px 0 17px;gap:8px}.nav select{flex:1 1 315px;min-width:0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2.1vw,34px)}.pair>article{min-width:0}.small,small{font-size:13px;color:var(--dim)}.count{font:600 14px/1.5 Consolas,monospace;color:var(--red);letter-spacing:.03em}
+.picture{width:100%;background:#e7e2d1;position:relative;border:1px solid var(--rule);display:flex;align-items:center;justify-content:center;padding:0;height:clamp(270px,38.5vh,555px);cursor:zoom-in;overflow:hidden}.picture.right{background:#233435;border-color:#233435}.picture:hover{background:#ded3b6}.picture.right:hover{background:#243532}.picture:hover img{transform:scale(1.025)}.picture img{display:block;max-width:100%;height:100%;width:100%;object-fit:contain;transition:transform .2s}.picture em{position:absolute;bottom:10px;right:10px;font-size:12px;font-style:normal;color:#fff;background:#1a3333d9;padding:4px 10px;letter-spacing:.07em;border-radius:3px}.picture .thumb{width:clamp(62px,10%,108px);position:absolute;left:9px;bottom:9px;box-shadow:0 0 0 2px #fdf6e6,0 3px 15px #3c2f2166;display:block}.thumb img{display:block;height:auto;width:100%}.thumb span{position:absolute;background:#b63c1e1f;outline:2px solid #ad3018;box-shadow:0 0 0 1px #fffa}
+.tag{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;border-bottom:1px solid var(--rule);padding-bottom:7px;margin-bottom:10px}.tag b{color:var(--red);font-size:13px}.tag span{font:600 17px/1.6 var(--title)}.tag small{margin-left:auto}
+.caption{margin:11px 0 7px;line-height:1.75}.tools{font-size:14px;gap:12px;margin:9px 0}.tools a{margin-right:3px}.mono{font-family:Consolas,monospace;font-size:.97em}.code{display:inline-block;border-bottom:1px dotted var(--jade);cursor:text;user-select:all}details{border-top:1px solid var(--rule);padding:12px 0;margin-top:14px}summary{cursor:pointer;font-weight:600}summary+p{margin-top:.6em}footer{font-size:13px;color:var(--dim);padding:15px 0 30px;border-top:1px solid var(--rule)}[hidden]{display:none!important}
+#all{margin-top:25px}.tbox{align-items:flex-start;gap:clamp(15px,3vw,52px)}.tbox>aside{flex:1 1 380px;min-width:0}.tbox>article{flex:1.7 1 500px;min-width:0}
+#matches{max-height:61vh;overflow:auto;margin:9px 0 18px;border-block:1px solid var(--rule)}#matches button{border:0;border-radius:0;border-bottom:1px solid var(--rule);background:none;display:flex;align-items:baseline;width:100%;gap:12px;text-align:left;padding:10px}.chip{font:600 13px/1.6 Consolas,monospace;background:#efe7da;color:var(--red);padding:1px 6px;border:1px solid #d8c5b4;display:inline-block;white-space:nowrap}.number{margin-left:auto;white-space:nowrap;font-size:12px}#matches button:hover,#matches button[aria-pressed=true]{background:#24564d;color:var(--paper)}#listInfo h3{font-size:23px;margin-bottom:8px}#listInfo p{margin:8px 0}.digest{overflow-wrap:anywhere;font-size:12px;color:var(--dim);font-family:Consolas,monospace}.data{border-top:1px solid var(--rule);padding:10px 0 12px}.data>b{font-size:16px}.data .tools{margin:4px 0}#query{flex:1 1 245px;min-width:0}#sectors{flex:1 1 200px}#views{min-width:0;flex:1 1 215px}
+dialog{padding:0;border:none;width:96vw;max-width:1800px;height:96vh;background:#182c2b;color:var(--paper);border-radius:4px}dialog::backdrop{background:#071b1ecd}.panel{height:100%;display:flex;flex-direction:column}.controls{padding:9px 13px;background:#183d38;line-height:1.4}.controls button{font-size:14px;background:#fff1;color:white;border-color:#9cafa8;min-width:42px}.controls strong{flex:1 1 300px;font-weight:400}.controls button:hover{background:#15584e}.zoom{overflow:auto;flex:1;display:flex;min-height:0}.zoom img{margin:auto;flex:none;display:block}.quiet{border:none;background:transparent}#history{margin-bottom:7px}#reply{color:var(--red)}.route{margin-top:12px;padding:10px 0;border-top:1px solid var(--rule)}
+@media(max-width:880px){.pair{grid-template-columns:1fr;gap:21px}.picture{height:auto;aspect-ratio:1.62}.picture img{position:absolute;inset:0}.picture .thumb img{position:static}.nav{gap:6px}header span{display:none}header>div{gap:7px}header a{display:none}.tbox{display:block}#matches{max-height:27vh}.push{margin-left:0}header .push{margin-left:auto}.nav select{flex-basis:100%}.tag small{margin-left:0}.tag{gap:6px}.tools{gap:9px}#all .menu{gap:5px}.controls{gap:6px}.controls button{padding:.35em .55em}.controls strong{font-size:14px}header button{font-size:14px;padding:.28em .6em}header h1{font-size:20px}.nav button{flex:auto}.hd{margin-top:10px}.count{margin-left:auto}main{padding-inline:14px}.nav{margin-top:7px}.data .tools{font-size:13px}#all{margin-top:13px}.tag span{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body><header><div><h1>故宫图档对读</h1><span>圆明三园　／　第六十四版</span><a class="push" href="桃花洞与三园戏台.html">同机位对照</a><a href="墙线与山势.html">墙线与山势</a><a href="长春园环路与五孔闸.html">闸桥步线</a><button id=read aria-pressed=true>对读</button><button id=books aria-pressed=false>清册 104</button></div></header>
+<main><section id=plate><div class=hd><h2 id=title></h2><span class="count push" id=number></span></div>
+<nav class=nav><select aria-label="按主题筛选" id=views><option value="">全部图题</option><option value="new">本次增读的 32 组</option><option>戏台与后台</option><option>河道与墙门</option><option>山地与叠石</option><option>宫院与居所</option><option>西洋楼</option><option>书楼与刻帖</option><option>旧景与器款</option></select><select id=pick aria-label="选择图题"></select><button id=prev>← 上一题</button><button id=next>下一题 →</button></nav>
+<div class=pair><article>
+<div class=tag><b id=sign></b><span id=doc></span><small id=degree></small></div>
+<button class=picture id=source><img id=art alt=""><span class=thumb id=locator><img id=overview alt=""><span id=frame></span></span><em>放大图档</em></button>
+<p class=caption id=seen></p><div class=tools><button id=record>查本条著录</button><a id=origin target=_blank rel=noopener>打开本地图</a><a id=museum target=_blank rel=noopener>故宫原页 ↗</a></div>
+</article><article>
+<div class=tag><b id=numberG></b><span id=place></span><small id=look></small></div>
+<button class="picture right" id=render><img id=scene alt=""><em>放大模型</em></button>
+<p class=caption id=review></p><div class=tools><a id=jump>在漫游中定位</a><a id=before>两版对照</a><code class="mono code" id=cmd></code><button id=copy>复制</button><small id=reply aria-live=polite></small></div>
+</article></div>
+<p class=route id=walk></p><details><summary>查看模型记录和取图范围</summary><p id=why></p><p id=box class=small></p><p id=proof class=digest></p></details>
+</section><section id=all hidden><div class=hd><h2>按原编查资料</h2><small>205 图次　·　203 个不同图像文件　·　31 条无附图</small></div>
+<div class=tbox><aside><div class=menu><input type=search id=query placeholder="题名、Y 编号、资料号或地物编号" aria-label="检索题录"><select id=sectors aria-label="按原专题筛选"><option value="">所有专题</option></select><button id=empty>清空</button></div><p class=small id=found aria-live=polite></p><div id=matches></div></aside>
+<article id=listInfo></article></div></section>
+<footer>资料由园主提供，原图藏于故宫博物院。Y 编号及专题沿用本地清册。新增 32 组对读，涉及 29 处地物，从桃花洞的水弯、翰林园的两段山岗到三园的戏台。同一图档的不同裁框只用来核对各处位置。图档局部供个人校读，图中注签和改建方案须按年代互证。模型图片由第 64 版方块数据生成。查原件需保留 R 盘目录。<a href="../导览/三园漫游.html">三园漫游</a> <a href="../导览/三园寻路图.html">三园寻路图</a></footer></main>
+<dialog id=light><div class=panel><div class=controls><strong id=zoomName></strong><button id=minus aria-label="缩小">−</button><button id=fit>适合屏幕</button><button id=plus aria-label="放大">＋</button><button id=one>原像素</button><button id=close>关闭</button></div><div id=space class=zoom tabindex=0><img id=large alt=""></div></div></dialog>
+<script>
+'use strict';
+const {db,sheets,model,overview}=__VOLUME__;
+const $=id=>document.getElementById(id),show=(id,s)=>$(id).textContent=s,button=(el,s,fn)=>{let t=document.createElement('button');t.textContent=s;t.onclick=fn;el.append(t);return t},str=(e,t,s,c)=>{const n=document.createElement(t);if(c)n.className=c;n.textContent=s;e.append(n);return n},link=(e,label,h)=>{const n=str(e,'a',label);n.href=h;n.target='_blank';n.rel='noopener';return n};
+let current=sheets[0],group=sheets,selected='Y001',scale=1;
+function switchView(list){
+ $('plate').hidden=list;$('all').hidden=!list;
+ $('read').setAttribute('aria-pressed',!list);$('books').setAttribute('aria-pressed',list)
+}
+function uses(parent,q){
+ let tag=str(parent,'p','资料 '+q.no+(q.uses.length?'　·　地物录引用 '+q.uses.length+' 条':''),'small');
+ if(!q.uses.length)return;
+ let box=str(parent,'details','');str(box,'summary','查看引用此件的地物');
+ for(let [id,name,note,placed] of q.uses){
+  let code=String(id).padStart(4,'0');
+  let p=str(box,'p','');str(p,'b','G'+code+'　'+name);
+  str(p,'span','　'+note);str(p,'br','');str(p,'code','/function ymy:geo/'+(placed?'g':'r')+code,'mono code')
+ }
+}
+function address(s){if(location.hash!=='#'+s)location.hash=s;else route()}
+function menu(topic){
+ $('views').value=topic;group=topic==='new'?sheets.slice(0,32):sheets.filter(x=>!topic||x.cat===topic);
+ $('pick').replaceChildren(...group.map(x=>new Option(x.y+(db[x.y].photos.length>1?' · '+String(x.n).padStart(2,'0'):'')+'　'+x.title,x.hash)))
+}
+function view(x){
+ switchView(false);current=x;let o=db[x.y],f=o.photos[x.n-1];
+ if(!group.includes(x)||!$('pick').options.length)menu('');
+ $('pick').value=x.hash;show('title',x.title);show('number',String(group.indexOf(x)+1).padStart(2,'0')+' / '+group.length);
+ show('sign',x.y+' · '+String(x.n).padStart(2,'0'));show('doc',o.name+'　·　资料 '+x.number);show('degree',x.y==='Y001'?'左转 90° · 局部':overview[x.key]?'图中局部':'全幅缩览');
+ $('art').alt=f.label;$('art').src=x.pic;$('scene').alt=x.name;$('scene').src=model[x.view];show('seen',x.see);show('review',x.how);
+ $('locator').hidden=!overview[x.key];if(overview[x.key]){
+ $('overview').src=overview[x.key];let [i,j,u,v]=x.rect,[w,h]=x.size;
+ Object.assign($('frame').style,{left:i/w*100+'%',top:j/h*100+'%',width:(u-i)/w*100+'%',height:(v-j)/h*100+'%'})}
+ $('origin').href=f.href;$('museum').href=o.source;
+ show('numberG','G'+x.g);show('place',x.name);show('look',x.detail?'同机位对照 · 本版':'地物视角 · 本版');
+ $('jump').href='../导览/三园漫游.html#geo-'+x.g;
+ $('before').hidden=!x.detail;$('before').href='桃花洞与三园戏台.html#'+x.detail;
+ show('cmd','/function ymy:geo/g'+String(x.g).padStart(4,'0'));show('reply','');
+ const r=$('walk');r.hidden=!x.route;r.replaceChildren();
+ if(x.route){let n=str(r,'a','第 '+x.route+' 线　'+x.line);n.href='../导览/三园寻路图.html#g='+x.route+'&r=0';str(r,'span','　');str(r,'code','/function ywalk:go/'+(x.route*2-1),'mono code')}
+ show('why',x.setting);show('box','地物站位　'+x.place.slice(0,3).join(' / ')+'　｜　取图框　'+x.rect.join(' , ')+'　｜　量框时图幅　'+x.size.join(' × ')+' px　｜　左上起算，右下不含');
+ show('proof','出图 SHA-256　'+x.face+'　｜　底图 SHA-256　'+x.source)
+}
+const match=(x,t)=>x.toLowerCase().includes(t);
+function filtered(){
+ let t=$('query').value.toLowerCase().trim().replace(/^y(\d{1,3})$/,(_,i)=>'y'+i.padStart(3,'0')),g=$('sectors').value;
+ return Object.keys(db).filter(k=>{
+ const q=db[k];return (!g||q.cat===g)&&[k,q.name,q.note,q.no+'',...q.photos.flatMap(v=>[v.label,v.no+'']),...[q,...q.photos].flatMap(s=>s.uses.map(([id,t])=>t+' G'+id+' G'+String(id).padStart(4,'0'))),...sheets.filter(a=>a.y===k).map(a=>a.title+' G'+a.g)].some(p=>match(p||'',t))
+ })
+}
+function fitRows(force){
+ const list=filtered(),box=$('matches');show('found','找到 '+list.length+' 条');
+ if(force&&!list.includes(selected)){selected=list[0]}
+ box.replaceChildren();for(let key of list){
+ const x=db[key],b=button(box,'',()=>address(key));b.setAttribute('aria-pressed',key===selected);
+ str(b,'span',key,'chip');str(b,'span',x.name);str(b,'span',x.photos.length?x.photos.length+' 图':'文字','number')
+ }
+ let out=$('listInfo');out.replaceChildren();
+ if(!list.length){str(out,'h3','未查到相符的条目');str(out,'p','可以按地物题名或文物号查询，也可清空后重选专题。');return}
+ if(!db[selected])selected=list[0];
+ let k=selected,o=db[k];str(out,'small',k+'　／　'+o.cat+'　／　'+o.tip);str(out,'h3',o.name);
+ if(o.note)str(out,'p',o.note);uses(out,o);let top=str(out,'div','','tools');link(top,'读取本地著录',o.text);link(top,'故宫原页 ↗',o.source);str(out,'div','著录 SHA-256　'+o.hash,'digest');
+ if(!o.photos.length)str(out,'p','本地只有文字著录，没有附图。');
+ for(const q of o.photos){const card=str(out,'section','','data');
+ str(card,'b',String(q.n).padStart(2,'0')+'　'+q.label);str(card,'small','　'+q.size.join(' × ')+' px');
+ uses(card,q);let sub=str(card,'div','','tools');link(sub,'打开本地图',q.href);
+ if(q.same){let tag=q.same.match(/Y\d{3}/);if(tag&&db[tag[0]])button(sub,q.same,()=>address(tag[0]));else str(sub,'span',q.same)}
+ if(k==='Y014'&&q.n===9)button(sub,'另查 Y016 西面',()=>address('Y016'));
+ if(k==='Y016')button(sub,'看同构图 Y014',()=>address(sheets.find(z=>z.y==='Y014'&&z.n===9).hash));
+ for(const z of sheets.filter(z=>z.y===k&&z.n===q.n))button(sub,'对读　'+z.title,()=>address(z.hash));str(card,'div','SHA-256　'+q.sha,'digest')}
+}
+function clearQuery(){$('query').value='';$('sectors').value=''}
+function route(){
+ let h=location.hash.slice(1);
+ if(Object.hasOwn(db,h)){switchView(true);selected=h;if(!filtered().includes(h))clearQuery();fitRows(false);let b=$('matches').querySelector('[aria-pressed=true]');if(b)b.scrollIntoView({block:'nearest'})}
+ else view(sheets.find(x=>x.hash===h)||sheets[0]);
+ scrollTo(0,0)
+}
+function move(d){address(group[(group.indexOf(current)+d+group.length)%group.length].hash)}
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+$('views').onchange=()=>{menu($('views').value);address(group[0].hash)};
+$('pick').onchange=()=>address($('pick').value);
+$('books').onclick=$('record').onclick=()=>{clearQuery();address(current.y)};
+$('read').onclick=()=>address(current.hash);
+for(let t of new Set(Object.values(db).map(v=>v.cat)))$('sectors').add(new Option(t,t));
+$('query').oninput=$('sectors').onchange=()=>fitRows(true);$('empty').onclick=()=>{clearQuery();fitRows(true)};
+$('copy').onclick=async()=>{let s=$('cmd').textContent;try{await navigator.clipboard.writeText(s);show('reply','已复制')}catch{const rng=document.createRange();rng.selectNodeContents($('cmd'));let sel=getSelection();sel.removeAllRanges();sel.addRange(rng);show('reply','已选中，可手动复制')}};
+const pop=$('light'),space=$('space'),image=$('large');
+function resize(z,px=space.clientWidth*.5,py=space.clientHeight*.5){
+ let m=image.naturalWidth,n=image.naturalHeight;if(!m)return;
+ const cx=space.scrollWidth>space.clientWidth?(space.scrollLeft+px)/space.scrollWidth:.5,cy=space.scrollHeight>space.clientHeight?(space.scrollTop+py)/space.scrollHeight:.5;
+ scale=z?Math.min(6,Math.max(.08,z)):Math.min(1,(space.clientWidth-5)/m,(space.clientHeight-5)/n);
+ image.style.width=Math.round(m*scale)+'px';image.style.height=Math.round(n*scale)+'px';space.scrollLeft=cx*space.scrollWidth-px;space.scrollTop=cy*space.scrollHeight-py
+}
+function enlarge(id,name){
+ const node=$(id);show('zoomName',name);image.alt=node.alt;image.onload=()=>resize(0);image.src=node.src;pop.showModal();if(image.complete)resize(0)
+}
+$('source').onclick=()=>enlarge('art',current.y+'　'+current.title);
+$('render').onclick=()=>enlarge('scene','G'+current.g+'　'+current.name);
+$('close').onclick=()=>pop.close();$('minus').onclick=()=>resize(scale/1.35);
+$('plus').onclick=()=>resize(scale*1.35);$('one').onclick=()=>resize(1);$('fit').onclick=()=>resize(0);
+space.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.altKey)return;let b=space.getBoundingClientRect();e.preventDefault();resize(scale*(e.deltaY<0?1.2:1/1.2),e.clientX-b.left,e.clientY-b.top)},{passive:false});
+onhashchange=route;
+addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||pop.open||$('plate').hidden||e.target.matches('select,input'))return;if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1)});
+route();
+</script></body></html>

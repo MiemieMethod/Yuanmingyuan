@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>福海舟样 · 圆明三园</title>
+<style>
+:root{--paper:#f8f3e8;--ink:#203b39;--faint:#5d6a60;--red:#9d3828;--light:#dfd6c3;--pine:#164d4d;--serif:"Songti SC","STSong","SimSun",serif}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.76 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(1510px,93vw);margin:auto}a{color:var(--pine);text-underline-offset:4px}p{margin:.55em 0}
+nav,header,.labels,.row,.control,.switch,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{border-bottom:1px solid #b3b6a4;padding:18px 0 13px;font-size:14px}
+nav a{text-decoration:none}.series{letter-spacing:.2em;font:600 16px var(--serif)}.dot{color:var(--red)}
+header{padding:25px 0 21px;align-items:end}h1,h2,h3{font-family:var(--serif);line-height:1.28;margin:0}h1{font-size:clamp(32px,4vw,62px);font-weight:500;letter-spacing:.13em}h2{font-weight:600;font-size:clamp(25px,2.2vw,36px);letter-spacing:.08em}h3{font-size:24px;font-weight:600}
+.lede{max-width:41em;margin:0;font-family:var(--serif);font-size:17px}.note,small{color:var(--faint);font-size:13px}
+button{padding:8px 14px;line-height:1.35;cursor:pointer;color:var(--ink);border:1px solid #acb6a9;background:transparent;font:inherit;font-size:14px;margin:0;border-radius:3px}
+button:focus-visible,canvas:focus-visible,svg:focus-visible,a:focus-visible{outline:3px solid #cd7735;outline-offset:3px}
+button:hover{background:#e2e7da}button[aria-pressed=true]{background:var(--pine);color:white;border-color:var(--pine)}
+.switch{justify-content:start;gap:5px}.stage{display:grid;grid-template-columns:minmax(0,1fr) 282px;border-block:1px solid #a8afa1}
+.art{min-width:0;display:flex;flex-direction:column;background:radial-gradient(ellipse at 48% 32%,#fffaf0,#ede9db 78%,#e5e2d2);position:relative}
+.art .control{padding:12px;z-index:1}.hint{padding:0 14px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;color:#405b57;font-size:13px}
+.preview{position:relative;flex:1;min-height:clamp(285px,32vw,535px);overflow:hidden}
+canvas{width:100%;height:100%;position:absolute;inset:0;display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+#still{width:100%;height:auto;position:absolute;inset:0;margin:auto;display:block}
+aside{border-left:1px solid #b0b3a3;padding:22px 19px}
+.eyebrow{color:var(--red);letter-spacing:.13em;font-size:13px;margin:0 0 9px;font-weight:600}
+.tools{display:flex;gap:5px}.tools button{padding:6px 11px;background-color:#faf6e9}
+.tools button:hover{background:#dce5d8}.compass{font:14px var(--serif);letter-spacing:.08em}
+#parts{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:1em}#parts button{font-size:13px;padding:8px 1px}
+#caption{min-height:116px;margin-bottom:.3em}.metric{border-top:1px solid var(--light);padding-top:10px}
+#totals{font-size:14px;font-weight:600}#extent{font-family:var(--serif);font-size:18px;font-variant-numeric:tabular-nums}
+section{padding:32px 0 24px;border-bottom:1px solid #b1b4a6}
+.row{align-items:start}.enter{grid-template-columns:1fr 1fr;display:grid;gap:35px;align-items:center;padding-top:25px}
+.cmd{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:4px 0}.cmd button{border:1px solid var(--pine);padding:6px 9px}.cmd button:first-child{color:var(--paper);background:var(--pine)}
+code,output{font-variant-numeric:tabular-nums}code{font:14px Consolas,monospace}#copy{text-align:left;min-height:19px;font-size:13px;color:var(--red)}
+.plan{margin-top:16px;background:#efe6d2;border:1px solid var(--light);overflow:auto}.plan svg{display:block;width:100%;height:auto;min-width:660px;cursor:crosshair;touch-action:pan-x pan-y}#ruler{stroke:var(--red);stroke-width:3;pointer-events:none}
+.measure{display:grid;grid-template-columns:1fr 1.6fr;align-items:start;gap:36px;margin-top:16px}
+#readout{font:600 clamp(19px,1.8vw,27px)/1.5 var(--serif);color:var(--red)}#spanname{display:block}
+.subnav{margin:18px 0 5px}.subnav button{padding:6px 10px}.subnav button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:white}
+#measureBox{margin:0 0 10px;max-width:42em}.legend{color:var(--faint);font-size:14px}
+.learn{display:grid;grid-template-columns:1fr 1fr 1fr;gap:35px}.learn a{word-break:break-word}
+footer{padding:23px 0 42px;font-size:13px}footer a{font-size:14px}
+@media(max-width:1040px){.stage{grid-template-columns:minmax(0,1fr)}aside{border-left:0;border-top:1px solid var(--light);padding:18px 0}#parts{grid-template-columns:repeat(6,1fr)}#caption{min-height:0}.enter,.measure{gap:16px}.learn{grid-template-columns:1fr 1fr}.lede{max-width:none}.preview{min-height:clamp(248px,39vw,465px)}}
+@media(max-width:710px){body{font-size:14px}header{padding:20px 0 15px}.learn,.measure,.enter{grid-template-columns:1fr;gap:13px}#parts{grid-template-columns:repeat(3,1fr)}.tools button,.switch button{padding:6px 9px;font-size:13px}.art .control{padding:9px 7px}.preview{min-height:max(200px,51vw)}.hint{padding:4px 8px 10px}.lede{font-size:16px}section{padding:22px 0 16px}.compass{font-size:13px}.series{letter-spacing:.05em}nav{gap:6px}.plan svg{min-width:735px}}
+</style>
+<main>
+<nav><a class="series" href="三园漫游.html">‹ 圆明三园　<span class="dot">福海</span></a><span><a href="三园步行.html">步行导览</a>　<a href="#plans">原图量距</a>　<a href="#sailing">登船</a></span></nav>
+<header><div><p class="eyebrow">样式雷图样　·　图二五〇</p><h1>福海舟样</h1></div>
+<p class="lede">循前踏入舱，窗下是两列透空花栏。过三道浅拱，后盖板一字排开，船艄微微翘起。按《月波舻》图样试复原一艘篷舟，泊在福海。</p></header>
+<div class="stage">
+<div class="art">
+<div class="control">
+<div id="modes" class="switch" role="group" aria-label="构造图层"></div>
+<div class="tools"><button id="smaller" aria-label="缩小">−</button><button id="larger" aria-label="放大">＋</button><button id="home">复位</button></div></div>
+<div class="preview" id="picture"><img id="still" src="福海舟样.png" alt="三篷小舟从北面偏东望去"><canvas id="view" tabindex="0" aria-label="篷舟立体转台。方向键转动，加减键缩放，按 0 复位。"></canvas></div>
+<div class="hint"><div class="switch" id="angles" role="group" aria-label="观察角度"></div><span id="bearing" class="compass"></span></div>
+<div class="hint"><span>拖动旋转　双指或滚轮缩放　按住 Shift 拖动平移</span><span id="extent"></span></div>
+</div>
+<aside><p class="eyebrow" id="kind">存档回读</p><h3 id="part">三篷小舟</h3>
+<p id="caption"></p><div class="metric"><div id="totals"></div><small>点击下列构件，可单看做法。</small></div><div id="parts"></div>
+<p class="note">平行投影。方块和实体来自交付存档，木色、玻璃透光与阴影为图录示意。为看清船底，图中省去湖水。</p>
+</aside>
+</div>
+<section id="sailing" class="enter"><div><p class="eyebrow">G1249　至　G1250</p><h2>从船首走到舵前</h2><p>在 Java 1.20.1 中打开本版存档。选择一端复制指令，在游戏聊天栏执行。船身静置，中线共十六步。向西走时先下前踏，穿过三段舱，再从后踏回到露板。</p></div>
+<div><div class="cmd"><button id="bow">从船首出发</button><code>/function ywalk:go/217</code></div><div class="cmd"><button id="stern">从舵前返回</button><code>/function ywalk:go/218</code></div><p class="note">前甲板 2753 / 67 / 1381　　后盖板旁 2737 / 67 / 1381</p><div id="copy" role="status" aria-live="polite"></div></div></section>
+<section id="plans"><div class="row"><div><p class="eyebrow">乾隆御品圆明园　·　正文第 268 页</p><h2>用首宽与尾宽量船身</h2></div><a href="__PDF__#page=279">打开本机原卷第 279 页 ↗</a></div>
+<div id="choices" class="switch subnav" role="group" aria-label="量图位置"></div>
+<div class="plan"><svg id="drawing" xmlns="http://www.w3.org/2000/svg" viewBox="75 1430 1425 345" role="img" aria-label="月波舻图样，船首在左、船艄在右。点两处可量相距。"><image id="source" x="75" y="1430" width="1425" height="345" preserveAspectRatio="none" href="__PLAN__"/><g id="ruler"><line id="halo" stroke="#fff6ce" stroke-width="7"/><line id="span" stroke-dasharray="9 4"/><circle id="pin0" r="6.5" fill="white"/><circle id="pin1" r="6.5" fill="white"/></g></svg></div>
+<div class="measure"><div><strong id="spanname"></strong><output id="readout" aria-live="polite"></output><div class="legend" id="spanraw"></div>
+<div id="units" class="switch subnav" role="group" aria-label="量距比例"></div>
+</div><div><p id="measureBox"></p>
+<p class="note">可直接在图上依次点两处。像素按本页图样的坐标计，手写尺寸优先。首尾两处标尺之间有差异，读数取至小数只是为了方便复算。手机可横向滑动图样。</p>
+</div></div></section>
+<section class="learn"><div><p class="eyebrow">一　图上可见</p><h3>窄窗朝船头</h3><p>侧样画出一窄两宽三段窗和三道弧篷，花栏紧接窗下。平面图能看出一处前盖、三道前踏、舱后两条横盖与三块小盖。舵叶伸出艄端，量船身时不计入。</p></div>
+<div><p class="eyebrow">二　换算与取整</p><h3>两端相校</h3><p>图注按头宽四尺七寸、尾宽五尺四寸读。暂借<a href="https://wwj.beijing.gov.cn/bjww/resource/cms/article/362762/659344/2018100814164098875.pdf#page=12">清代营造尺</a>每尺 0.32 米，折每米两格。以头、尾两尺校准，船身约合 21.28 至 22.25 格，取 22 格。船匠具体用尺尚待确认。</p></div>
+<div><p class="eyebrow">三　复原边界</p><h3>保留一处疑问</h3><p>样图与<a href="__PIC__#page=90">清人《福海泛舟图》</a>所见带舱小舟未必同船。以图样补结构，不在船上题名。色泽、窗料、具体泊位与后踏为推拟。旁批涉及增设后舱，现按图面留露板。</p></div>
+</section>
+<footer><span>本页可离线使用。原卷链接依赖本机 R 盘，尺制参考链接需联网。</span><a href="三园漫游.html">回到三园漫游　↑</a></footer>
+</main>
+<script>
+__ENGINE__
+const ship=__SCENE__;
+const sideImage="__SIDE__";
+__CONTROLS__
+</script>
+</html>

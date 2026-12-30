@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>观水法 · 圆明三园</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23983725' d='M1 1h38v38H1z'/%3E%3Cpath stroke='%23fff4d4' fill='none' stroke-width='1.8' d='M7 31V9l13 3 13-3v22M7 11l13 3 13-3M13 12v18m14-18v18M16 28v-8h8v8M6 31h28'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="观水法/图解.css">
+</head>
+<body>
+<header>
+<a class="brand" href="三园漫游.html" title="回到三园漫游"><svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="3"/><path d="M6 42V11l13 3h14l13-3v31M6 14l13 3h14l13-3M13 16v21m26-21v21M19 17v12m14-12v12M5 42h42M9 39h34M17 37v-5l4 1v-8c0-5 10-5 10 0v8l4-1v5M21 34h10M7 11V7m38 4V7M19 14v-4m14 4v-4"/></svg><span><small>长春园　西洋楼</small><strong>观水法</strong></span></a>
+<nav id="nav" aria-label="专题"><a href="#model">拆看石屏</a><a href="#compare">五屏对读</a><a href="#sky">御座环视</a><a href="#album">机位簿</a><a href="#sources">图证</a></nav>
+<a class="back" href="三园漫游.html">回三园 ↗</a>
+</header>
+<main>
+<section id="zone-model">
+ <div class="duo">
+  <div class="stage" id="stage">
+   <canvas id="scene" tabindex="0" aria-label="拖动旋转，滚轮缩放，按住 Shift 拖动平移。也可使用方向键"></canvas>
+   <img hidden id="still" alt="回读模型正射图">
+   <div class="status"><i></i><span id="engine">存档回读</span></div>
+   <div class="counter" id="blocks"></div>
+   <div class="modelBtns tools"><button id="spin">环看</button><button class="big" id="in" aria-label="放大">＋</button><button class="big" id="out" aria-label="缩小">−</button><button id="reset">复位</button></div>
+   <div id="angle" class="pos"></div>
+  </div>
+  <aside>
+   <p class="over" id="poseN"></p><h1 id="poseTitle"></h1><p id="poseCopy"></p>
+   <div class="stack"><b>显示范围</b><div id="isolate" class="buttons"></div></div>
+   <div class="stack">
+    <label>分开五扇<input id="split" type="range" min="0" max="100" value="0"><output id="splitNum"></output></label>
+    <label>光线转角<input id="sun" type="range" min="-180" max="180" value="-47"><output id="sunNum"></output></label>
+    <div class="buttons"><button id="lit">标出纹饰</button><button id="dark">暮色</button><button id="toPanel">与原图对读 ↗</button></div>
+   </div>
+   <div class="foot" id="how">拖动旋转，滚轮或双指缩放。按住 Shift 拖动可平移。分开各扇只用于看清接缝。</div>
+  </aside>
+ </div>
+ <div id="poses" class="strip" aria-label="模型视角"></div>
+ <details class="note"><summary>这组模型取自哪里</summary>
+  <div class="prose"><p>这里显示的是从 Java 存档实体区回读的 13,353 件石屏、折栏、双鹤和御座构件，加上 22 块台阶与毯面以及月台的局部。石座正中的踏面为登座而留。Archivox 总装提供方块建筑，精细展示实体、交互与水花保存在 Java 存档。</p>
+  <p>石屏以五段平面围合，左右反卷的背面和雕纹厚度采用推拟。图上的五色记述没有固定每一垂的颜色。黄色织物取材质示意，鹤身的铜绿也作了美术处理。</p>
+  <p>旋转或拉开构件只改变本页的显示。实际物理格与原版展示件分别检查。<a href="观水法/御座与石屏机位.csv" download>下载 20 处机位表</a></p></div>
+ </details>
+</section>
+<section id="zone-compare" hidden>
+ <div class="band"><div><p class="over">第十六图　／　甘博旧影　／　存档</p><h1>一扇一扇看</h1></div><div class="buttons" id="panePick"></div></div>
+ <div class="duo">
+  <div class="board" id="board">
+   <div class="compareBtns tools"><button id="triple">并排</button><button id="blend">叠读</button><button id="showMarks">校点</button><button id="former">对照第43版</button></div>
+   <div id="pairs"></div>
+   <div id="overlayCtl" hidden><div class="buttons" id="pairMode"></div><label>存档占比<input id="opacity" type="range" min="0" max="100" value="48"><output id="percent">48%</output></label></div>
+  </div>
+  <aside>
+   <p class="over" id="partN"></p><h2 id="partName"></h2><p id="partStory"></p>
+   <b>取点核对</b><div id="dotFilter" class="buttons" aria-label="校点分组"></div><div class="buttons" id="pins"></div><div id="pointInfo"></div>
+   <div class="buttons"><button id="toSource">看原图 ↗</button><button id="toModel">转成立体 ↗</button></div>
+   <div class="foot">各扇按内框四角独立校平。编号对应旧影与第44版的建模控制点，只用于检查落位。叠读时编号始终指向第44版。<a href="观水法/五屏校点.csv" download>下载 56 个校点</a></div>
+  </aside>
+ </div>
+</section>
+<section id="zone-sky" hidden>
+ <div class="duo">
+  <div class="stage sky" id="skyStage">
+   <canvas id="skyView" tabindex="0" aria-label="御座环视全景。拖动或按方向键转头，滚轮缩放"></canvas>
+   <div class="skyFallback" id="fallback" hidden><img id="equi" alt="可水平滚动的整幅全景"></div>
+   <div class="status" id="skyStatus"></div><div class="counter" id="skyDir"></div>
+   <div id="sight"><i></i></div><div class="tools modelBtns"><button id="zoomScope">望远</button><button class="big" id="skyIn" aria-label="环视放大">＋</button><button class="big" id="skyOut" aria-label="环视缩小">−</button><button id="skyReset">归位</button></div>
+  </div>
+  <aside>
+   <div class="buttons" id="skyOrigin"></div><h2 id="skyTitle"></h2>
+   <div id="directions" class="buttons"></div>
+   <div class="skyMap"><svg viewBox="0 0 284 160" aria-label="机位朝向示意，北在上">
+   <path id="cone"/><path id="axis" d="M142 8V151M51 76L233 76"/><g id="targets"></g><circle id="spot" r="4"/></svg></div>
+   <div id="skyMode" class="buttons"></div><p id="skyNote"></p>
+   <button id="skyCmd" class="primary"></button>
+   <div class="foot">全景取自存档数据的离线绘制。两处都采用玩家站姿眼高，御座上的视线与史实坐姿可能不同。</div>
+  </aside>
+ </div>
+ <div class="band low"><h2>三十秒看水</h2><button id="openWater">复制演示指令</button></div>
+ <div id="sequence"></div>
+ <p class="fine">先用 <code>/function yscreen:at/seat</code> 到御座，等远处区块载入后再执行 <code>/function yscreen:play</code>。演示只在游戏中运行，依次突出四处水花，时序为游览设计。附近共用开关，结束后保持全开。用 <code>/function yscreen:stop</code> 停止本次水花，用 <code>/function yscreen:dry</code> 收起水线。</p>
+</section>
+<section id="zone-album" hidden>
+ <div class="band"><div><p class="over">20 个游戏机位　／　12 个近拍与测绘视角</p><h1>机位簿</h1></div><div class="buttons" id="albumPick"></div></div>
+ <div class="duo">
+  <div class="stage photo" id="photostage"><button id="expand" aria-label="放大画面"><img id="photograph" alt=""></button><div id="photoMode" class="tools"></div></div>
+  <aside>
+   <p class="over" id="frameNo"></p><h2 id="frameTitle"></h2><p id="frameNote"></p>
+   <dl id="frameFacts"></dl><div class="buttons"><button id="prev">← 上一处</button><button id="next">下一处 →</button></div>
+   <button id="frameCmd" class="primary"></button><div class="foot" id="frameCopy"></div>
+  </aside>
+ </div>
+ <div id="frames" class="strip"></div>
+</section>
+<section id="zone-sources" hidden>
+ <div class="band"><div><p class="over">11 份资料　／　13 个页次或单图　／　22 个局部</p><h1>图证与出处</h1></div><div class="buttons" id="refPick"></div></div>
+ <div class="duo">
+  <div class="stage photo paper"><button id="zoomPaper" aria-label="放大图证"><img id="paper" alt=""></button></div>
+  <aside><p class="over" id="sourceID"></p><h2 id="refTitle"></h2><p id="refNote"></p><dl id="refFacts"></dl>
+   <details><summary>原件校验与裁口</summary><div class="small" id="hashes"></div></details>
+   <div class="buttons"><button id="prevRef">← 上一幅</button><button id="nextRef">下一幅 →</button><button id="returnPanel">五屏对读 ↗</button></div>
+   <div class="foot">页次按 PDF 文件内顺序。不同印本和同文转录不重复算作独立史证。点图可放大。</div>
+  </aside>
+ </div>
+ <div id="paperStrip" class="strip"></div>
+</section>
+</main>
+<footer><span>圆明三园　／　长春园西洋楼</span><a href="大水法.html">鹿犬池</a><a href="双塔.html">东西双塔</a><a href="水帘.html">七级水帘</a><a href="阶前双器.html">阶前双器</a><a href="方塔与盆树.html">方塔盆树</a><a href="资料回查.html">资料回查</a><button id="menuCmd">复制游戏目录指令</button></footer>
+<dialog id="zoomBox"><div id="zoomBar"><strong id="zoomTitle"></strong><button id="smaller" aria-label="缩小原图">−</button><button id="larger" aria-label="放大原图">＋</button><button id="natural">原大</button><button id="fit">适合窗口</button><button id="close">关闭</button></div><div id="zoomBody"><img id="zoomed" alt="放大查看" draggable="false"></div></dialog>
+<output id="toast" role="status" hidden></output>
+<script src="观水法/回读.js"></script><script src="观水法/光照.js"></script><script src="观水法/投影.js"></script><script src="观水法/图解.js"></script>
+</body>
+</html>
