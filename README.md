@@ -6,7 +6,9 @@
 
 ## 怎样游览
 
-在 **Minecraft Java 版 1.20.1** 中使用存档。将发行页上的 Java 压缩包解压到当前游戏实例的 `saves` 下，保留含 `level.dat` 的那一层文件夹，进入单人游戏。请先备份自己的同名世界。要保留可反复游览的原貌，可以把原始压缩包另存一份。
+初次游览推荐 [下载第 69 版轻装存档](https://github.com/MiemieMethod/Yuanmingyuan/releases/download/v69/Yuanmingyuan_Java_1.20.1_v69_compact.zip)，使用 **Minecraft Java 版 1.20.1**。它保留整幅地形、建筑、展示实体、地图画和全部双向引导。分文件原版留作研究与复查，载入时需要更多内存。见[两版对照与实机测试](docs/轻装版.md)。
+
+解压一次，把含有 `level.dat` 的 `Yuanmingyuan_1860_v69_compact` 文件夹放入当前实例的 `saves`。请保留 `datapacks/three_gardens.zip` 的压缩状态。请另存已有的同名世界，避免覆盖自己的修改。
 
 - `/function ymy:menu` 打开总目。
 - `/function ymy:geo/g0001` 到大宫门阶前，`/function ymy:geo/r0001` 查建造取舍。

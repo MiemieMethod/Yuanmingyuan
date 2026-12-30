@@ -1,0 +1,58 @@
+{
+  "edition": "v69",
+  "game": "1.20.1",
+  "full": "7e1a4735a259aa54b54768f2ccede6e758894563b5c5e53afd2014232b20a1fc",
+  "compact": "87521f2ce0c9c5f4d6f2f6a0ab4c569669fca2b1c622e6626dee99ab7ed6376a",
+  "compact_bytes": 150215999,
+  "unchanged_world_files": 3685,
+  "unchanged_per_kind": {
+    "data": 3539,
+    "entities": 57,
+    "icon.png": 1,
+    "region": 88
+  },
+  "isolated_function_loading": [
+    {
+      "pack": "path",
+      "memoryGiB": 32,
+      "functions": 390125,
+      "commands": 4833054,
+      "liveHeapMiB": 21358
+    },
+    {
+      "pack": "zip",
+      "memoryGiB": 32,
+      "functions": 57111,
+      "commands": 443253,
+      "liveHeapMiB": 1420
+    },
+    {
+      "pack": "zip",
+      "memoryGiB": 4,
+      "functions": 57111,
+      "commands": 443253,
+      "liveHeapMiB": 1090
+    }
+  ],
+  "decoded_routes": {
+    "both_directions": 4866,
+    "positions": 1322468,
+    "particles": 2561564,
+    "long_tour_positions": 54446,
+    "long_tour_particles": 106102
+  },
+  "singleplayer": {
+    "client": "Java 1.20.1 / Fabric Loader 0.20.1",
+    "heap_MiB": [
+      32768,
+      4096
+    ],
+    "trials_each": 12471,
+    "all_directions_sampled": 4866,
+    "subroutines_sampled": 6834,
+    "matched_particle_rows": 171728,
+    "position_precision": 0.0001,
+    "particle_rows_sha256": "71b81bc312e882bbde21d278ea051333c0735893ff35bed1a31c7947798d6693",
+    "mismatches": 0
+  }
+}
