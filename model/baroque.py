@@ -395,6 +395,9 @@ class Facade(Urn):
         p=c-np.einsum('ijk,ik->ij',R,s)*.5
         q=Rotation.from_matrix(R).as_quat()
         q=np.where(q[:,3:]<0,-q,q)
+        # 石屏与西洋门各锚点的石构线脚改用白石。保留夹门本体、金饰、帷帐和铜鹤。
+        for before,after in [(3, 0), (6, 1)]:
+            m[(b<4) & (g<16) & (m==before)]=after
         rows=[[int(t),int(j),int(k),tidy(r),tidy(w),tidy(x)]for t,j,k,r,w,x in zip(b,g,m,p,s,q)]
         out=dict(rows=rows,anchors=anchors,colors=palette,groups=groups,names=labels,features=self.keys,
                  marks=self.marks,profiles=self.shells,ranges=ranges,dimensions=dimensions,bounds=[4139,64,665,4270,96,719])

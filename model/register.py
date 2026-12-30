@@ -74,7 +74,30 @@ def full_objects62(changes):
         assert zone==expected and any(j==level and v!=w==WATER and abs(u-x0)+abs(z-z0)<=r0 for u,j,z,v,w in all0)
         yield zone,what,all0
 
+def finish_matches(A):
+    # 保存原砌格与饰面格的双向对照，旧堂与院墙限于4种逐格登记的表面施工。
+    logs=CACHE/'finish69.json'
+    if A is None or not logs.is_file():return {}
+    import hashlib
+    ledger=readfile(logs);assert set(ledger)=={'roof69','eaves69','bottom69','lattice69'}
+    panes=readfile(CACHE/'edge62-objects.json')
+    wanted={(u,j,v):w for _,name,edits in panes if name in COURTS68 for u,j,v,b,w in edits if w!=A[v,j-LOW,u]}
+    if not wanted:return {}
+    marks=np.array([(z*144+y-LOW)*W+x for x,y,z in wanted],dtype='i8')
+    found={}
+    for code in ledger:
+        with np.load(CACHE/(code+'.npz'),allow_pickle=False)as f:ed=f['edits']
+        assert len(ed)==ledger[code]['cells'] and hashlib.sha256(ed.tobytes()).hexdigest()==ledger[code]['sha256']
+        ids=(ed[:,2].astype('i8')*144+ed[:,1]-LOW)*W+ed[:,0]
+        for x,y,z,b,w in ed[np.isin(ids,marks,kind='sort')].tolist():
+            key=x,y,z
+            assert key not in found and wanted[key]==b and w==A[z,y-LOW,x]
+            found[key]=(b,w)
+    assert set(found)==set(wanted),list(set(wanted)-set(found))[:5]
+    return found
+
 def structure(rows,A=None):
+    surfaces=finish_matches(A)
     height=np.zeros((L,W),'u1')
     near=[]
     for k in AREAS:
@@ -178,7 +201,11 @@ def structure(rows,A=None):
                 count=0
                 for u,j,v,before,after in changed:
                     if what in COURTS68:
-                        assert after==int(A[v,j-LOW,u]) and before!=after,(what,u,j,v)
+                        assert before!=after,(what,u,j,v)
+                        if after!=int(A[v,j-LOW,u]):
+                            b,w=surfaces[u,j,v]
+                            assert b==after and w==int(A[v,j-LOW,u])
+                            after=w
                     if what in WATERMARK68:
                         assert after==int(A[v,j-LOW,u]) and before!=after
                         if after==WATER and j==WATERMARK68[what][1]:
@@ -186,12 +213,20 @@ def structure(rows,A=None):
                             h[v,u]=max(int(h[v,u]),j)
                             count+=1
                             continue
+                    if (zone,what) in (('enclosure','近春园东邻西汊南折水尾'),('enclosure','近春园东邻西汊过桥南接水')) and j==62 and after==WATER:
+                        assert before!=after and A[v,j-LOW,u]==after and A[v,j+1-LOW,u]!=WATER
+                        h[v,u]=max(int(h[v,u]),j);count+=1
+                        continue
                     if after!=int(A[v,j-LOW,u]) or before==after or j<63 or PLANT[after] or LEAVES[after]:continue
                     if after==WATER:
                         if j!=65:continue
                     elif VACANT[after]:continue
                     h[v,u]=max(int(h[v,u]),j)
                     count+=1
+                if not count and (zone,what)in [('palace','藤影花丛'),('lake','镂月开云'),('north','紫碧山房东麓菜畦与果树')]:
+                    # 单独移栽的片区逐格对应成品，但不把树叶或蕨类当作可站的屋顶。
+                    assert changed and all(b!=w and A[z,y-LOW,x]==w and (PLANT[w]or LEAVES[w]) for x,y,z,b,w in changed)
+                    continue
                 assert count>0,(what,zone)
         np.maximum(height,h,out=height)
         d=cv2.distanceTransform(np.asarray(h==0,'u1'),cv2.DIST_L2,5)

@@ -38,11 +38,13 @@ def tread(u,v,h):
     return (v==11 and abs(u)<=2 and h==0) or (v==10 and u==0 and h==0) or (v==9 and u==0 and h==1) or (6<=v<=8 and abs(u)<=2 and h==2)
 def compare(master):
     out=[];keep=[];fixed=0
+    # 白石表面按逐格记录复读，几何占位仍取原有构件的实底。
+    surface={(x,y,z):sid(w)for x,y,z,w,e in cells()}
     for (x,y,z),part in sorted(footprint().items()):
         if y<71:continue
         val=master[z%512,y-LOW,x%512]
         m=string(val)
-        assert NAME[val]==NAME[sid(part)],(x,y,z,m,part)
+        assert (val==surface[x,y,z] if (x,y,z) in surface else NAME[val]==NAME[sid(part)]),(x,y,z,m,part)
         if NAME[val]=='air':continue
         u,v,h=OX-x,OZ-z,y-71
         if tread(u,v,h):

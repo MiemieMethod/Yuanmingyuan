@@ -2,7 +2,7 @@
 
 从圆明园大宫门向北走，沿前朝中轴穿过正大光明殿，再顺九洲湖岸入园。也可以从下方的景名查起，先看图据，再到 Minecraft 里找同一个位置。
 
-[进入三园漫游](https://miemiemethod.github.io/Yuanmingyuan/)　·　[浏览发行版本](https://github.com/MiemieMethod/Yuanmingyuan/releases)　·　[复查方法](docs/复查.md)
+[进入三园漫游](https://miemiemethod.github.io/Yuanmingyuan/)　·　[全园复核](https://miemiemethod.github.io/Yuanmingyuan/全园复核.html)　·　[浏览发行版本](https://github.com/MiemieMethod/Yuanmingyuan/releases)　·　[复查方法](docs/复查.md)
 
 ## 怎样游览
 
@@ -10,13 +10,14 @@
 
 - `/function ymy:menu` 打开总目。
 - `/function ymy:geo/g0001` 到大宫门阶前，`/function ymy:geo/r0001` 查建造取舍。
+- `/function ymy:court69` 查看本版选线。输入 `/function ywalk:go/3925` 从明春门循夹道向北，或以 `/function ywalk:go/4695` 穿过绿油门、铁门。
 - `/function ywalk:menu` 选择步行路线。途中输入 `/function ywalk:stop` 结束指引。
 
 指令需要游戏内的命令权限。总装文件供 [Archivox](https://github.com/ariamather/Archivox) 使用。两种文件各有用途，Java 存档含游戏内导览、地图画和展示实体，单独导入即可。
 
 ## 版本和依据
 
-第 68 版共登记 2,244 项地物，2,188 项设有到访点。已建 723 项，概括 1,465 项，异期 36 项，留白 20 项。收录 2,301 条双向步行路线。
+第 69 版共登记 2,396 项地物，2,360 项设有到访点。已建 724 项，概括 1,636 项，异期 36 项。收录 2,433 条双向步行路线。
 
 复原目标为 1860 年焚毁前的圆明园、长春园和绮春园。图档的年代和表现方法有差别。样式房绘图、清代图像、地形与遗址调查用于互证。图上隔墙相对的路口或水口会结合其他材料核查。相邻景物可能取自不同阶段，门扇、步级、墙厚、结构收头与陈设常需推拟。阅读时请把“表现”和“依据”分开看。前者指建造状态，后者记录史料支持程度。
 
@@ -29,6 +30,8 @@
 | 场景、地势及合成顺序 | [合成器](model/compose.py) · [分区](model/zones) · [地势](model/earth.py) |
 | 步行碰撞与引导 | [碰撞形状](model/walkshape.py) · [路线](model/walkroute.py) |
 | 发布数据和复查边界 | [复查说明](docs/复查.md) |
+| 本版地物、路线与推拟 | [456 项对照](catalog/本版地物改订.csv) · [132 条新增路线](catalog/一百三十二线.csv) · [原留白](catalog/原留白二十处.csv) |
+| 全园核验与静态模型 | [复核总表](catalog/全园复核摘要.csv) · [重建脚本](tools/rebuild.py) |
 
 ## 本地查阅
 
@@ -38,6 +41,8 @@
 python tools/explore.py 查 正觉寺
 python tools/explore.py 核
 ```
+
+要从源码重建并核对静态模型，可使用 Python 3.12 按[构建说明](docs/复查.md)生成网格。
 
 欢迎通过 Issues 提交更正。带上地物号、游戏版本、坐标和可复查的卷页或公开链接，便于判断图纸异期、地物重名和游戏内遮挡。请勿在议题中上传未获许可的书籍、录像或个人资料。
 

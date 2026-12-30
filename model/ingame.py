@@ -135,7 +135,9 @@ def verify_links(dst):
             circuit_link[n]=hops
         assert len(leg)==4851
     if 'through' in paths:
-        if 'court68' in paths:
+        if 'court69' in paths:
+            from scripts import court69 as cx
+        elif 'court68' in paths:
             from scripts import court68 as cx
         elif 'watergate' in paths:
             from scripts import watergate67 as cx
@@ -152,7 +154,11 @@ def verify_links(dst):
             groups.add('court68')
             assert reports['court68']['functions']==84 and reports['court68']['directions']==420
             more+=reports['court68']['functions']
-        assert len(observed)==(2301 if 'court68' in paths else 2091 if more else 1964) and len(scripts)==7482+1193+reports['encounters']['pages']+1+more and len(chs)==48
+        if 'court69' in paths:
+            groups.add('court69')
+            assert reports['court69']['directions']==264 and reports['court69']['functions']>48
+            more+=reports['court69']['functions']
+        assert len(observed)==(2433 if 'court69' in paths else 2301 if 'court68' in paths else 2091 if more else 1964) and len(scripts)==7482+1193+reports['encounters']['pages']+1+more and len(chs)==48
         actual={k for k in paths if k.split('/')[0] in groups}
         assert set(scripts)==actual
         menu=paths['menu'].read_text('utf8').splitlines()

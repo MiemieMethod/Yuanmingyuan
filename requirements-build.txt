@@ -1,0 +1,8 @@
+numpy==1.26.4
+scipy==1.14.0
+opencv-python-headless==4.11.0.86
+Pillow==12.2.0
+nbtlib==2.0.4
+shapely==2.0.7
+numba==0.60.0
+contourpy==1.2.1

@@ -18,6 +18,16 @@ EPS=1e-7
 
 @lru_cache(1)
 def catalog():
+    # 以数值区间读入三园步行使用的支撑与避让条件。可传入外部碰撞实测表进行复核。
+    if not os.getenv('YMY_SHAPE'):
+        import hashlib
+        file=ROOT/'data/walk-bounds.npz'
+        assert hashlib.sha256(file.read_bytes()).hexdigest()=='9e5cc5f6eb644ee5d051b2ad2e1b29e4440c77e9ea4fec9525f794d827c49670'
+        with np.load(file,allow_pickle=False)as f:
+            index=f['lookup'];coords=f['bounds'];offset=f['starts']
+        assert len(index)==len(NAME)and coords.shape==(689,6)
+        table=[tuple(map(tuple,coords[i:j].tolist()))for i,j in zip(offset,offset[1:])]
+        return tuple(table[r] for r in index)
     sh=[]
     source=ROOT/os.getenv('YMY_SHAPE','tmp/shape27/collision.tsv')
     for line in source.read_text('utf-8').splitlines():

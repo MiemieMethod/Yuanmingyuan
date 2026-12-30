@@ -56,7 +56,10 @@ def make(cache,folder):
                     found.add(world)
                     # Canonical titles stay in reading order in the index. Native
                     # horizontal sign text is placed visually left to right.
-                    assert len([v for v in labels[world] if v])==1
+                    lines=[v for v in labels[world] if v]
+                    if world in ((3071,73,2543),(3377,78,2478)):
+                        assert lines==[('清澄秋爽'if world[0]==3071 else '棲雲閣'),'擬置']
+                    else:assert len(lines)==1
                     names[a,y,z]=[v[::-1] for v in labels[world]]
                 raw=field('',10)+entity(a,y,z,i,names)
                 items.append([a,y,z,base64.b64encode(raw).decode('ascii')])

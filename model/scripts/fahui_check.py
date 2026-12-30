@@ -10,6 +10,7 @@ n=CACHE.name.removeprefix('stage')
 world=ROOT/'tmp'/('edition'+n)/WORLD
 out=ROOT/'tmp'/('audit'+n)/'fahui.json'
 x0,z0,x1,z1=3680,736,3888,864
+sys.path.insert(0,str(ROOT/'scripts'))
 from volume import Volume
 box=Volume(x0,60,z0,x1,124,z1,*sys.argv[1:])
 a=box.grid
@@ -46,12 +47,15 @@ for tag,p,q in [('东楼',(3875,72,823),(3875,80,833)), ('西楼',(3813,72,797),
 top=max(y for y in range(69,124) if block(3796,y,769)!='air')
 assert top==118 and block(3796,top,769)=='lightning_rod'
 assert all(block(3796,y,769)!='air'for y in range(72,119))
-eaves=[]
+eaves=[]; profile={}
+# 分核四个方向。南北两面三层中央为凸筒瓦，东西向保留低檐。
 for y,rad,material in ((82,6,'dark_prismarine_slab'),(85,5,'cut_sandstone_slab'),(94,5,'prismarine_brick_slab'),
                        (97,4,'purpur_slab'),(105,4,'dark_prismarine_slab'),(108,3,'cut_sandstone_slab'),(110,2,'blue_terracotta')):
     for dx,dz in ((0,1),(1,0),(0,-1),(-1,0)):
         row=[block(3796+dx*k,y,769+dz*k) for k in range(8)]
-        assert row[rad]==material and row[rad+1:]==['air']*(7-rad) and 'air' not in row[:rad],(y,rad,dx,dz,row)
+        target={82:'dark_prismarine',85:'smooth_sandstone',105:'prismarine_bricks'}.get(y,material) if dz else material
+        profile.setdefault(str(y),[]).append([dx,dz,target])
+        assert row[rad]==target and row[rad+1:]==['air']*(7-rad) and 'air' not in row[:rad],(y,rad,dx,dz,row)
         if y==110:assert block(3796+dx*2,111,769+dz*2)=='prismarine_brick_stairs'
     eaves.append([y,rad,material])
 assert [e[1]*2+1 for e in eaves]==[13,11,11,9,9,7,5]
@@ -72,7 +76,7 @@ assert len(plaques)==5 and all(r[3]==5 for r in plaques)
 assert [x[2] for x in plaques if x[1]=='普香界']==[[3708,75,804]]
 assert labels['shrines']['count']==276
 summary=dict(grid='Java 1.20.1 Anvil',area=[x0,z0,x1-1,z1-1],trace=trace,columns=columns,links=stairs,
-    tower=dict(centre=[3796,769],floor=72,top=top,height=top+1-72,eaves=eaves,corridor=corridor),
+    tower=dict(centre=[3796,769],floor=72,top=top,height=top+1-72,eaves=eaves,axis=profile,corridor=corridor),
     plates=plaques,tiles=labels['shrines']['count'],sha256=hashlib.sha256(a.tobytes()).hexdigest())
 if len(sys.argv)==3:
     assert json.loads(out.read_text('utf8'))==json.loads(json.dumps(summary))

@@ -389,7 +389,7 @@ def _stage(b, u, v):
         b.fill(x + 5 * sign, 81, z + 12, x + 7 * sign, 84, z + 19, 'air')
         b.fill(x + 5 * sign, 80, z + 12, x + 7 * sign, 80, z + 19, 'spruce_planks')
     _loft_stairs(b, x, z)
-    _tablet(b, x, 78, z - 14, '清音閣', True)
+    _tablet(b, x, 78, z - 14, '春台宣豫', True)
     _well_frame(b, x, z)
     _understage(b, x, z)
     _dressing_rooms(b, x, z)

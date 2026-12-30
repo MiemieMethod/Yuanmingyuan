@@ -1856,12 +1856,322 @@ def build(zones,folder=CACHE/'grid',plants=True):
         status('东峰下的乐泉、乐池与护栏',lay62(hanpond211.CASES,lambda:hanpond211.apply(A,LOW)))
         import hanlane212
         status('沿湖串连两岸与各院的行路',lay62(hanlane212.CASES,lambda:hanlane212.apply(A,LOW)))
+        # 合稿新增的观水法、山冈与沉桥按实高记录，逐格匹配。
+        def lay69(cases,lay):
+            panes=[(zone,label,max(0,x-15),max(0,z-15),A[max(0,z-15):z+16,54-LOW:132-LOW,max(0,x-15):x+16])for zone,label,x,z in cases]
+            old=[view.copy() for _,_,_,_,view in panes]
+            result=lay()
+            for (zone,label,x0,z0,view),pre in zip(panes,old):
+                dz,dy,dx=np.where(view!=pre)
+                assert dx.size,label
+                after=np.column_stack((dx+x0,dy+54,dz+z0,pre[dz,dy,dx],view[dz,dy,dx])).tolist()
+                fresh62.append([zone,label,after])
+            return result
+        import chang205
+        status('畅和堂后两翼与宫门两折',lay69([
+            ('qichun', '畅和堂东北折屋', 2534, 3311),
+            ('qichun', '畅和堂西北屋后出檐', 2468, 3314),
+            ('qichun', '松路花龛', 2468, 3444),
+            ('qichun', '畅和堂东廊南折屋', 2540, 3445),
+        ],lambda:chang205.apply(A,LOW)))
+        import siyi206
+        status('四宜书屋前院灰棚',lay69([
+            ('qichun', '四宜书屋前殿两翼山外灰棚', 2930, 2625),
+            ('qichun', '四宜书屋前殿两翼山外灰棚', 3038, 2625),
+            ('qichun', '四宜书屋两翼横房', 2961, 2625),
+            ('qichun', '四宜书屋两翼横房', 3007, 2625),
+            ('qichun', '四宜书屋配殿背院灰棚', 2940, 2652),
+            ('qichun', '四宜书屋配殿背院灰棚', 3029, 2652),
+            ('qichun', '四宜书屋垂花门西夹院灰棚', 2944, 2695),
+            ('qichun', '四宜书屋垂花门东夹院灰棚', 3015, 2695),
+            ('qichun', '四宜书屋东跨院南角灰棚', 3046, 2698),
+        ],lambda:siyi206.apply(A,LOW)))
+        import qichun207
+        status('含德园西南水门拟额、云溪亭北临水阁',lay69([
+            ('qichun', '清澄秋爽旧水门', 3071, 2543),
+            ('qichun', '栖云阁', 3377, 2484),
+        ],lambda:qichun207.apply(A,LOW)))
+        watergate_labels.extend(qichun207.labels())
+        import qichun208
+        for j208, case208 in enumerate(qichun208.CASES):
+            status(case208[1],lay69([case208],lambda j=j208:qichun208.apply(A,LOW,which=j)))
+        import pingxi219
+        status('平安院西墙小门',lay69(pingxi219.CASES,lambda:pingxi219.apply(A,LOW)))
+        import cui221
+        status('纳翠楼南小间接折廊及楼梯口',lay69(cui221.CASES,lambda:cui221.apply(A,LOW)))
+        import shejoin220
+        status('东路北院三小门沿既成门口',lay69(shejoin220.CASES,lambda:shejoin220.apply(A,LOW)))
+        import sy220
+        status('思永斋前殿阶肩、两翼廊窗与静便趣门阶',lay69(sy220.CASES,lambda:sy220.apply(A,LOW)))
+        import qichun209
+        for j209, case209 in enumerate(qichun209.CASES):
+            status(case209[1],lay69([case209],lambda j=j209:qichun209.apply(A,LOW,which=j)))
+        import river219
+        status('近春园与东邻南界门桥、横河及曲水西尾',lay69(river219.CASES,lambda:river219.apply(A,LOW)))
+        import passage224
+        status('宝莲航接廊补桩与东阶收口',lay69(passage224.CASES224,lambda:passage224.apply(A,LOW)))
+        import shende221
+        status(shende221.NAME,lay69(shende221.CASES,lambda:shende221.apply(A,LOW)))
+        import erlang220
+        status('五福堂西耳院廊口与南墙、五福堂东耳院廊口与南墙',lay69(erlang220.CASES,lambda:erlang220.apply(A,LOW)))
+        import shanjie222
+        status('南街西列尽端两座三间房',lay69(shanjie222.cases(),lambda:shanjie222.apply(A,LOW)))
+        import yun222
+        status('东山腰方亭台心与三面围石',lay69(yun222.CASES,lambda:yun222.apply(A,LOW)))
+        import jigu221
+        status('文源阁内额、屏联及旧书厨',lay69(jigu221.CASES,lambda:jigu221.apply(A,LOW)))
+        watergate_labels.extend(jigu221.labels())
+        import hy221
+        status('海岳开襟平座角下、前后穿堂檐架及南殿补棂',lay69(hy221.CASES,lambda:hy221.apply(A,LOW)))
+        import qichun210
+        for j210, case210 in enumerate(qichun210.CASES):
+            status(case210[1],lay69([case210],lambda j=j210:qichun210.apply(A,LOW,which=j)))
+        import haiframe222
+        status('海晏堂西池双座花框与翼饰',lay69(haiframe222.cases(),lambda:haiframe222.apply(A,LOW)))
+        import zibi222
+        status('紫碧山房东廊夹石磴道',lay69(zibi222.PANES,lambda:zibi222.apply(A,LOW)))
+        import river220
+        status('绮春园东墙外横沟中段接水与短跨',lay69(river220.CASES,lambda:river220.apply(A,LOW)))
+        import passage225
+        status('宫门内三平桥中轴补御河铺底石',lay69(passage225.CASES225,lambda:passage225.apply(A,LOW)))
+        import jiuzhou222
+        status(jiuzhou222.NAME,lay69(jiuzhou222.CASES,lambda:jiuzhou222.apply(A,LOW)))
+        import wan221
+        status('山高水长北船坞东口过水桥、十字亭西小桥、十字亭东三孔板桥',lay69(wan221.CASES,lambda:wan221.apply(A,LOW)))
+        import yuejoin223
+        status('清净地与月地云居南岗两桥为同物',lay69(yuejoin223.CASES,lambda:yuejoin223.apply(A,LOW)))
+        import ping223
+        status('平湖秋月北桥横枨与托木',lay69(ping223.CASES,lambda:ping223.apply(A,LOW)))
+        import anyoujoin222
+        status('安佑宫两小桥东、西岸栏依原白石北栏接续',lay69(anyoujoin222.CASES,lambda:anyoujoin222.apply(A,LOW)))
+        import ruyu222
+        status('如园至对街界北复道与狮子林阁前鱼箱',lay69(ruyu222.CASES,lambda:ruyu222.apply(A,LOW)))
+        import qichun211
+        for j211, case211 in enumerate(qichun211.CASES):
+            status(case211[1],lay69([case211],lambda j=j211:qichun211.apply(A,LOW,which=j)))
+        import yuanqiao223
+        status('万花阵南偏西桥与东桥护肩',lay69(yuanqiao223.cases(),lambda:yuanqiao223.apply(A,LOW)))
+        import fish223
+        status('鱼跃鸢飞北桥朱边下浅沿',lay69(fish223.PANES,lambda:fish223.apply(A,LOW)))
+        import songbridge221
+        status('松风萝月东临湖楼背汊短桥',lay69(songbridge221.CASES,lambda:songbridge221.apply(A,LOW)))
+        import passage226
+        status('鉴碧亭方岛驳岸',lay69(passage226.CASES226,lambda:passage226.apply(A,LOW)))
+        import offices223
+        status(offices223.NAME,lay69(offices223.CASES,lambda:offices223.apply(A,LOW)))
+        import chun222
+        status('静知春事佳、自远轩',lay69(chun222.CASES,lambda:chun222.apply(A,LOW)))
+        import lian224
+        status('濂溪乐处西北外河斜桥',lay69(lian224.CASES,lambda:lian224.apply(A,LOW)))
+        import qin224
+        status('聚远楼上层与东坡小瀑（可撤换）',lay69(qin224.CASES,lambda:qin224.apply(A,LOW)))
+        import ritian223
+        status('日天琳宇西南斜桥及东水口',ritian223.capture(lay69,fresh62,lambda:ritian223.apply(A,LOW)))
+        import tong223
+        status('长春园澹1木栏盖板及含经堂三处桥口',lay69(tong223.CASES,lambda:tong223.apply(A,LOW)))
+        import qichun212
+        for j212, case212 in enumerate(qichun212.CASES):
+            status(case212[1],lay69([case212],lambda j=j212:qichun212.apply(A,LOW,which=j)))
+        import guanshui224
+        status('观水法白石五屏与斜门回篱',guanshui224.install(A,LOW,lay69,fresh62))
+        import wenjoin224
+        status('问津西南斜桥与濂溪乐处西北斜桥同位',lay69(wenjoin224.CASES,lambda:wenjoin224.apply(A,LOW)))
+        import song222
+        status('东溪扇形廊屋与接秀旧院三处陈设',lay69(song222.CASES,lambda:song222.apply(A,LOW)))
+        import passage227
+        status('弓形内河桥址两侧铺底及桩脚砖基',lay69(passage227.CASES227,lambda:passage227.apply(A,LOW)))
+        import mingyu224
+        status(mingyu224.NAME,lay69(mingyu224.CASES,lambda:mingyu224.apply(A,LOW)))
+        import xing223
+        status('杏花春馆东南木桥、杏花春馆西北木桥、杏花春馆南河桥',lay69(xing223.CASES,lambda:xing223.apply(A,LOW)))
+        import men225
+        status('绿油门与铁门对座抱框及上槛',lay69(men225.CASES,lambda:men225.apply(A,LOW)))
+        import wan225
+        status('接秀南口桩肩、南屏东桥转角及秀清村曲桥短枋',lay69(wan225.CASES,lambda:wan225.apply(A,LOW)))
+        import houwu224
+        status('西跨院后小屋与东厢外另一列库房',houwu224.capture(lay69,fresh62,lambda:houwu224.apply(A,LOW)))
+        import fold224
+        status('法慧寺两口折板及玉玲珑馆北堤桥肩',lay69(fold224.CASES,lambda:fold224.apply(A,LOW)))
+        import qichun213
+        for j213, case213 in enumerate(qichun213.CASES):
+            status(case213[1],lay69([case213],lambda j=j213:qichun213.apply(A,LOW,which=j)))
+        import fangqiao225
+        status('方湖北沟石桥两岸放脚',lay69(fangqiao225.cases(),lambda:fangqiao225.apply(A,LOW)))
+        import sanzhai225
+        status('堂南与湖岸三处题名陈设',lay69(sanzhai225.PANES,lambda:sanzhai225.apply(A,LOW)))
+        import huixin223
+        status('水坞南口桥依同稿',lay69(huixin223.CASES,lambda:huixin223.apply(A,LOW)))
+        import passage228
+        status('文源阁门前石桥两端外撇',lay69(passage228.CASES228,lambda:passage228.apply(A,LOW)))
+        import dong225
+        status(dong225.NAME,lay69(dong225.CASES,lambda:dong225.apply(A,LOW)))
+        import tan224
+        status('坦坦荡荡东南木板桥及六处旧桥纵梁',lay69(tan224.CASES,lambda:tan224.apply(A,LOW)))
+        import cross226
+        status('若帆石桥四端护脚和北田短渡两岸承梁',lay69(cross226.CASES,lambda:cross226.apply(A,LOW)))
+        import qu226
+        status('曲院风荷西堤横桥',lay69(qu226.CASES,lambda:qu226.apply(A,LOW)))
+        import bitong225
+        status('书院东北斜桥与村庄房东北短桥',bitong225.capture(lay69,fresh62,lambda:bitong225.apply(A,LOW)))
+        import fold225
+        status('思永斋西南折板及畅和堂两桥',lay69(fold225.CASES,lambda:fold225.apply(A,LOW)))
+        import qichun214
+        for j214, case214 in enumerate(qichun214.CASES):
+            status(case214[1],lay69([case214],lambda j=j214:qichun214.apply(A,LOW,which=j)))
+        import haoqiao226
+        status('四宜书屋两园及浩然亭东垣外桥',lay69(haoqiao226.cases(),lambda:haoqiao226.apply(A,LOW)))
+        import zimen226
+        status('西池横墙、水栅连至山肩',lay69(zimen226.CASES,lambda:zimen226.apply(A,LOW)))
+        import chun224
+        status('天心水面殿南两汊短桥',lay69(chun224.CASES,lambda:chun224.apply(A,LOW)))
+        import folojoin229
+        status('月地云居西河木板桥补板下承木，接西偏院至刘猛将军庙',lay69(folojoin229.CASES,lambda:folojoin229.apply(A,LOW)))
+        import qing226
+        status(qing226.NAME,lay69(qing226.CASES,lambda:qing226.apply(A,LOW)))
+        import petal225
+        status('镂月开云花石与松院',lay69(petal225.CASES,lambda:petal225.apply(A,LOW)))
+        import listen227
+        status('万方仙楼西窗廊榻与引见楼两翼四缝槅扇',lay69(listen227.CASES,lambda:listen227.apply(A,LOW)))
+        import yin227
+        status('夹镜鸣琴横眉、南屏亭臂端枋与活画舫篷窗挑托',lay69(yin227.CASES,lambda:yin227.apply(A,LOW)))
+        import ztimber226
+        status('中和堂前穿廊、迎晖殿宝座和后殿西间围床按同组实格复走',lay69(ztimber226.CASES,lambda:ztimber226.apply(A,LOW)))
+        import fold226
+        status('延清堂台明与散水',lay69(fold226.CASES,lambda:fold226.apply(A,LOW)))
+        import qichun215
+        for j215, case215 in enumerate(qichun215.CASES):
+            status(case215[1],lay69([case215],lambda j=j215:qichun215.apply(A,LOW,which=j)))
+        import shuangbi227
+        status('大水法两翼照南墙回折',shuangbi227.install(A,LOW,lay62))
+        import lian227
+        status('濂溪南岸廊庙与舫首',lay69(lian227.PANES,lambda:lian227.apply(A,LOW)))
+        import zilink225
+        status('暗渠与西响水不改出水位置',lay69(zilink225.CASES,lambda:zilink225.apply(A,LOW)))
+        import doujoin230
+        status('多稼如云后墙与新檐相接',lay69(doujoin230.CASES,lambda:doujoin230.apply(A,LOW)))
+        import chao227
+        status(chao227.NAME,lay69(chao227.CASES,lambda:chao227.apply(A,LOW)))
+        import shade226
+        status('随安室及东套殿与藤影花丛',lay69(shade226.CASES,lambda:shade226.apply(A,LOW)))
+        import zao228
+        status('藻园履吉斋、溜琴亭与书屋后方池',zao228.register(lay62,A,LOW))
+        import mi228
+        status('藏密楼南牖与观澜堂石帮短栏',lay69(mi228.CASES,lambda:mi228.apply(A,LOW)))
+        import xichang227
+        status('同乐园看楼后场与永日堂、抱朴草堂',xichang227.capture(lay69,fresh62,lambda:xichang227.apply(A,LOW)))
+        import fold227
+        status('东厢阅案、鹤安斋题面与鉴园阶脚',lay69(fold227.CASES,lambda:fold227.apply(A,LOW)))
+        import qichun216
+        for j216, case216 in enumerate(qichun216.CASES):
+            status(case216[1],lay69([case216],lambda j=j216:qichun216.apply(A,LOW,which=j)))
+        import returns228
+        status('远瀛观',lay69(returns228.cases(),lambda:returns228.apply(A,LOW)))
+        import beilu228
+        status('小匡庐内券与北路庭圃、水轩',lay69(beilu228.PANES,lambda:beilu228.apply(A,LOW)))
+        import gong226
+        status('东西转角朝房南沟两处平跨及挂甲屯平安园茶楼',lay69(gong226.CASES,lambda:gong226.apply(A,LOW)))
+        import feiyunjoin231
+        status('飞云轩两山同位四幅按一组挂设',lay69(feiyunjoin231.CASES,lambda:feiyunjoin231.apply(A,LOW)))
+        import qin228
+        status(qin228.NAME,lay69(qin228.CASES,lambda:qin228.apply(A,LOW)))
+        import study227
+        status('养素书屋、御兰芬及素心堂',lay69(study227.CASES,lambda:study227.apply(A,LOW)))
+        import hui229
+        status('汇芳书院南窗几席和翠照轩阶松',hui229.register(lay62,A,LOW))
+        import mei229
+        status('畅襟楼五诗楣幅与澄虚榭内幔',lay69(mei229.CASES,lambda:mei229.apply(A,LOW)))
+        import kuoran228
+        status('廓然大公西斋、楼窗与绮吟堂',kuoran228.capture(lay69,fresh62,lambda:kuoran228.apply(A,LOW)))
+        import fold228
+        status('长春园补记 R228',lay69(fold228.CASES,lambda:fold228.apply(A,LOW)))
+        import zqichun217
+        status('中和堂前穿廊、迎晖殿宝座和后殿西间围床按同组实格复走',lay69(zqichun217.CASES,lambda:zqichun217.apply(A,LOW)))
+        import eastedge229
+        status('方河东端两岸树行与沿石',lay69(eastedge229.cases(),lambda:eastedge229.apply(A,LOW)))
+        import tinghua229
+        status('静香屋、课农轩与玉兰堂花木',lay69(tinghua229.PANES,lambda:tinghua229.apply(A,LOW)))
+        import ruo227
+        status('耕云堂溪前石栏泊阶、碧澜亭绨几与清旷楼庭竹',lay69(ruo227.CASES,lambda:ruo227.apply(A,LOW)))
+        import passage232
+        status('西廊花台和水法、阁藏双卷、小香幢佛供',lay69(passage232.CASES232,lambda:passage232.apply(A,LOW)))
+        import shou229
+        status(shou229.NAME,lay69(shou229.CASES,lambda:shou229.apply(A,LOW)))
+        import court228
+        status('同道堂及同道堂戏台',lay69(court228.CASES,lambda:court228.apply(A,LOW)))
+        import fo230
+        status('日天琳宇两前楼内额联板与主像',fo230.register(lay62,A,LOW))
+        import qing230
+        status('澄虚榭南翼书格与案卷',lay69(qing230.CASES,lambda:qing230.apply(A,LOW)))
+        import backstage229
+        status('同乐园五间楼北廊与舍卫城湛然室后檐',backstage229.capture(lay69,fresh62,lambda:backstage229.apply(A,LOW)))
+        import fxljoin229
+        status('六间佛格端部退入原柜，灯座旁的柜板和矮墙已落实，按六处旧座实样各嵌两格',lay69(fxljoin229.CASES,lambda:fxljoin229.apply(A,LOW)))
+        import qichun218
+        for j218, case218 in enumerate(qichun218.CASES):
+            status(case218[1],lay69([case218],lambda j=j218:qichun218.apply(A,LOW,which=j)))
+        import detail230
+        status('西弧廊与西角楼',lay69(detail230.cases(),lambda:detail230.apply(A,LOW)))
+        import neiyan230
+        status('北三间与岚镜舫内檐',lay69(neiyan230.PANES,lambda:neiyan230.apply(A,LOW)))
+        import fu228
+        status('文源阁北池双口及绕碑亭伏沟',lay69(fu228.CASES,lambda:fu228.apply(A,LOW)))
+        import passage233
+        status('泉石自娱西梢南窗与东三间北窗两短座',lay69(passage233.CASES233,lambda:passage233.apply(A,LOW)))
+        import ting230
+        status(ting230.NAME,lay69(ting230.CASES,lambda:ting230.apply(A,LOW)))
+        import suite229
+        status('九洲清晏西套殿',lay69(suite229.CASES,lambda:suite229.apply(A,LOW)))
+        import yan231
+        status('晏安殿内额与东起第二间改样',yan231.register(lay62,A,LOW))
+        import fu231
+        status('西北方亭楼西墙贴落',lay69(fu231.CASES,lambda:fu231.apply(A,LOW)))
+        import sits230
+        status('同乐园正楼两层檐柱、侧槛与多宝阁门内收扇',sits230.capture(lay69,fresh62,lambda:sits230.apply(A,LOW)))
+        import fold230
+        status('长春园补记 R230',lay69(fold230.CASES,lambda:fold230.apply(A,LOW)))
+        import qichun219
+        for j219, case219 in enumerate(qichun219.CASES):
+            status(case219[1],lay69([case219],lambda j=j219:qichun219.apply(A,LOW,which=j)))
+        import detail231
+        status('阵心圆亭',lay69(detail231.cases(),lambda:detail231.apply(A,LOW)))
+        import cunju231
+        status('北村宅院拾遗',lay69(cunju231.PANES,lambda:cunju231.apply(A,LOW)))
+        import tian229
+        status('田西伏沟',lay69(tian229.CASES,lambda:tian229.apply(A,LOW)))
+        import passage234
+        status('含经堂东牌楼甬道与南库折道',lay69(passage234.CASES234,lambda:passage234.apply(A,LOW)))
+        import noyat231
+        status(noyat231.NAME,lay69(noyat231.CASES,lambda:noyat231.apply(A,LOW)))
+        import leaf230
+        status('同道堂北平台房及同道堂扮戏房',lay69(leaf230.CASES,lambda:leaf230.apply(A,LOW)))
+        import lotus232
+        status('洛伽胜境下层原像、同乐园正楼西梢书格与花神庙旧松',lotus232.register(lay62,A,LOW))
+        import fu232
+        status('深柳卷帘、两处石作与东岸台肩',lay69(fu232.CASES,lambda:fu232.apply(A,LOW)))
+        import close231
+        status('西穿堂回栏、清音阁三额、文源阁柱联与安佑宫龛雕',lay69([close231.CASES[0],(*close231.CASES[1][:2],1932,1321),(*close231.CASES[2][:2],1478,752),close231.CASES[3]],lambda:close231.apply(A,LOW)))
+        watergate_labels.extend(close231.labels())
+        import fold231
+        status('长春园补记 R231',lay69(fold231.CASES,lambda:fold231.apply(A,LOW)))
+        import qichun220
+        for j220, case220 in enumerate(qichun220.CASES):
+            status(case220[1],lay69([case220],lambda j=j220:qichun220.apply(A,LOW,which=j)))
+        import detail232
+        status('海晏堂两水车房及锡海台下二十窗',lay69(detail232.cases(),lambda:detail232.apply(A,LOW)))
+        import shuzhai232
+        status('北面斋隔双匣、庵内供案与村北汲具',lay69(shuzhai232.PANES,lambda:shuzhai232.apply(A,LOW)))
+        import lan230
+        status('长岛钟亭、田字房西南桥北岸棚屋与水阶、近春园南横水西段和东邻西汊',lay69(lan230.CASES,lambda:lan230.apply(A,LOW)))
+        import passage235
+        status('线法山门础、六角亭接石与南垣门框',lay69(passage235.CASES235,lambda:passage235.apply(A,LOW)))
         jsonout(CACHE/'edge62-objects.json',fresh62)
         jsonout(CACHE/'edge66-real.json',bank66)
         import threshold66
         extra66=threshold66.apply(A,LOW)
         jsonout(CACHE/'extra66.json',extra66)
         status('墙门接路及草缝收肩',len(extra66),sum(map(len,extra66.values())))
+        import finish69
+        status('湖床、檐口与瓦陇',finish69.apply(A,LOW,CACHE,check))
     marks=adjust(A,m)
     jsonout(folder/'visits.json',marks)
     plaques=[v for name in zones for v in data(name).get('labels',[])]+watergate_labels

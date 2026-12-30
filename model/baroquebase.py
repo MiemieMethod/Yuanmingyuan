@@ -18,9 +18,11 @@ def footprint():
     return b.blocks
 def compare(master):
     out=[];fixed=[]
+    # 白石表面按逐格记录复读，几何占位仍取原有构件的实底。
+    surface={(x,y,z):sid(w)for x,y,z,w,e in cells()}
     for (x,y,z),part in sorted(footprint().items()):
         val=master[z%512,y-LOW,x%512];m=string(val)
-        assert NAME[val]==NAME[sid(part)] and NAME[val]not in ('water','air','cave_air','barrier'),(x,y,z,m,part)
+        assert val==surface[x,y,z] and NAME[val]not in ('water','air','cave_air','barrier'),(x,y,z,m,part)
         k=1 if x>OX else -1
         if z<BZ-7:
             a,v=map(abs,uv(k,x,z));h=y-DECK
