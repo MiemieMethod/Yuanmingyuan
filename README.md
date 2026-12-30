@@ -2,7 +2,7 @@
 
 从圆明园大宫门向北走，沿前朝中轴穿过正大光明殿，再顺九洲湖岸入园。也可以从下方的景名查起，先看图据，再到 Minecraft 里找同一个位置。
 
-[浏览发行版本](https://github.com/MiemieMethod/Yuanmingyuan/releases)　·　[复查方法](docs/复查.md)
+[进入三园漫游](https://miemiemethod.github.io/Yuanmingyuan/)　·　[浏览发行版本](https://github.com/MiemieMethod/Yuanmingyuan/releases)　·　[复查方法](docs/复查.md)
 
 ## 怎样游览
 
