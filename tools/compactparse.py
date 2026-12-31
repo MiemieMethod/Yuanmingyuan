@@ -6,7 +6,7 @@ import hashlib, math, re
 
 WORLD = "Yuanmingyuan_1860_v70"
 PREFIX = "data/ywalk/functions/"
-SOURCE_SHA256 = "2214223aeed02c3a0b2115c222606edc0599808995c5a7fc6fbc85d5490cee99"
+SOURCE_SHA256 = "03ff498e91eff6ae0f7e0cdc119f0440ab06aad5e63fa5258a1852d01e4f4131"
 LONG = re.compile(
     r"^data/ymy/functions/((?:circuit|crossing|through)/[a-z_]+)/local/(\d+)\.mcfunction$"
 )
