@@ -16,13 +16,21 @@ def make(i,row,scene):
     b,g,m,p,s,q=row
     anchor=scene['anchors'][b]
     size,height=scene["dimensions"][b]
-    return C(dict(id=S('minecraft:block_display'),UUID=IntArray(struct.unpack('>iiii',ident(i).bytes)),
+    entity=C(dict(id=S('minecraft:block_display'),UUID=IntArray(struct.unpack('>iiii',ident(i).bytes)),
         Tags=L[S]([S(NS),S(NS+'_group'+str(b+1)),S(NS+'_part'+str(g))]),Pos=ship.dbl(anchor),
         Motion=ship.dbl([0.,0.,0.]),Rotation=ship.flt([0.,0.]),OnGround=Byte(0),Fire=nb.Short(-1),Silent=Byte(1),
         Invulnerable=Byte(1),NoGravity=Byte(1),billboard=S('fixed'),width=Float(size),height=Float(height),
         shadow_radius=Float(0),shadow_strength=Float(0),view_range=Float(ranges[b]),
         block_state=C(dict(Name=S('minecraft:'+palette[m][0]))),transformation=C(dict(translation=ship.flt(p),
             scale=ship.flt(s),left_rotation=ship.flt(q),right_rotation=ship.flt([0.,0.,0.,1.])))))
+    # 这些室外浅色石件的展示锚点位于台基内，按露天漫射光取样。
+    # 只指定天光通道，昼夜变化仍由游戏渲染。铜器、绸饰和植物沿用实际采光。
+    pale = {'smooth_quartz', 'quartz_block', 'quartz_pillar', 'bone_block',
+            'calcite', 'polished_diorite', 'smooth_sandstone', 'cut_sandstone'}
+    if b + 1 in (1, 2, 3, 4) and palette[m][0] in pale:
+        entity['brightness'] = C({'sky': nb.Int(15), 'block': nb.Int(0)})
+    return entity
+
 def vol(z):return f'r.8.{z}.mca'
 def read(buf,z):
     cells=defaultdict(list);seen=set();detail={};used={0,1}
