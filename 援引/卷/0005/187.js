@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,187,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"187":[{"loc":"图164","note":"福台中央的井口周围另画出窄格，旁侧为梯口。图中的木架与通行空间可以分开看。","img":["0005-187-97629c3bff5",355,386,true]}]}});

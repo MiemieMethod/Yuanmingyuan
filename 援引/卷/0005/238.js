@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,238,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"238":[{"loc":"横碧轩与虹桥段","note":"横碧轩前后都有廊。虹桥越水接向清淑斋，诗中还写到舟行桥下和桥上的藤架。"}]}});

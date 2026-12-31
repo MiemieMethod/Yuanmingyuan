@@ -1,0 +1,1 @@
+window.GardenLeaf.load(142,1,{"meta":{"title":"四十景画谱 · 合册第83页","creator":"水粉画本 · 清代"},"kind":"art","pages":{"1":[{"loc":"水粉本画心 · 合册第 83 页","img":["a0059-083",1779,1544,true],"plate":"画本/w20.webp"}]}});

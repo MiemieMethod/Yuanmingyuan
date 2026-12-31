@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,123,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"123":[{"loc":"图104","note":"林下地势中低旁高，与西池绕山向东的记述相合。现地照片不能量出旧沟的深度。","img":["0005-123-0ebf9c76938",463,329,true]}]}});

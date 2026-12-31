@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,200,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"200":[{"loc":"页末·如园遗址说明","note":"东山脚下仍留有护山青石。护脚所在有助于辨认原来的山脚，山顶亭榭的位置还要对照旧图。"}]}});

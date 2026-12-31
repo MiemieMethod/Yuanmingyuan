@@ -1,0 +1,1 @@
+window.GardenLeaf.load(6,76,{"meta":{"title":"名家眼中的圆明园","creator":"侯仁之等著","publisher":"文化艺术出版社","year":"2007"},"kind":"book","pages":{"76":[{"loc":"印页70左栏","note":"多稼如云正宇五间，前有芰荷香，东南有湛绿室。墙外紧邻田畴，能看出厅堂与观稼视线的关系。"}]}});

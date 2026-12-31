@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,181,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"181":[{"loc":"右图对联上端","note":"两条竖板上方各有提钮。文源阁只取悬挂形式，联文另有出处。","img":["0571-181-1e5df270f43",1046,351,true]}]}});

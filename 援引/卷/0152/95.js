@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,95,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"95":[{"loc":"图2·临水基址","note":"岸边残留转折的砌石，近处散有大块石料。图注所指是水木明瑟南面基址，未细分亭榭各角。","img":["0152-095-7f63a7b5ede",1061,627,true]}]}});

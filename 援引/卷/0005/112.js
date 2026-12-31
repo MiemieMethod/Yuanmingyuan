@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,112,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"112":[{"loc":"图93","note":"岸边石帮向外微曲，顶上压着一层长石。遗迹可辨舫基的边缘。","keys":["objects543"],"img":["0005-112-e94951d602c",551,215,true]},{"loc":"接秀山房首段","note":"本页依早画说明曲廊如何连到方亭和楼屋，楼名与下一页所引旧记的方向有出入。","keys":["objects556","objects563"]}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,491,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"491":[{"loc":"石屏左翼","note":"从大水法朝南看，树篱在屏外延伸到门口，中间隔着方塔和修剪成层的盆树。","img":["0573-491-3c9162c4ebb",2357,1800,true]}]}});

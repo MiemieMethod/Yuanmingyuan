@@ -1,0 +1,1 @@
+window.GardenLeaf.load(6,114,{"meta":{"title":"名家眼中的圆明园","creator":"侯仁之等著","publisher":"文化艺术出版社","year":"2007"},"kind":"book","pages":{"114":[{"loc":"印页108中央区园景段","note":"春泽斋、生冬室与卧云轩沿南北一线布置，中间穿插水面。沿轴看去，屋宇隔水相望，这条轴线本身并不标示水门。","keys":["objects949","objects952","objects955","objects964"]},{"loc":"印页108首段","note":"从两边的湖面或岸上都能望见仙人剪影。承露台立在其间，将两个水面联系起来。","keys":["objects997"]}]}});

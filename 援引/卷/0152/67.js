@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,67,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"67":[{"loc":"印81·图4","note":"水面贴近殿基，岸石露出水面的高度参差。可比对岸边质感，响水的落差另考。","img":["0152-067-3030b64553b",788,412,true]}]}});

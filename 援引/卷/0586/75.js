@@ -1,0 +1,1 @@
+window.GardenLeaf.load(586,75,{"meta":{"title":"圆明园格局详解","creator":"刘庭风、苗哺雨","publisher":"中国建材工业出版社","year":"2022"},"kind":"book","pages":{"75":[{"loc":"图3-7下方·来水","note":"两路来水先在藻园外会合，过高水闸后才经西南角的进水闸入园。两闸沿河分设。","keys":["objects64","objects219","objects1795"]},{"loc":"图3-7下方·去水","note":"园中支流汇入福海，再绕行长春园。东北角七孔闸是水流通向清河的一处出口。","keys":["objects739","objects1185"]}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(11,0,{"meta":{"title":"圆明园原貌图","creator":"中国圆明园学会监制","publisher":"学苑出版社"},"kind":"book","pages":{"0":[{"loc":"图左缘","note":"西墙门楼与墙内山脚靠得很近，往北可见园墙转角。侧照能帮助辨认门的朝向，无法直接量距。","img":["0011-000-16b0ca80e75",245,216,true]}]}});

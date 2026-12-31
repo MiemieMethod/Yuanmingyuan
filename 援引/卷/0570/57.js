@@ -1,0 +1,1 @@
+window.GardenLeaf.load(570,57,{"meta":{"title":"城市记忆·老图像：昔日的夏宫圆明园","creator":"刘阳著","publisher":"学苑出版社","year":"2005"},"kind":"book","pages":{"57":[{"loc":"紫碧山房后殿段","note":"书中写五间后殿内设仙楼，东次间有床，供皇帝休息。两处陈设同在一殿。"}]}});

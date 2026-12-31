@@ -1,0 +1,1 @@
+window.GardenLeaf.load(122,1,{"meta":{"title":"四十景画谱 · 合册第63页","creator":"水粉画本 · 清代"},"kind":"art","pages":{"1":[{"loc":"水粉本画心 · 合册第 63 页","img":["a0059-063",1748,1557,true],"plate":"画本/w13.webp","note":"水粉题作萬芳安和。桥数与室内格局按后期证据取舍。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,109,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"109":[{"loc":"《长春仙馆》西半","note":"山石之间留出弯曲小径，低栏通往树后。这段早景没有标出随安室后添水法的位置。","img":["0573-109-afb38a9347a",824,537,true]}]}});

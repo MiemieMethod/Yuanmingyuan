@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,151,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"151":[{"loc":"澡身浴德·左栏","note":"澄虚榭向东临湖，平台有石阶伸入水中，乘船可往蓬岛。溪山罨画另在北侧高台。","keys":["objects506","objects509","objects510"]},{"loc":"右栏·深柳读书堂","note":"从堂东沿游廊向南折至湖边，廊尽头的方亭题望瀛洲。昆仑石立在亭旁。","keys":["objects514","objects517"]}]}});

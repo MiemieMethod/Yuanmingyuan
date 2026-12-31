@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,72,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"72":[{"loc":"印86·左栏中段","note":"乘船溯桃花溪入园，须穿过青石架成的桃花洞。洞是水路的一段，也把洞外溪岸与内景隔开。","keys":["filmG0269","objects269","filmG0274","objects274"]},{"loc":"印86·左栏下段至右栏上段","note":"全璧堂在南端封闭院内，恒春堂所在的戏台院居中。两院分别用于居住和看戏。","keys":["objects270","objects271"]}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,346,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"346":[{"loc":"后楼东侧","note":"一段纵墙从后楼旁伸出，东边另有一排低檐屋。山坡下的偏院与正院隔开。","img":["0573-346-c53427b95d9",2298,1459,true]}]}});

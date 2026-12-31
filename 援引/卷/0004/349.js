@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,349,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"349":[{"loc":"首段·小有天园","note":"围墙里用锡制小屋、微型山石和植栽表现园景。三面墙上的湖山画延伸了小院的视野。"}]}});

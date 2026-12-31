@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,147,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"147":[{"loc":"页首","note":"钟楼南面的小木桥与远处九洲清晏隔湖相对，从桥上可以沿这条方向看向对岸。"}]}});

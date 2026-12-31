@@ -1,0 +1,1 @@
+window.GardenLeaf.load(570,58,{"meta":{"title":"城市记忆·老图像：昔日的夏宫圆明园","creator":"刘阳著","publisher":"学苑出版社","year":"2005"},"kind":"book","pages":{"58":[{"loc":"紫碧山房复原图右部","note":"亭子立在岗上，房屋贴山腰展开，墙脚随坡下折。山上亭与水边亭可据高低区分。","keys":["objects411","objects1436"],"img":["0570-058-64246eef45d",846,758,true]},{"loc":"页首果园段","note":"顺木天位于果园偏东处，东西两边各接一座石平桥。","keys":["objects1888"]}]}});

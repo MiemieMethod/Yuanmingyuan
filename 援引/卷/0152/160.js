@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,160,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"160":[{"loc":"洞天深处·左栏","note":"如意馆在皇子居处东北角。书中将这里记为宫廷画院，可核对画院与四所的位置，未细分各间库房。"}]}});

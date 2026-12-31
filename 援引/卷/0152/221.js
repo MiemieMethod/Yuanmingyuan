@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,221,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"221":[{"loc":"图2·海晏堂十二生肖基座","note":"花板与短柱交替排列，下方石沿随池边弯转。可用来判断铜像所在基座的分段。","img":["0152-221-aa4dba97cdc",1065,542,true]}]}});

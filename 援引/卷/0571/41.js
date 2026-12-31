@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,41,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"41":[{"loc":"右下旧影","note":"圆形须弥座立在方台之上，旧影保留了两层交接处。铜人已佚，原高度另见正文。","img":["0571-041-4b8dfb169d2",826,895,true]}]}});

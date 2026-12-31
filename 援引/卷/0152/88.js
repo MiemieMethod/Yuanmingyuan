@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,88,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"88":[{"loc":"多稼如云·右栏","note":"南面是荷池，北面依次为三间前殿和五间正殿。芰荷香题在前殿，多稼如云题在后殿。"}]}});

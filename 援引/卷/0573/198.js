@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,198,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"198":[{"loc":"《上下天光》东翼","note":"角亭落在折桥外突处，桥从亭旁又折回岸边。图中能看清入亭和接岸的两段。","img":["0573-198-68eeda905f9",910,469,true]}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,175,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"175":[{"loc":"海岳开襟·右栏首段","note":"主楼南北各有一座五间配殿，殿前各出三间抱厦。北面檐下题秀挹岑清。"}]}});

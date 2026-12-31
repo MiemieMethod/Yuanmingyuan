@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,180,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"180":[{"quote":"西面的建筑用作皇子读书处","loc":"右栏·洞天深处","note":"东面四所庭院排布整齐，西面读书处有水流穿过。两边的格局有助于辨别后来改建的院落。"}]}});

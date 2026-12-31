@@ -1,0 +1,1 @@
+window.GardenLeaf.load(59,63,{"meta":{"title":"四十景画谱 · 水粉","creator":"水粉画本 · 清代"},"kind":"art","pages":{"63":[{"loc":"水粉本画心","img":["a0059-063",1748,1557,true],"plate":"画本/w13.webp","note":"水粉题作萬芳安和。桥数与室内格局按后期证据取舍。"}]}});

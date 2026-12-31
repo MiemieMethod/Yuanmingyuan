@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,54,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"54":[{"loc":"图1-6-6·卧石下沿","note":"卧石横向铺开，下方石座向内收腰。借现存实例比较石身与座面的宽窄。","img":["0004-054-2b40714cae8",1007,725,true]}]}});

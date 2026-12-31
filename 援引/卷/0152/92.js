@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,92,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"92":[{"loc":"濂溪乐处·左栏末段","note":"知过堂与慎修思永殿相连。堂内墙上挂《知过论》，后殿还记有一对自鸣钟。","keys":["objects350"]},{"loc":"濂溪乐处·右栏下段","note":"岛南花神庙各殿用卷棚悬山顶，正殿供花神牌位。乾隆四十九年又在庙东北添建石舫宝莲航。","keys":["objects354","objects356"]}]}});

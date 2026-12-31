@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,216,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"216":[{"loc":"方外观·两栏上段","note":"方外观上下各三间，底层明间两侧开椭圆窗。书中另考证带文字的圆石，数量和原挂位置尚有争议。","keys":["pts77","filmG0783","objects783"]},{"loc":"右栏下段","note":"五竹亭以木构架配竹饰，原在谐奇趣北面，乾隆三十五年移至方外观南面。两期位置须分开。","keys":["pts157","objects786","objects2161"]}]}});

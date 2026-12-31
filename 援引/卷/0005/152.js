@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,152,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"152":[{"loc":"城垣及藏像考辨","note":"书中将传教士所记的城门、城垣和藏像与遗址比较。全城像数不足以推定各殿的供奉。"}]}});

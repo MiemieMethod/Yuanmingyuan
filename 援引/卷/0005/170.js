@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,170,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"170":[{"loc":"图148","note":"华表下有石座，柱身盘龙向上，柱顶承盘。照片记录的是移存后的石件，可供比照构造。","img":["0005-170-cff7e7333af",227,542,true]}]}});

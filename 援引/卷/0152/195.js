@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,195,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"195":[{"loc":"映清斋·右栏","note":"廊尽头的临水敞厅有三间，题月香水影。往南是上下各五间的晴望楼，陶嘉书屋又在楼西。","keys":["objects653","objects1097","objects1099"]},{"loc":"右栏末段","note":"楼西两处小院名为益思堂和豁如室，都是读书处。文字没有逐一交代屋内陈设。","keys":["objects1098","objects1658"]}]}});

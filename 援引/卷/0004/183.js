@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,183,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"183":[{"quote":"其中设有船坞","loc":"图2-2B-22下方·藻园","note":"山高水长西南的小园里有停放游船的水坞。这里据以辨认船坞用途，棚屋式样仍待别证。"}]}});

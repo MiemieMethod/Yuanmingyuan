@@ -1,0 +1,1 @@
+window.GardenLeaf.load(84,1,{"meta":{"title":"四十景画谱 · 合册第25页","creator":"水粉画本 · 清代"},"kind":"art","pages":{"1":[{"loc":"水粉本画心 · 合册第 25 页","img":["a0059-025",1774,1557,true],"plate":"画本/w39.webp","note":"诗刻本书签作麯院風荷。"}]}});

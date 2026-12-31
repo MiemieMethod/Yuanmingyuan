@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,59,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"59":[{"loc":"霞蔚楼段","note":"从发掘平面看，楼身内凹处有廊，中间另见三间小厅。楼内藏书的记载不能细分到各间。"}]}});

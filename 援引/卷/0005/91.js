@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,91,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"91":[{"loc":"图77","note":"复原平面上，四处天井分作两排，井角各有柱位。两排天井之间留有贯通的空间。","img":["0005-091-223e8f33af0",453,456,true]}]}});

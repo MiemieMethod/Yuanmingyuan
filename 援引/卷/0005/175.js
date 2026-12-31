@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,175,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"175":[{"loc":"页首诗注","note":"乾隆晚年的诗注追记寝宫改为佛堂，可分辨先后用途，未逐间交代改造细节。","keys":["filmG0043","objects43"]},{"loc":"本节末段","note":"文中讨论卷棚和几卷屋顶前后相接的做法，可帮助理解相邻屋面为何有几道起伏。","keys":["objects48","objects49"]}]}});

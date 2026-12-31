@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,398,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"398":[{"loc":"左屏上部","note":"黑漆地上嵌玉字，外围为紫檀框。书载屏高一百零七厘米，曾挂在五福五代堂内。","img":["0571-398-76a64be3909",881,779,true]}]}});

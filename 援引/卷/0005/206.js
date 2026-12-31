@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,206,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"206":[{"loc":"中下部文源阁段","note":"阁身面阔六间，有前后廊，梯间较窄。书中另记楠木书架与藏书，未逐一标出案屏位置。"}]}});

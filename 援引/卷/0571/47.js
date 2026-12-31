@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,47,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"47":[{"loc":"右图座角","note":"侧照可见石座前挑，凹口从正面转至侧面，可同左侧旧照核对。","img":["0571-047-de012af8060",991,856,true]}]}});

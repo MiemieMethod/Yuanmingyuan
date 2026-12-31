@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,80,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"80":[{"loc":"印97·图1","note":"麒麟足下的石座分层收放，腰部内凹，上下刻出莲瓣。座身的轮廓比整像远照更清楚。","img":["0152-080-bc47f4f35ea",921,676,true]}]}});

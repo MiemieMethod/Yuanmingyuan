@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,112,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"112":[{"loc":"四十景图·北远山村局部","note":"村屋沿山脚排开，后方田畦伸向远处。林木把田地和屋舍隔开，农具的位置在画中难以辨认。","img":["0152-112-9fcdc66ca6d",997,812,true]}]}});

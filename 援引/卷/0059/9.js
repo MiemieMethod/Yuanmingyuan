@@ -1,0 +1,1 @@
+window.GardenLeaf.load(59,9,{"meta":{"title":"四十景画谱 · 水粉","creator":"水粉画本 · 清代"},"kind":"art","pages":{"9":[{"loc":"水粉本画心","img":["a0059-009",1779,1551,true],"plate":"画本/w01.webp","note":"题图用早期格局，咸丰时配殿与室内另据后期图档。"}]}});

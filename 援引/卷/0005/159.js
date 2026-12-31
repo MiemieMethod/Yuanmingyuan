@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,159,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"159":[{"loc":"图138","note":"山门前有矮阶，正门两旁各有一道圆拱形轮廓，底部高于正门。","img":["0005-159-fac19abb78c",403,329,true]}]}});

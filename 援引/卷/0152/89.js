@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,89,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"89":[{"loc":"图1·荷花壁瓶","note":"蓝釉衬着粉色荷花，瓶下另有仿木釉座。壁瓶呼应芰荷香的荷池景色。","img":["0152-089-861204a2a31",570,641,true]}]}});

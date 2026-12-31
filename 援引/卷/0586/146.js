@@ -1,0 +1,1 @@
+window.GardenLeaf.load(586,146,{"meta":{"title":"圆明园格局详解","creator":"刘庭风、苗哺雨","publisher":"中国建材工业出版社","year":"2022"},"kind":"book","pages":{"146":[{"loc":"图6-5·勤政亲贤","note":"山岗从院外升起，近处房屋依山展开。旧画可供比较两侧山体和院子的距离。","img":["0586-146-c2c406b6ecb",769,725,true]}]}});

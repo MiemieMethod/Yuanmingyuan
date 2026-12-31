@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,90,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"90":[{"loc":"日天琳宇·右栏中段","note":"佛楼以东有供奉龙王的庙院，山门题瑞应宫。雷神殿是乾隆五十三年添建的。"}]}});

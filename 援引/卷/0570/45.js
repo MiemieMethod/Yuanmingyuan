@@ -1,0 +1,1 @@
+window.GardenLeaf.load(570,45,{"meta":{"title":"城市记忆·老图像：昔日的夏宫圆明园","creator":"刘阳著","publisher":"学苑出版社","year":"2005"},"kind":"book","pages":{"45":[{"loc":"正文末句","note":"山高水长南部的十三所用于收存帐幔和烟火。名称可辨用途，各院房数仍须另考。"}]}});

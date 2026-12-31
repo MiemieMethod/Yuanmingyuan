@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,129,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"129":[{"loc":"图108","note":"三岛隔水相望，主岛前方的石阶直下水面。园记又分述从中岛向西北、东南过桥的走法。","img":["0005-129-917dd0bcfbb",462,315,true]}]}});

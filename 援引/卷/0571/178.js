@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,178,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"178":[{"loc":"上图五供","note":"双耳炉居中，烛台和花瓶各列一对。东配殿借看五供的排列，图中器物未必出自该殿。","img":["0571-178-afc22d44bbe",1788,623,true]}]}});

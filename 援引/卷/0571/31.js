@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,31,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"31":[{"loc":"梅石碑左栏中下段","note":"乾隆三十年重摹，三十二年题诗。青莲朵旁的碑与石成组，移存照里的碑顶和座后来重建。"}]}});

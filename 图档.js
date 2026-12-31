@@ -25,6 +25,7 @@ function showRecord(){
   }
  }
  D.pts.forEach(v=>add(v.refs,v.name,'main-'+v.no));D.objects.forEach(v=>add(v.refs,v.name,'geo-'+v.id));D.copper.forEach(v=>add(v.refs,v.title,'main-'+v.no));
+ D.pts.forEach(v=>{if(v.variant)add(v.variant.refs,v.name+' · 图咏','main-'+v.no)});
  notes.sort((a,b)=>a.leaf-b.leaf);const all=notes.filter(r=>!p||r.leaf===p);
  let index=q('readings');index.replaceChildren();
  const h=q('related');h.textContent=all.length?(p?'本页关联的景物':'本卷关联的景物')+' · '+all.length:'查阅线索';
@@ -39,7 +40,7 @@ function showRecord(){
   q('more').hidden=line>=all.length
  }
  q('more').onclick=more;more();
- const pages=q('pages');pages.replaceChildren();let list=[...new Set(notes.map(r=>r.leaf).filter(Boolean))];
+ const pages=q('pages');pages.replaceChildren();let list=[...new Set(notes.map(r=>r.leaf).concat(Object.keys(window.GardenLeafIndex?.[i]||{}).map(Number)).filter(Boolean))].sort((a,b)=>a-b);
  if(p||list.length>1){
    const N=list.indexOf(p);const slice=list.length>24?(N>=0?list.slice(Math.max(0,N-8),N+8):list.slice(0,16)):list;
    for(let l of [0,...slice]){let lk=link(ref(i,l),l?'P '+l:'全卷','chip');if(p===l)lk.setAttribute('aria-current','page');pages.append(lk)}
@@ -57,7 +58,7 @@ function showRecord(){
  }
  if(!selected.length){
    const t=tag('div','call');
-   const p=tag('p','',w.url?'馆藏及论文原件请在原发布机构查阅。这里保留资料编号和关联的复原记录。':'此处提供书名、卷页号和复原引用。近现代出版物的扫描页及影片未随网页分发。');
+   const p=tag('p','',w.url?'馆藏及论文原件请在原发布机构查阅。这里保留资料编号和关联的复原记录。':'此处提供书名、卷页号和复原引用。有节选的条目可查看局部图、短引与释读，影片按时段定位。');
    t.append(p);plates.append(t)
  }
 }

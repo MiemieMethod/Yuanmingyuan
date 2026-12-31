@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,295,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"295":[{"loc":"图3-2-8·颐和园","note":"图注标的是颐和园山色湖光共一楼。同名楼分属两园，不能据此照片确定圆明园楼身的样子。"}]}});

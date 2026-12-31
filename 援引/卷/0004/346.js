@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,346,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"346":[{"quote":"断桥残雪是一座简单的木板桥","loc":"上段·写意仿景","note":"园内借用西湖景名，桥本身只是简朴的板桥。这里依园内记述选择桥面做法。"}]}});

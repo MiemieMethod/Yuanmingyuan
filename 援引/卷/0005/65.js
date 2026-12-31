@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,65,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"65":[{"loc":"玉兰诗及诗注","note":"玉兰与卧碑同见于题咏，说明碑石和庭树可相互对景，诗句没有给出碑座的准确朝向。"}]}});

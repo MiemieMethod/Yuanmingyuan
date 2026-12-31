@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,144,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"144":[{"loc":"图121上方","note":"旧记把前殿、北楼和东偏龙王殿分开记述。北楼有上下两层，与西北临山的六角楼位置不同。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(6,72,{"meta":{"title":"名家眼中的圆明园","creator":"侯仁之等著","publisher":"文化艺术出版社","year":"2007"},"kind":"book","pages":{"72":[{"loc":"印页66勤政亲贤段","note":"勤政亲贤殿御座后有书《无逸》的石屏，后檐东西壁另陈书迹。看殿内布置时要分清座后与两壁。","keys":["filmG0065","objects65","objects66"]},{"loc":"印页66勤政亲贤段","note":"保和太和殿所记为《圣训四箴》，与勤政亲贤殿的《无逸》石屏分属两殿。具体壁位另考。","keys":["filmG0083","objects83"]}]}});

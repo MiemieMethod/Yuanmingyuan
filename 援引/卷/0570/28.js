@@ -1,0 +1,1 @@
+window.GardenLeaf.load(570,28,{"meta":{"title":"城市记忆·老图像：昔日的夏宫圆明园","creator":"刘阳著","publisher":"学苑出版社","year":"2005"},"kind":"book","pages":{"28":[{"loc":"双图下方正文","note":"纪恩堂匾悬在镂月开云殿内，记的是祖孙三代相聚赏花的旧事。"}]}});

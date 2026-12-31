@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,141,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"141":[{"loc":"页末档案引言","note":"页末交代居园档案的年份为乾隆二十一年，下一页聚远楼与广育宫的行程据此纪年。"}]}});

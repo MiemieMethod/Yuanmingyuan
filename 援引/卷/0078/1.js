@@ -1,0 +1,1 @@
+window.GardenLeaf.load(78,1,{"meta":{"title":"四十景画谱 · 合册第19页","creator":"水粉画本 · 清代"},"kind":"art","pages":{"1":[{"loc":"水粉本画心 · 合册第 19 页","img":["a0059-019",1775,1557,true],"plate":"画本/w34.webp","note":"福海东南一景。绮春园另有别有洞天，见第93号。"}]}});

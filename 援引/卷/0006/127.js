@@ -1,0 +1,1 @@
+window.GardenLeaf.load(6,127,{"meta":{"title":"名家眼中的圆明园","creator":"侯仁之等著","publisher":"文化艺术出版社","year":"2007"},"kind":"book","pages":{"127":[{"loc":"印页121末段","note":"明善等受命勘查各处受损情况。下页所列运料门等处的门扇状态，反映的是查勘时所见。"}]}});

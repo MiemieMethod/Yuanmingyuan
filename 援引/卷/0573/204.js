@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,204,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"204":[{"loc":"《方壶胜境》东半","note":"殿前平台伸出檐下，牌坊立在桥头。可比对抱厦与前面券桥的衔接。","img":["0573-204-3e00a0d914d",1139,967,true]}]}});

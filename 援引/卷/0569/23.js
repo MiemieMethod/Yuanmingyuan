@@ -1,0 +1,1 @@
+window.GardenLeaf.load(569,23,{"meta":{"title":"数字再现圆明园","creator":"郭黛姮、贺艳 主编","publisher":"中西书局","year":"2012"},"kind":"book","pages":{"23":[{"loc":"资料分期第4、5项","note":"书中把道光前期改建设计与咸丰末年总图分列。西跨院小屋的晚期轮廓要以后者复核。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,207,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"207":[{"loc":"谐奇趣·右栏下段","note":"谐奇趣北池比南池小，书中记直径约四米半，三层喷泉配四条铜鱼和四座小喷水塔。池径未分内外。"}]}});

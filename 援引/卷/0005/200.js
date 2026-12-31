@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,200,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"200":[{"loc":"图172","note":"四宜书屋与相邻楼阁分开绘出，廊路连通东西两院。由东院还可转入山间。","img":["0005-200-f4fddc57001",424,257,true]}]}});

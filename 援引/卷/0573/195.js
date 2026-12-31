@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,195,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"195":[{"loc":"右上《规月桥》小图","note":"桥上行廊越过拱顶后转向远岸，可循廊线看出通往池边斋房的方向。","img":["0573-195-a8bbcbf9118",859,561,true]}]}});

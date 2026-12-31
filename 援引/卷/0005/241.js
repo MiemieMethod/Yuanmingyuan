@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,241,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"241":[{"loc":"图203","note":"北墙水门的石券在低处跨水，两脚接岸。券上题刻的位置与园外闸口有别。","img":["0005-241-524718e83de",393,357,true]}]}});

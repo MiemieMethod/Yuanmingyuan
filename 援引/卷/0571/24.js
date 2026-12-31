@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,24,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"24":[{"loc":"右下移存照","note":"鱼尾向上翻卷，鳞片沿身排列。南池取其轮廓，水位另考。","img":["0571-024-a5979459b6f",1046,662,true]}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,125,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"125":[{"loc":"图107","note":"横云堂前后出廊。后檐西端的廊子折向侧口，院内可以从这里绕行。","img":["0005-125-4532bce0641",403,328,true]}]}});

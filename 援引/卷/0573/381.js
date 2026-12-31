@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,381,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"381":[{"loc":"《夹镜鸣琴》御笔中段","note":"诗句把悬瀑、石声和桥边水景联系起来。瀑布在桥的哪一侧，还要参照画页。","img":["0573-381-a5db1a945b4",611,2589,true]}]}});

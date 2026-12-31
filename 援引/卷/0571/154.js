@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,154,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"154":[{"loc":"张若霭画轴中段","note":"两畦秋花之间有路，叠石围住花根，向前逐渐开敞。画意可参照，晚期院墙的界线另考。","img":["0571-154-d8ccfbbac37",1320,973,true]}]}});

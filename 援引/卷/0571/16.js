@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,16,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"16":[{"quote":"唯缺外围方形汉白玉护栏","loc":"安佑宫华表第二段","note":"华表通高约八米，八方座高一百二十四厘米。柱外不另围方栏。"}]}});

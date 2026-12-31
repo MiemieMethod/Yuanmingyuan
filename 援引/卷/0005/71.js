@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,71,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"71":[{"loc":"图56绢本","note":"近山环抱的几座院落前后错开，院墙从林间露出，能看出建筑怎样顺着山势展开。","img":["0005-071-0f815a835a2",443,372,true]}]}});

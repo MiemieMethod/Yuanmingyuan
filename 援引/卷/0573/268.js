@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,268,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"268":[{"loc":"洲南水边","note":"石砌水道从房前折出，两处朱栏横跨其上。以此辨认洲岸与渠的相对方位。","img":["0573-268-f1ddaafcb4a",2254,1727,true]}]}});

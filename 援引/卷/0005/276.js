@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,276,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"276":[{"loc":"舟与桥节第二段","note":"御园行程常在水陆间换乘。书中列举月波舻等舟舆名目，可用来理解桥与水道并用的交通方式。"}]}});

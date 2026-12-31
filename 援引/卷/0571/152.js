@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,152,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"152":[{"loc":"左画下部","note":"直阶从石台正面上达亭前，台下白墙另开小门，栏杆在树旁折转。","img":["0571-152-af6dbf5a012",661,624,true]}]}});

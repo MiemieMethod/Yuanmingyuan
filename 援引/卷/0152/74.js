@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,74,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"74":[{"loc":"印89·图1","note":"层石横向叠放，洞口两侧向内收束。遗址仍能让人辨认水道穿山的位置。","img":["0152-074-9742b071b91",858,613,true]}]}});

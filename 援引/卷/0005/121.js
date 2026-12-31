@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,121,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"121":[{"loc":"图102","note":"台基随水面一折再折，几个凸出的转角清楚可见。上方的复原画面另作比较。","img":["0005-121-f3b28a9bbfd",571,228,true]}]}});

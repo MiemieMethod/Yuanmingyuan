@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,9,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"9":[{"loc":"兽首近照右下","note":"下颌与上唇之间留有明显开口。复原出水处可参照唇边转折，内部水管在照片中看不见。","img":["0573-009-9f90e1ed655",513,795,true]}]}});

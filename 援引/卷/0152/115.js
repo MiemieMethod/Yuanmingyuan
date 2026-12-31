@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,115,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"115":[{"loc":"图1·四宜书屋水道","note":"水道向池面敞开，岸边石块随弯道转折。照片只取岸脚形态，不能用来量船坞净宽。","img":["0152-115-833cae874ca",823,610,true]}]}});

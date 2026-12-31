@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,186,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"186":[{"loc":"图163","note":"台心大井两边各有一段长梯，后部另有较短的梯口。井与梯虽都在楼板上开口，用途不同。","img":["0005-186-7b589fbdec1",355,343,true]}]}});

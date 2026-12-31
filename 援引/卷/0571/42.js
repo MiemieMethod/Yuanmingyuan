@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,42,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"42":[{"loc":"坐石临流亭条右栏上段","note":"屏的正面嵌兰亭图，背面另刻御诗。复原时将屏身与下承须弥座分别计高。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,101,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"101":[{"loc":"《九洲清晏》左幅","note":"高树之间露出前后两层院落，近岸檐口较低。可对照清晖阁周围建筑的遮挡关系。","img":["0573-101-af8eebda263",909,515,true]}]}});

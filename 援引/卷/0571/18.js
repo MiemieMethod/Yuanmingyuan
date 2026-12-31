@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,18,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"18":[{"loc":"下图右侧","note":"石麒麟前足直立，座身分层。书中记其从大宫门移至鸿慈永祜，照片所见是再迁后的陈列。","img":["0571-018-001c44a1aef",689,856,true]}]}});

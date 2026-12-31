@@ -1,0 +1,1 @@
+window.GardenLeaf.load(9,0,{"meta":{"title":"圆明园原貌图","creator":"中国圆明园学会监制","publisher":"学苑出版社"},"kind":"book","pages":{"0":[{"loc":"绮春园正觉寺段","note":"寺院中轴以东有一道窄长夹院，北段可见分隔。此处可对照僧房与主院的界线。","img":["0009-000-eb6da9fbc57",192,150,true]}]}});

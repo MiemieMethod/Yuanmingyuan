@@ -1,0 +1,1 @@
+window.GardenLeaf.load(569,95,{"meta":{"title":"数字再现圆明园","creator":"郭黛姮、贺艳 主编","publisher":"中西书局","year":"2012"},"kind":"book","pages":{"95":[{"quote":"后廊内没有炕坑","loc":"页右说明东梢间的一段","note":"东梢间后廊没有炕坑，房间与廊间还隔着外墙。板墙上的两扇门留给仆役出入。"}]}});

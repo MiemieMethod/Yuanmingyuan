@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,272,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"272":[{"loc":"御园赏荷节上半页","note":"多稼如云的芰荷香亭前有荷塘，长堤、溪流和小山围绕水面。这里可核亭前视野与周围地势。"}]}});

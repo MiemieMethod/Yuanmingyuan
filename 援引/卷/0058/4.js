@@ -1,0 +1,1 @@
+window.GardenLeaf.load(58,4,{"meta":{"title":"四十景图咏 · 绢本","creator":"清宫绘本 · 乾隆九年"},"kind":"art","pages":{"4":[{"loc":"设色绢本画心","img":["a0058-004",1209,1184,true],"plate":"画本/s01.webp","note":"题图用早期格局，咸丰时配殿与室内另据后期图档。"}]}});

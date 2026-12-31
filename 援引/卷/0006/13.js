@@ -1,0 +1,1 @@
+window.GardenLeaf.load(6,13,{"meta":{"title":"名家眼中的圆明园","creator":"侯仁之等著","publisher":"文化艺术出版社","year":"2007"},"kind":"book","pages":{"13":[{"quote":"军旗、甲胄、刀剑、火炮","loc":"印页7下部","note":"远瀛观对面五具石屏曾从朗润园迁回。辨认屏上刻饰，可留意旗帜与兵器。"}]}});

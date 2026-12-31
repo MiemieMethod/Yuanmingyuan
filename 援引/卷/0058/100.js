@@ -1,0 +1,1 @@
+window.GardenLeaf.load(58,100,{"meta":{"title":"四十景图咏 · 绢本","creator":"清宫绘本 · 乾隆九年"},"kind":"art","pages":{"100":[{"loc":"设色绢本画心","img":["a0058-100",1213,1184,true],"plate":"画本/s33.webp","note":"所标点在接秀山房与观澜堂一带。"}]}});

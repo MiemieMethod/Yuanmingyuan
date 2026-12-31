@@ -1,0 +1,1 @@
+window.GardenLeaf.load(6,93,{"meta":{"title":"名家眼中的圆明园","creator":"侯仁之等著","publisher":"文化艺术出版社","year":"2007"},"kind":"book","pages":{"93":[{"loc":"印页87含经堂和淳化轩段","note":"山脚下三座木构花牌楼分居南、东、西三面。两侧短墙与宫门共同围合入口前场。"}]}});

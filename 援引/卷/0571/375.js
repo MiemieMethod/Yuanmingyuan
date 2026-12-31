@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,375,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"375":[{"loc":"两幅铜首图注","note":"鼠首长四十厘米、高三十厘米，兔首长三十五厘米、高四十五厘米。兔耳使两者高度相差明显。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,148,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"148":[{"loc":"图1·别有洞天西水关","note":"两侧石岸收窄，水从横跨的石构下通过。照片可辨水关位置，现有桥面不代表清代原样。","img":["0152-148-d87cac7cac3",999,604,true]}]}});

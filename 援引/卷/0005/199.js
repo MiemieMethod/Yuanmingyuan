@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,199,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"199":[{"loc":"图171上方","note":"从西侧回廊转过去，几座屋宇顺着溪湾布置。其中涵秋堂位于水口，是三间带周廊的敞厅。"}]}});

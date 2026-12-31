@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,155,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"155":[{"loc":"右图马首图注","note":"马首长四十点七厘米，高三十九点三厘米。可据这件实物校正兽首相对于人身的大小。"}]}});

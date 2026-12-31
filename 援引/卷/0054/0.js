@@ -1,0 +1,1 @@
+window.GardenLeaf.load(54,0,{"meta":{"title":"绢本原幅 · 39.曲院风荷","creator":"清宫绘本 · 乾隆九年"},"kind":"art","pages":{"0":[{"loc":"绢本原幅局部","img":["a0054-000",2133,1616,true],"plate":"画本/s39.webp","note":"诗刻本书签作麯院風荷。"}]}});

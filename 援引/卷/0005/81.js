@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,81,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"81":[{"loc":"页首","note":"改建后的院落已看不到原来的大片菜圃，阶前的小畦仍须与旧圃分开辨认。"}]}});

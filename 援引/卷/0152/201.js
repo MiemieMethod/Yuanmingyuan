@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,201,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"201":[{"loc":"鉴园·左栏","note":"北院漱琼斋面向鱼池，游廊沿池东、西、南三面通往南部。文字没有规定廊门的样式。","keys":["objects637","objects638","objects1270","objects1384"]},{"loc":"右栏·芳晖楼以南","note":"船坞在芳晖楼南面，供长春园游船停泊。再往南有一座通如园的七孔板桥。","keys":["objects644","objects1448"]}]}});

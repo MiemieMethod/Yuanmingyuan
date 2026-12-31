@@ -1,0 +1,1 @@
+window.GardenLeaf.load(58,46,{"meta":{"title":"四十景图咏 · 绢本","creator":"清宫绘本 · 乾隆九年"},"kind":"art","pages":{"46":[{"loc":"设色绢本画心","img":["a0058-046",1212,1184,true],"plate":"画本/s15.webp","note":"绘画所见活动仅辅助判断校场的空地与视线。"}]}});

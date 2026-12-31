@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,76,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"76":[{"loc":"右下旧影","note":"石鱼贴着墙沿探出，书载长一百二十六厘米、高五十厘米，可见鱼身低伏。","img":["0571-076-368c6b457dd",880,779,true]}]}});

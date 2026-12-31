@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,225,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"225":[{"loc":"花神庙段","note":"花神庙在乾隆三十四年后添建，廊庑向北折回，与慎修思永相对。味真书屋的题咏另写读书之趣。"}]}});

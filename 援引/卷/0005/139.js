@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,139,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"139":[{"loc":"图120","note":"台基临水处有两面石壁在转角相接。上面散放的石材不能用来判断原来是哪一座楼。","keys":["filmG0472","objects472","objects474"],"img":["0005-139-6da6dd72b14",531,229,true]},{"loc":"页下注④","note":"乾隆诗题可证当时已有碧云楼一名，前排还是后排，仍要看平面图签。","keys":["objects475"]}]}});

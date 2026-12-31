@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,159,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"159":[{"loc":"曲院风荷·左栏","note":"北院正殿坐北朝南，面阔五间。殿西的洛伽胜境是供佛的两层小楼。","keys":["objects301","objects302","objects303"]},{"loc":"右栏·荷花池","note":"从殿前铺棕的亭桥向南到荷花池。九孔石桥东接上圆下方的重檐亭，船坞在湖南岸。","keys":["objects304","objects306","objects307"]}]}});

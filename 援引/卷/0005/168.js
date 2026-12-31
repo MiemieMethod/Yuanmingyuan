@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,168,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"168":[{"loc":"图144","note":"正殿与月台都高出台前地面。正面各道台阶之间仍留有栏板。","img":["0005-168-cc669d17245",473,229,true]}]}});

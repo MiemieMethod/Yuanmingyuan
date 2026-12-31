@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><link rel="icon" href="data:,">
+<title>卷棚过垄 · 圆明三园</title>
+<link rel="stylesheet" href="图档.css">
+<link rel="stylesheet" href="卷页.css">
+<style>
+html{scroll-padding:1.7em;--rust:#9b3826;--silk:#f7f3e8;--green:#183d35}
+body{margin:0}
+.bound{width:min(1320px,93vw);max-width:none}
+.start{display:grid;grid-template-columns:1.2fr 1fr;align-items:end;gap:4em;margin:2rem 0 1.5rem}
+.start h1{font:600 clamp(2.15rem,3.7vw,3.5rem)/1.2 SimSun,"Songti SC",serif;letter-spacing:.07em;margin:.24em 0 0}
+.start p{margin:0;line-height:1.95;color:#4f6057;font-size:1.03rem}
+#roofStage{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,26%,357px);background:#fbf9f2;border:1px solid #d5cebc}
+#pair{position:relative;aspect-ratio:1856/960;align-self:center;overflow:hidden;--ratio:50%;background:#b8bba6;touch-action:pan-y;user-select:none}
+#pair img{position:absolute;inset:0;display:block;width:100%;height:100%;margin:0;border:0;object-fit:cover;max-height:none}
+#old{clip-path:inset(0 calc(100% - var(--ratio)) 0 0)}
+#pair input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;padding:0;border:none;z-index:3}
+#pair:focus-within{outline:solid 3px #ad4929;outline-offset:3px}
+#pair span{position:absolute;top:16px;color:#fffbee;padding:.27em .9em;border-radius:2px;font-size:14px}
+#pair .original{left:16px;background:#173b34df}#pair .final{right:16px;background:#922e1edb}
+#handle{position:absolute;top:0;bottom:0;left:var(--ratio);width:2px;background:#fff5dc;box-shadow:0 1px 4px #16231e66}
+#handle b{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;border:2px solid #fff5dc;background:#163c35e8;color:#fff5dc;text-align:center;font:22px/33px Georgia,serif}
+aside{display:flex;flex-direction:column;padding:1.6em 1.55em;justify-content:center;border-left:1px solid #d3cebd}
+aside h2{margin:.42em 0;font:600 1.7rem/1.42 SimSun,"Songti SC",serif}
+aside p{font-size:1rem;line-height:1.93;margin:.4em 0 .95em}
+#roofPicks,#views{display:flex;gap:.5em;flex-wrap:wrap}
+#roofPicks{margin:0 0 .9rem}
+#roofPicks button,#views button{font-size:15px;font-weight:400;border-radius:3px;padding:.45em 1em;background:#faf7ef;border:1px solid #bdbeac;cursor:pointer;color:var(--green)}
+#views button{padding:.32em .8em}
+#roofPicks button[aria-pressed=true],#views button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fffcea}
+#detailMap{margin-top:1.35rem;align-self:flex-start;text-decoration:underline;text-underline-offset:.34em;color:var(--rust)}
+#roofStage+p{font-size:.94rem;color:#5d6a61;margin:.75em 0 2.2em}
+#listTop{display:flex;align-items:center;justify-content:space-between;gap:1.4em;flex-wrap:wrap;border-top:2px solid #26493d;padding:1.3em 0 .5em}
+#listTop h2{margin:0;padding:0;border:0}
+#findRoof{font:inherit;max-width:100%;width:18em;padding:.4em .8em;border:1px solid #b9baa9;background:#fffdf6;color:var(--green)}
+#roofList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2.6rem}
+#roofList article{padding:1.3em 0;display:grid;grid-template-columns:min(9vw,118px) minmax(0,1fr);gap:1.15em;border-top:1px solid #d6d2bf}
+#roofList article[hidden]{display:none}
+#roofList h3{font-size:1.06rem;margin:0 0 .36em}
+#roofList p{font-size:.96rem;margin:.36em 0}
+#roofList img{width:100%;aspect-ratio:1.28;object-fit:cover}
+#roofList .toDoc{font-size:.91rem;color:var(--rust);text-decoration:underline;text-underline-offset:.32em}
+#roofList article:target{background:#f2e7cf;box-shadow:0 0 0 8px #f2e7cf}
+a:focus-visible,button:focus-visible{outline:2px solid #923823;outline-offset:3px}
+@media(max-width:910px){.start{gap:1.5rem}#roofStage{grid-template-columns:auto}aside{border-left:none;border-top:1px solid #d1cdba;padding:1em 1.35em}aside h2{font-size:1.44rem}#detailMap{margin-top:.8rem}#roofList{grid-template-columns:auto}#roofList article{grid-template-columns:min(23vw,139px) 1fr}}
+@media(max-width:640px){.start{grid-template-columns:auto;gap:.6rem;margin-top:1rem}.start p{font-size:.93rem}#roofPicks{gap:.45em}#roofPicks button{font-size:14px;padding:.48em .7em}#handle b{width:30px;height:30px;font-size:20px;line-height:25px}#pair span{top:8px;font-size:12px}#pair .original{left:8px}#pair .final{right:8px}aside p{font-size:.96rem}#listTop{gap:.75em}#listTop input{width:100%}#roofList article{gap:.9em}}
+</style></head>
+<body><header><div class="bound"><a href="index.html" class="identity"><span class="chop">圓明<br>三園</span>圆明三园</a><nav><a href="index.html">总图</a><a href="全园复核.html">前版复核</a><a href="文献.html?i=588#page=105">文献</a><a href="入园.html">下载地图 ↗</a></nav></div></header>
+<main class="bound">
+<div class="start"><div><div class="tag">第七十版　 /　 瓦作与屋脊</div><h1>卷棚如何过垄</h1></div><p>从一面屋檐往上看，瓦垄翻过屋顶，顺着另一面屋坡落下。最上面这段如何转弯，要看每一卷的进深、举高和瓦面原有的平缓段。</p></div>
+<div id="roofPicks" aria-label="选取建筑"></div>
+<div id="roofStage">
+<div id="pair"><img id="fresh" alt="卷棚定稿"><img id="old" alt="调整卷肩前"><span class="original">调整前</span><span class="final">定稿</span><div id="handle"><b>↔</b></div><input type="range" min="0" max="100" value="50" aria-label="左右拖动比较屋面"></div>
+<aside aria-live="polite"><div id="shortID" class="tag"></div><h2 id="building"></h2><p id="why"></p><div id="views" aria-label="切换机位"></div><a href="index.html" id="detailMap"></a></aside>
+</div>
+<p>拖动分隔线查看同机位的两种做法。两侧均为第七十版施工期间的模型渲染，镜头、光照和视野相同。</p>
+<div id="listTop"><h2>二十六处屋面考订</h2><input id="findRoof" type="search" aria-label="检索屋面" placeholder="按建筑、编号或形制查找"></div>
+<p>图册、文字与调查记录可用来辨别屋顶形制。具体举高、弧度和交接处的半格做法含有推拟。点击建筑名可回到园中查阅全部依据。</p>
+<div id="roofList"><article id="G0001"><a href="index.html#geo-1"><img src="地物/0001.webp" alt="圆明园大宫门游览视角" loading="lazy"></a><div><small class="tag">G0001</small><h3><a href="index.html#geo-1">圆明园大宫门 · 卷棚歇山</a></h3><p>五间卷棚歇山，收窄两肩，保留博脊，中央高度不变。</p><a class="toDoc" href="文献.html?i=588&amp;s=objects1#page=105" data-ym-ref="588" data-ym-page="105" data-ym-key="objects1" data-ym-name="圆明园大宫门" data-ym-desc="五间卷棚歇山，收窄两肩，保留博脊，中央高度不变。" aria-haspopup="dialog">圓明園：清代皇家園居文化 · 第 105 页</a></div></article>
+<article id="G0003"><a href="index.html#geo-3"><img src="地物/0003.webp" alt="东朝房游览视角" loading="lazy"></a><div><small class="tag">G0003</small><h3><a href="index.html#geo-3">东朝房 · 卷棚</a></h3><p>西朝房灰瓦卷棚，东列据同组对读。</p><a class="toDoc" href="https://www.yuanmingyuanpark.cn/xs/yjbg/202008/t20200803_4417131.html" rel="noopener noreferrer" target="_blank">到圆明园遗址公园查阅 · 第 40 页 ↗</a></div></article>
+<article id="G0004"><a href="index.html#geo-4"><img src="地物/0004.webp" alt="西朝房游览视角" loading="lazy"></a><div><small class="tag">G0004</small><h3><a href="index.html#geo-4">西朝房 · 卷棚</a></h3><p>西朝房灰瓦卷棚。</p><a class="toDoc" href="https://www.yuanmingyuanpark.cn/xs/yjbg/202008/t20200803_4417131.html" rel="noopener noreferrer" target="_blank">到圆明园遗址公园查阅 · 第 40 页 ↗</a></div></article>
+<article id="G0015"><a href="index.html#geo-15"><img src="地物/0015.webp" alt="出入贤良门游览视角" loading="lazy"></a><div><small class="tag">G0015</small><h3><a href="index.html#geo-15">出入贤良门 · 卷棚</a></h3><p>二宫门八檩卷棚，保持门洞上原梁枋。</p><a class="toDoc" href="文献.html?i=569&amp;s=objects15#page=35" data-ym-ref="569" data-ym-page="35" data-ym-key="objects15" data-ym-name="出入贤良门" data-ym-desc="二宫门八檩卷棚，保持门洞上原梁枋。" aria-haspopup="dialog">数字再现圆明园 · 第 35 页</a></div></article>
+<article id="G0027"><a href="index.html#geo-27"><img src="地物/0027.webp" alt="正大光明殿游览视角" loading="lazy"></a><div><small class="tag">G0027</small><h3><a href="index.html#geo-27">正大光明殿 · 卷棚</a></h3><p>据彩绘绢本所见，后续改建后的细部举架属推拟。</p><a class="toDoc" href="https://www.yuanmingyuanpark.cn/xs/yjbg/202008/t20200803_4417131.html" rel="noopener noreferrer" target="_blank">到圆明园遗址公园查阅 · 第 31 页 ↗</a></div></article>
+<article id="G0031"><a href="index.html#geo-31"><img src="地物/0031.webp" alt="东配殿游览视角" loading="lazy"></a><div><small class="tag">G0031</small><h3><a href="index.html#geo-31">东配殿 · 卷棚</a></h3><p>与正殿对读，保留山面收边。</p><a class="toDoc" href="https://www.yuanmingyuanpark.cn/xs/yjbg/202008/t20200803_4417131.html" rel="noopener noreferrer" target="_blank">到圆明园遗址公园查阅 · 第 31 页 ↗</a></div></article>
+<article id="G0032"><a href="index.html#geo-32"><img src="地物/0032.webp" alt="西配殿游览视角" loading="lazy"></a><div><small class="tag">G0032</small><h3><a href="index.html#geo-32">西配殿 · 卷棚</a></h3><p>与正殿对读，保留山面收边。</p><a class="toDoc" href="https://www.yuanmingyuanpark.cn/xs/yjbg/202008/t20200803_4417131.html" rel="noopener noreferrer" target="_blank">到圆明园遗址公园查阅 · 第 31 页 ↗</a></div></article>
+<article id="G0116"><a href="index.html#geo-116"><img src="地物/0116.webp" alt="九洲清晏游览视角" loading="lazy"></a><div><small class="tag">G0116</small><h3><a href="index.html#geo-116">九洲清晏 · 卷棚歇山</a></h3><p>绢本时代为卷棚歇山，晚期改建后与后抱厦按不同举折衔接。</p><a class="toDoc" href="https://www.yuanmingyuanpark.cn/xs/ktsb/202006/t20200618_4410271.html" rel="noopener noreferrer" target="_blank">到圆明园遗址公园查阅 ↗</a></div></article>
+<article id="G0117"><a href="index.html#geo-117"><img src="地物/0117.webp" alt="圆明园殿游览视角" loading="lazy"></a><div><small class="tag">G0117</small><h3><a href="index.html#geo-117">圆明园殿 · 硬山</a></h3><p>研究推定为硬山，保留正脊，不按同轴寝殿概化。</p><a class="toDoc" href="index.html#geo-117">查本景所据卷页 ↗</a></div></article>
+<article id="G0118"><a href="index.html#geo-118"><img src="地物/0118.webp" alt="奉三无私游览视角" loading="lazy"></a><div><small class="tag">G0118</small><h3><a href="index.html#geo-118">奉三无私 · 歇山</a></h3><p>奉三无私歇山属研究者推断，正脊、两端博脊及戗脊分别处理。</p><a class="toDoc" href="index.html#geo-118">查本景所据卷页 ↗</a></div></article>
+<article id="G0121"><a href="index.html#geo-121"><img src="地物/0121.webp" alt="九洲清晏后抱厦游览视角" loading="lazy"></a><div><small class="tag">G0121</small><h3><a href="index.html#geo-121">九洲清晏后抱厦 · 卷棚悬山</a></h3><p>后抱厦为三间卷棚悬山，后卷举架较前卷缓。</p><a class="toDoc" href="文献.html?i=569&amp;s=objects121#page=119" data-ym-ref="569" data-ym-page="119" data-ym-key="objects121" data-ym-name="九洲清晏后抱厦" data-ym-desc="后抱厦为三间卷棚悬山，后卷举架较前卷缓。" aria-haspopup="dialog">数字再现圆明园 · 第 119 页</a></div></article>
+<article id="G0127"><a href="index.html#geo-127"><img src="地物/0127.webp" alt="慎德堂游览视角" loading="lazy"></a><div><small class="tag">G0127</small><h3><a href="index.html#geo-127">慎德堂 · 三卷棚</a></h3><p>三卷分别收窄卷顶平缓段，按各卷举高重排两肩，卷间低槽保留。</p><a class="toDoc" href="https://www.yuanmingyuanpark.cn/xs/ktsb/202601/t20260109_4800867.html" rel="noopener noreferrer" target="_blank">到圆明园遗址公园查阅 ↗</a></div></article>
+<article id="G0167"><a href="index.html#geo-167"><img src="地物/0167.webp" alt="天然图画游览视角" loading="lazy"></a><div><small class="tag">G0167</small><h3><a href="index.html#geo-167">天然图画 · 卷棚歇山</a></h3><p>天然图画楼卷棚歇山，保留侧坡、山花及歇山转角。</p><a class="toDoc" href="https://www.yuanmingyuanpark.cn/xs/ktsb/202609/t20260908_4827967.html" rel="noopener noreferrer" target="_blank">到圆明园遗址公园查阅 ↗</a></div></article>
+<article id="G0182"><a href="index.html#geo-182"><img src="地物/0182.webp" alt="慈云普护游览视角" loading="lazy"></a><div><small class="tag">G0182</small><h3><a href="index.html#geo-182">慈云普护 · 双卷悬山</a></h3><p>前殿双卷悬山，檐部伸出山墙，成双卷。</p><a class="toDoc" href="index.html#geo-182">查本景所据卷页 ↗</a></div></article>
+<article id="G0199"><a href="index.html#geo-199"><img src="地物/0199.webp" alt="茹古涵今游览视角" loading="lazy"></a><div><small class="tag">G0199</small><h3><a href="index.html#geo-199">茹古涵今 · 卷棚</a></h3><p>绢本所见卷棚山面。</p><a class="toDoc" href="index.html#geo-199">查本景所据卷页 ↗</a></div></article>
+<article id="G0209"><a href="index.html#geo-209"><img src="地物/0209.webp" alt="山高水长游览视角" loading="lazy"></a><div><small class="tag">G0209</small><h3><a href="index.html#geo-209">山高水长 · 卷棚歇山</a></h3><p>山高水长九间卷棚歇山，正面朝西，沿南北长向不立正脊。</p><a class="toDoc" href="https://www.yuanmingyuanpark.cn/xs/yjbg/202008/t20200803_4417142.html" rel="noopener noreferrer" target="_blank">到圆明园遗址公园查阅 · 第 150 页 ↗</a></div></article>
+<article id="G0243"><a href="index.html#geo-243"><img src="地物/0243.webp" alt="万方安和游览视角" loading="lazy"></a><div><small class="tag">G0243</small><h3><a href="index.html#geo-243">万方安和 · 卷棚连宇</a></h3><p>三十三间卍字形平面上连续卷棚，压低八处旧突起，保留交接处连续的瓦面。</p><a class="toDoc" href="文献.html?i=588&amp;s=objects243#page=120" data-ym-ref="588" data-ym-page="120" data-ym-key="objects243" data-ym-name="万方安和" data-ym-desc="三十三间卍字形平面上连续卷棚，压低八处旧突起，保留交接处连续的瓦面。" aria-haspopup="dialog">圓明園：清代皇家園居文化 · 第 120 页</a></div></article>
+<article id="G0347"><a href="index.html#geo-347"><img src="地物/0347.webp" alt="慎修思永殿游览视角" loading="lazy"></a><div><small class="tag">G0347</small><h3><a href="index.html#geo-347">慎修思永殿 · 三卷歇山</a></h3><p>九间三卷歇山，中央一卷较宽。按三道屋面的实际跨度分别收圆。</p><a class="toDoc" href="https://www.yuanmingyuanpark.cn/xs/yjbg/202007/t20200730_4416788.html" rel="noopener noreferrer" target="_blank">到圆明园遗址公园查阅 · 第 246 页 ↗</a></div></article>
+<article id="G0373"><a href="index.html#geo-373"><img src="地物/0373.webp" alt="安佑宫游览视角" loading="lazy"></a><div><small class="tag">G0373</small><h3><a href="index.html#geo-373">安佑宫 · 正脊重檐歇山</a></h3><p>安佑宫按重檐歇山保留黄瓦大脊和端部吻饰。</p><a class="toDoc" href="https://www.yuanmingyuanpark.cn/xs/ktsb/202312/t20231224_4633884.html" rel="noopener noreferrer" target="_blank">到圆明园遗址公园查阅 ↗</a></div></article>
+<article id="G0395"><a href="index.html#geo-395"><img src="地物/0395.webp" alt="西北门游览视角" loading="lazy"></a><div><small class="tag">G0395</small><h3><a href="index.html#geo-395">西北门 · 悬山</a></h3><p>按修缮记载保留悬山出际，调整两坡的举折。</p><a class="toDoc" href="index.html#geo-395">查本景所据卷页 ↗</a></div></article>
+<article id="G0399"><a href="index.html#geo-399"><img src="地物/0399.webp" alt="抒藻轩游览视角" loading="lazy"></a><div><small class="tag">G0399</small><h3><a href="index.html#geo-399">抒藻轩 · 卷棚悬山</a></h3><p>抒藻轩前后卷悬山，保持前后卷宽窄差。</p><a class="toDoc" href="https://www.yuanmingyuanpark.cn/xs/yjbg/202108/t20210831_4483509.html" rel="noopener noreferrer" target="_blank">到圆明园遗址公园查阅 ↗</a></div></article>
+<article id="G0440"><a href="index.html#geo-440"><img src="地物/0440.webp" alt="廓然大公正堂游览视角" loading="lazy"></a><div><small class="tag">G0440</small><h3><a href="index.html#geo-440">廓然大公正堂 · 悬山与歇山抱厦</a></h3><p>正堂七间悬山，北抱厦三间歇山，分开处理。</p><a class="toDoc" href="index.html#geo-440">查本景所据卷页 ↗</a></div></article>
+<article id="G0628"><a href="index.html#geo-628"><img src="地物/0628.webp" alt="如园清瑶榭游览视角" loading="lazy"></a><div><small class="tag">G0628</small><h3><a href="index.html#geo-628">如园清瑶榭 · 卷棚歇山</a></h3><p>清瑶榭不作突出正脊。</p><a class="toDoc" href="index.html#geo-628">查本景所据卷页 ↗</a></div></article>
+<article id="G0630"><a href="index.html#geo-630"><img src="地物/0630.webp" alt="延清堂游览视角" loading="lazy"></a><div><small class="tag">G0630</small><h3><a href="index.html#geo-630">延清堂 · 三卷棚</a></h3><p>三卷棚前后有别。前后两卷连肩抬起半格，中卷收窄顶部平段，保留排水沟。</p><a class="toDoc" href="https://www.yuanmingyuanpark.cn/xs/yjbg/202403/t20240328_4646527.html" rel="noopener noreferrer" target="_blank">到圆明园遗址公园查阅 ↗</a></div></article>
+<article id="G0818"><a href="index.html#geo-818"><img src="地物/0818.webp" alt="绮春园大宫门游览视角" loading="lazy"></a><div><small class="tag">G0818</small><h3><a href="index.html#geo-818">绮春园大宫门 · 卷棚歇山</a></h3><p>绮春园大宫门照卷棚歇山，筒板瓦过垄。</p><a class="toDoc" href="index.html#geo-818">查本景所据卷页 ↗</a></div></article>
+<article id="G0931"><a href="index.html#geo-931"><img src="地物/0931.webp" alt="悦心园门游览视角" loading="lazy"></a><div><small class="tag">G0931</small><h3><a href="index.html#geo-931">悦心园门 · 悬山</a></h3><p>三间悬山中间高，侧间低，出际按尺度推拟。</p><a class="toDoc" href="index.html#geo-931">查本景所据卷页 ↗</a></div></article></div><p id="nothing" hidden>未找到对应条目。可试试“歇山”或“卷棚”。</p>
+</main>
+<footer><div class="bound">圆明三园 · 第 70 版　 /　<a href="https://github.com/MiemieMethod/Yuanmingyuan/blob/v70/docs/屋面.md">施工记录与重建方法 ↗</a>　 /　<a href="入园.html#rights">使用与署名</a></div></footer>
+<script src="卷目.js"></script><script src="卷页.js"></script>
+<script>
+const id=s=>document.getElementById(s);
+const groups=[
+ [1,'大宫门','卷棚歇山','中间的瓦垄仍在原来的高度。靠近顶端时，让两坡各向里收半级，山面也随瓦势收住。'],
+ [127,'慎德堂','三卷棚','前后两卷的平段原来略宽，两侧的肩坡改用顺坡踏面。中卷较低，分别整理两肩，保留卷与卷之间的沟。'],
+ [630,'如园延清堂','三卷棚','中卷举得高，收窄上端的平段便够了。前后两卷较低，将中间一溜瓦抬起半格，同时整理两肩，使筒板相接。']
+];
+let pick=0,view=1;
+const range=id('pair').querySelector('input');
+function move(){id('pair').style.setProperty('--ratio',range.value+'%')}
+function load(){
+ let [n,name,form,explain]=groups[pick];
+ id('shortID').textContent='G'+String(n).padStart(4,'0')+'　 /　'+form;
+ id('why').textContent=explain;id('building').textContent=name;
+ id('detailMap').textContent='到园中看'+name+' ↗';id('detailMap').href='index.html#geo-'+n;
+ for(let [area,index]of [['roofPicks',pick],['views',view]])[...id(area).children].forEach((b,k)=>b.setAttribute('aria-pressed',String(k===index)));
+ let loc='卷顶/'+n+'_'+view+'_';id('old').src=loc+'0.webp';id('fresh').src=loc+'1.webp';
+ range.value=50;move()
+}
+function add(target,title,fn){let b=document.createElement('button');b.textContent=title;b.onclick=()=>{fn();load()};id(target).append(b)}
+groups.forEach((q,k)=>add('roofPicks',q[1],()=>pick=k));
+['全貌','山面','瓦垄'].forEach((s,k)=>add('views',s,()=>view=k));range.oninput=move;load();
+id('findRoof').oninput=e=>{let q=e.target.value.toLowerCase().trim(),k=0;for(let item of id('roofList').children){item.hidden=!(item.id+' '+item.textContent).toLowerCase().includes(q);if(!item.hidden)k++}id('nothing').hidden=k>0}
+</script></body></html>

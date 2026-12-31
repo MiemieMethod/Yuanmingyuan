@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,38,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"38":[{"loc":"印43·右栏末段","note":"天然图画东面有座桥廊，苏堤春晓题在桥廊外檐，不能挪作相邻房屋的匾额。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,257,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"257":[{"quote":"船头是凤凰造型","loc":"《蕤宾日永》图说","note":"船首的凤形和舱前小牌楼可辨。图说推想乘船者为后妃，未据此认定福海御舟的用途。"}]}});

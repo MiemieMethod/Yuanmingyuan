@@ -1,0 +1,1 @@
+window.GardenLeaf.load(569,69,{"meta":{"title":"数字再现圆明园","creator":"郭黛姮、贺艳 主编","publisher":"中西书局","year":"2012"},"kind":"book","pages":{"69":[{"loc":"下幅鸟瞰中轴","note":"殿前甬路在两列石群中间穿过，正对明间阶口。图中树冠与石峰的高低出自数字复原。","img":["0569-069-85bc3946dff",516,766,true]}]}});

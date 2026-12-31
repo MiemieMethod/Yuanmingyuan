@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,196,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"196":[{"loc":"页下桥图","note":"拱背隆起，桥上的廊顶随之升降，落到岸边才转折。可参照廊与桥的接法。","img":["0573-196-dd3f9dd022b",1254,700,true]}]}});

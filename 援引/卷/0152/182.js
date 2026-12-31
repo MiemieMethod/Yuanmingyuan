@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,182,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"182":[{"loc":"宝相寺·左栏下段至右栏上段","note":"入山门先见倒座楼，楼下为洞窟，楼上为精舍，题澄光阁。诗中水景不足以确定门内池形。","keys":["pts72","objects751","objects753","objects1168"]},{"loc":"左栏首段与右栏下段","note":"文中记寺内供观音，正殿有楠木扫金塔五对。神像和各塔的具体座次尚不能由此确定。","keys":["objects1169","objects1170"]}]}});

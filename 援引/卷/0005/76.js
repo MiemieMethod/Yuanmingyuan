@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,76,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"76":[{"loc":"图60下部","note":"花丛沿着叠石展开，高处留有赏花的空地。画中人物和用具只表现一次游赏。","img":["0005-076-9171f123fa5",374,400,true]}]}});

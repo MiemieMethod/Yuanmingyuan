@@ -1,0 +1,1 @@
+window.GardenLeaf.load(23,0,{"meta":{"title":"绢本原幅 · 08.上下天光","creator":"清宫绘本 · 乾隆九年"},"kind":"art","pages":{"0":[{"loc":"绢本原幅局部","img":["a0023-000",2132,1616,true],"plate":"画本/s08.webp","note":"早期跨水构筑不能直接沿用于咸丰年间。"}]}});

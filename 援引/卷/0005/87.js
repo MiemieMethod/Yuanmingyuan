@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,87,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"87":[{"loc":"上半页四月二十三日条","note":"乾隆二十一年的早膳记录说明怀清芬当时已经使用，膳桌与餐具没有固定在这一处。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,190,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"190":[{"quote":"南临河流，北倚园墙","loc":"右栏中部·天宇空明","note":"清旷楼位于北墙与河流之间。登楼的视线越过园墙，可一直看到墙外农田。","keys":["pts43","objects461"]},{"loc":"右栏中部·若帆之阁","note":"耕云堂、碧澜亭同属临水一组。由此往东，才到武圣祠和土地庙。","keys":["objects1018","objects1020","objects1024"]}]}});

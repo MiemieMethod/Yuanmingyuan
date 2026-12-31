@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,365,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"365":[{"loc":"图版出处表·图2-2B-19","note":"洞天深处一图取自法国国家图书馆藏《圆明园四十景图》，与原绢本属于同一份图像证据。"}]}});

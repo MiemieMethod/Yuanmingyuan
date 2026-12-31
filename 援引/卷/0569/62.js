@@ -1,0 +1,1 @@
+window.GardenLeaf.load(569,62,{"meta":{"title":"数字再现圆明园","creator":"郭黛姮、贺艳 主编","publisher":"中西书局","year":"2012"},"kind":"book","pages":{"62":[{"loc":"单体建筑复原设计，静鉴阁段","note":"乾隆五十六年修缮记载列出下檐三间、上檐二间。楼下未见梯位，研究据南面假山推测登楼路线。","keys":["objects74"]},{"loc":"总体复原设计与图38、39图注","note":"两幅鸟瞰取不同年代。辨认东路门院与库房时，宜用道咸图核查改建后的布局。","keys":["objects69","objects79","objects81"]}]}});

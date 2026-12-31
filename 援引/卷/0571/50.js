@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,50,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"50":[{"loc":"圆明园文源阁碑首段","note":"文源阁东侧的记碑通高约五米半，宽一米三八。碑刻汉、满两种文字，落款为乾隆甲午年。"}]}});

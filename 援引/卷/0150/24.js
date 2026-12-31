@@ -1,0 +1,1 @@
+window.GardenLeaf.load(150,24,{"meta":{"title":"圆明园大木作定例","creator":"清佚名编"},"kind":"book","pages":{"24":[{"loc":"右叶右部","note":"檐枋与老檐枋的工项写到两头做榫，说明横枋端部还要与邻件咬合。","img":["0150-024-17d953ba48e",124,552,true]}]}});

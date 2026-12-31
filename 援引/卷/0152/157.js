@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,157,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"157":[{"loc":"图1·舍卫城南门旧影","note":"门券位于城台下，券上尚有额位和一排垛口。火后残照只见外立面，看不出登楼的内阶。","img":["0152-157-24dffcb03b4",1033,767,true]}]}});

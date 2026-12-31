@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,195,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"195":[{"quote":"两座大型船坞","loc":"图2-2B-51上方·安澜园","note":"书中记安澜园以东有两处大船坞，可校贮船位置。异期档案的座数要分开看。"}]}});

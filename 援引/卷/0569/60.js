@@ -1,0 +1,1 @@
+window.GardenLeaf.load(569,60,{"meta":{"title":"数字再现圆明园","creator":"郭黛姮、贺艳 主编","publisher":"中西书局","year":"2012"},"kind":"book","pages":{"60":[{"loc":"复原设计篇首鸟瞰局部","note":"复原图把栏杆围合的平台贴着山石布置，便于理解从山径登楼的走法。","img":["0569-060-0fcdbccae9f",722,584,true]}]}});

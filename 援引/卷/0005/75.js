@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,75,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"75":[{"loc":"上半页牡丹诗及注","note":"诗中追记赏花旧事，能帮助理解牡丹台的得名。画上类似的景色不能确定当时席位。"}]}});

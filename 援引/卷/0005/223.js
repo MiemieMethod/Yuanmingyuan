@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,223,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"223":[{"loc":"图193","note":"正殿前后都接抱厦，前面敞厅正中有踏步。复原图标出了两侧山面退进的轮廓。","img":["0005-223-8e841dcd693",502,414,true]}]}});

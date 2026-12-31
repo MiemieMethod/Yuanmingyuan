@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,32,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"32":[{"loc":"拓片中下段","note":"梅干沿石侧上伸，枝梢横出。碑面以纵长构图容纳梅与石。","img":["0571-032-f5d35073c55",964,1440,true]}]}});

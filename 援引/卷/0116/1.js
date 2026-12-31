@@ -1,0 +1,1 @@
+window.GardenLeaf.load(116,1,{"meta":{"title":"四十景画谱 · 合册第57页","creator":"水粉画本 · 清代"},"kind":"art","pages":{"1":[{"loc":"水粉本画心 · 合册第 57 页","img":["a0059-057",1738,1557,true],"plate":"画本/w10.webp"}]}});

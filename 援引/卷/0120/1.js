@@ -1,0 +1,1 @@
+window.GardenLeaf.load(120,1,{"meta":{"title":"四十景画谱 · 合册第61页","creator":"水粉画本 · 清代"},"kind":"art","pages":{"1":[{"loc":"水粉本画心 · 合册第 61 页","img":["a0059-061",1749,1557,true],"plate":"画本/w23.webp"}]}});

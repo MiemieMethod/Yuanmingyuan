@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,41,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"41":[{"loc":"首段","note":"富春楼东跨院有一座五间小殿，书中指为竹林清响。它与再往东的几进小院分属两处。","keys":["objects1319","objects88"]},{"loc":"页首承上文","note":"暖阁内有上下相通的空间，文字没有给出另一架楼梯的准确位置。","keys":["objects1134"]}]}});

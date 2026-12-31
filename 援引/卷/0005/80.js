@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,80,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"80":[{"loc":"图63上方","note":"早期菜圃有井渠。后来从东南山口引水入院，水路改变，原来整片的菜畦也随之改变。"}]}});

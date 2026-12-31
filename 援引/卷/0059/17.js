@@ -1,0 +1,1 @@
+window.GardenLeaf.load(59,17,{"meta":{"title":"四十景画谱 · 水粉","creator":"水粉画本 · 清代"},"kind":"art","pages":{"17":[{"loc":"水粉本画心","img":["a0059-017",1779,1551,true],"plate":"画本/w15.webp","note":"绘画所见活动仅辅助判断校场的空地与视线。"}]}});

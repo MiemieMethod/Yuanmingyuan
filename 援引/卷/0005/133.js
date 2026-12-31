@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,133,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"133":[{"loc":"图114","note":"复原平面中，正殿南面接出抱厦，台阶对准明间。可与同页剖面上的两道屋脊相互对照。","img":["0005-133-721dca2ccad",394,442,true]}]}});

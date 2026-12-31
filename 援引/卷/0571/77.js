@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,77,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"77":[{"loc":"下图左鱼","note":"近看鱼嘴呈圆孔，鱼尾向上卷起。回园后的陈列照可辨朝向，不用来量两鱼原来的间距。","img":["0571-077-e46e25a868f",936,700,true]}]}});

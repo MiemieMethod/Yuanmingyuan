@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,323,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"323":[{"loc":"左下岸线","note":"浅色台阶从两株树之间落向水边，向左沿弯岸可见屋前伸出的薄棚。","img":["0573-323-1f6b9320ed6",2682,1132,true]}]}});

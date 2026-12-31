@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,84,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"84":[{"loc":"东半幅近岸","note":"朱栏伸向树丛，岸边部分被树冠遮住。东侧桥口的宽度不能用西侧直接翻转得出。","img":["0573-084-ddfd8f5f9c9",676,467,true]}]}});

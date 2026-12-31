@@ -1,0 +1,1 @@
+window.GardenLeaf.load(59,27,{"meta":{"title":"四十景画谱 · 水粉","creator":"水粉画本 · 清代"},"kind":"art","pages":{"27":[{"loc":"水粉本画心","img":["a0059-027",1779,1555,true],"plate":"画本/w08.webp","note":"早期跨水构筑不能直接沿用于咸丰年间。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,28,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"28":[{"loc":"下半页使团入园记","note":"乾隆五十八年使团入园的记载，为下一页所见殿内布置提供了时间背景。"}]}});

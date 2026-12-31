@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,94,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"94":[{"loc":"左上猪首","note":"猪首长吻前伸，开口处露齿。海晏堂水法取其口鼻轮廓，身体姿态另参原图。","img":["0571-094-977647b85a7",578,701,true]}]}});

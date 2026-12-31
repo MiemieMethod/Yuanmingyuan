@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,204,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"204":[{"loc":"页首问津处段","note":"从随安室、挹秀亭一带可循山到问津处。诗中三间朴屋指的是山上本厅。"}]}});

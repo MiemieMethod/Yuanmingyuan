@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,40,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"40":[{"loc":"印46·左栏","note":"院外四面环山，只在西南留口。云岑亭踞于西南角岩石上，可作寻找山口的参照。","keys":["filmG0176","objects176","objects180","objects181","objects1812"]},{"loc":"印46·右栏中段","note":"东院两座文轩间有青石驳岸的水池，两侧闸口调水，池水经东溪流入后湖。","keys":["objects177","objects1683"]}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,221,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"221":[{"loc":"下半页水院段","note":"岛东另有水院，西北的陆桥与东南的舟路分开。乘舟入院的方向可辨，靠岸点未详。"}]}});

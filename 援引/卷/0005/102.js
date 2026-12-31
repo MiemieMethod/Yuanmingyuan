@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,102,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"102":[{"loc":"图85","note":"若帆之阁的立面上，两座楼之间有一段连廊，可以看出上下两层的通行关系。","img":["0005-102-21fa2248b81",580,328,true]}]}});

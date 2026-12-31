@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,174,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"174":[{"loc":"图152","note":"复原立面将梢间窗扇放在矮槛墙上，最外侧另接一道较低的廊。","img":["0005-174-b07014c4ef2",374,243,true]}]}});

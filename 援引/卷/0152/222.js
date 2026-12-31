@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,222,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"222":[{"loc":"海晏堂蓄水楼夯土基","note":"中部露出横向夯层，两边有加固用的阶梯状砖墙。近代加固的砖面不能当作旧水槽或廊壁。","img":["0152-222-cb330d5cacf",1011,747,true]}]}});

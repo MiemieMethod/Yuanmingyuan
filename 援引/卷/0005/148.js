@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,148,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"148":[{"loc":"图126","note":"日天琳宇的两组殿宇依山并列，穿堂连起前后院。画中保留的是早期布局。","img":["0005-148-6ff74fce3c1",462,315,true]}]}});

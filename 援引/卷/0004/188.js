@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,188,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"188":[{"quote":"每逢正月十五前后开市","loc":"上半页·同乐园","note":"大戏楼以西是沿街店铺。元宵前后的开市和内监扮演店员属于节令活动。"}]}});

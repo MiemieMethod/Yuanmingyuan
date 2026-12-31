@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,316,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"316":[{"loc":"画左下桥头","note":"花树遮着小屋山墙，薄棚从檐下伸向路边，几根细柱落在桥北岸。","img":["0573-316-5f9b8bc5b53",1174,1129,true]}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,43,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"43":[{"loc":"左下屏背","note":"石屏下缘与宽出的底座之间有数道横线，可据此辨别屏框和座的交界。","img":["0571-043-f71d10fbddf",826,545,true]}]}});

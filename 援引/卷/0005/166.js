@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,166,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"166":[{"loc":"图142","note":"月台两旁各有一处八边形轮廓，隔院相对的配殿南端另有小方座。比对其他印本时可先对齐院门。","img":["0005-166-aed5298fa9d",423,357,true]}]}});

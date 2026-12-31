@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,30,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"30":[{"loc":"下图碑座","note":"碑身下有一圈覆莲，莲瓣以下又出方枋，可据此辨别半月台诗碑的基座层次。","img":["0571-030-dd5b05400e6",1073,662,true]}]}});

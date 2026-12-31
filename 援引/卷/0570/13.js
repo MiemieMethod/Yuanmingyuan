@@ -1,0 +1,1 @@
+window.GardenLeaf.load(570,13,{"meta":{"title":"城市记忆·老图像：昔日的夏宫圆明园","creator":"刘阳著","publisher":"学苑出版社","year":"2005"},"kind":"book","pages":{"13":[{"loc":"号次图下方图例36、37","note":"西北门和大北门各有编号，两处门址应分别辨认。","keys":["pts107","objects395"]},{"loc":"上图西北角","note":"水道顺园界曲折延伸，内侧另有池岸，可用来区分两条岸线。","keys":["objects397"],"img":["0570-013-da8230dc372",330,555,true]}]}});

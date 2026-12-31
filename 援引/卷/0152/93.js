@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,93,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"93":[{"loc":"水木明瑟·两栏交接处","note":"丰乐轩临溪，水木明瑟殿另在其东北。题诗的太湖石原立在殿旁，不能据此把题刻移到溪东任一石峰。"}]}});

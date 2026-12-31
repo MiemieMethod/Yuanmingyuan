@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,165,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"165":[{"loc":"《坐石临流》远景","note":"亭子靠在山脚，近处树梢遮住部分水面。兰亭东汊取这层山水关系，水口宽度另考。","img":["0573-165-7bf1cb11a7e",693,630,true]}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,97,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"97":[{"loc":"图82","note":"村屋沿岸展开，屋后是林木与田地，屋前隔着一道水面。画中的农事活动随时令而变。","img":["0005-097-93de961303b",502,314,true]}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,274,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"274":[{"loc":"东侧水院","note":"方院伸入荷池，东侧亭子向外挑，南排屋贴着水面。这是早期画中的院形。","img":["0573-274-40e9ab7a935",2443,1396,true]}]}});

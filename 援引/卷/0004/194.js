@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,194,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"194":[{"loc":"上半页·方壶胜境","note":"殿阁以东另有独院作临时寝宫。西侧以水池为中心，北边和西边的屋宇分列两面。","keys":["pts44","objects448","objects464"]},{"loc":"页首承前页·澡身浴德","note":"上页列出澄虚榭和望瀛洲亭，本页接着说明在此观赏龙舟。观舟处和船只停靠的地点须分辨。","keys":["objects509","objects516"]}]}});

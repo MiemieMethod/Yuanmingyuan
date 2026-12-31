@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,374,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"374":[{"loc":"旧藏照案上","note":"鼠首与兔首并列，能看到兔耳向后伸出。陈列底托不属于水池原来的兽身。","img":["0571-374-71d16ca97bf",1513,623,true]}]}});

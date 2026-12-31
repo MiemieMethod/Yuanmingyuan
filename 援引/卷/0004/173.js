@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,173,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"173":[{"loc":"图2-2B-4·平面左部","note":"短隔断与床前沿在室内错开。从图上能看出绕行的空间，家具细部另参原样。","img":["0004-173-eb992bd1093",717,591,true]}]}});

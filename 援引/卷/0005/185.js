@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,185,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"185":[{"loc":"图162上方","note":"同乐园仙楼由寿台上的方柱与扮戏楼檐柱共同支撑，北侧有四道梯。下方照片拍的是另一处戏楼。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,198,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"198":[{"loc":"四宜书屋段","note":"早画里的几座房屋横向展开，用曲廊串联。改建后则分成几组院落，溪流从屋前屋后穿行。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,116,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"116":[{"loc":"照片下方遗址说明","note":"四坞在园毁后尚存，同治年间又拆取木料。上图拍的是南水闸，不能当作东西坞口的原貌。"}]}});

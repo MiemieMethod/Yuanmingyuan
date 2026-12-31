@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,33,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"33":[{"loc":"下图石身","note":"叠孔穿透石身，宽度大于高度。下承荷叶状石座，外围铁栏属于移置后的陈列环境。","img":["0571-033-2793ef0abe7",1018,818,true]}]}});

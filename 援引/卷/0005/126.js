@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,126,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"126":[{"loc":"下半页翼翠亭段","note":"南麓的翼翠亭为八角，石帆室则依叠石而成。果蔬题咏还保留了山下耕作的线索。"}]}});

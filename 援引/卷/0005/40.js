@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,40,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"40":[{"loc":"图26中段","note":"保合太和室内隔断和门口画得很细。中央与两边小室的分界，可用来还原绕过隔扇的走法。","img":["0005-040-2b2f0f81fa0",403,342,true]}]}});

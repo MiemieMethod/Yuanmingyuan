@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,127,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"127":[{"loc":"景晖楼段","note":"登高看到的田地分属园内外。东冈景晖楼朝着学圃，北坡楼上可望园外田亩。"}]}});

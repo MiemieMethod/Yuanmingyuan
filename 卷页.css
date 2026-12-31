@@ -1,0 +1,65 @@
+/* 圆明三园 · 卷页 */
+.ym-roof{margin:.8em 0;padding:10px 14px 9px;background:#ece7d6;color:#374c3e;line-height:1.8;border-left:3px solid #ae4832}
+.ym-roof b,.ym-roof a{color:#843624}.ym-roof a{font-weight:600}
+.ym-stamp{font-size:.83em;color:#8a3a28;white-space:nowrap;display:inline-block;margin-left:6px;line-height:1.6;border:1px solid #a05e4a6b;border-radius:2px;padding:0 5px;background:#fff8ed}
+button.ym-leafOpen{color:#fffaf0!important;background:#9d3825!important;padding:8px 15px!important;border-radius:3px!important;border:1px solid #943825!important;cursor:pointer}
+#ymLeaf{--cinnabar:#973923;--moss:#183d35;--gold:#ad894d;--muted:#5d685f;--paper:#faf7ef;--line:#d9d0ba;--fang:"STKaiti",KaiTi,"Kaiti SC","Songti SC",serif;--ming:"SimSun","Songti SC","STSong","Noto Serif CJK SC",serif;position:fixed;inset:0;margin:auto;width:min(1360px,94vw);height:min(85dvh,876px);max-width:98vw;max-height:95dvh;color:var(--moss);border:1px solid #eee2c9;padding:0;overflow:hidden;border-radius:5px;background:var(--paper);font:16px/1.65 "Microsoft YaHei","PingFang SC",sans-serif;letter-spacing:0;box-shadow:0 12px 90px #061b1770;text-align:left}
+#ymLeaf::backdrop{background:#081e1bba;backdrop-filter:blur(3px)}
+#ymLeaf[open]{display:flex;flex-direction:column}
+#ymLeaf *{box-sizing:border-box}
+#ymLeaf [hidden]{display:none!important}
+#ymLeaf button,#ymLeaf a,#ymLeaf select{font:inherit;font-size:.93em;line-height:1.5;letter-spacing:0;color:var(--moss);padding:.44em .86em;margin:0;width:auto;height:auto;border:1px solid #b7b7a5;background:#fffef8;cursor:pointer;border-radius:3px;text-decoration:none;text-align:center;transition:background-color .14s;display:inline-block}
+#ymLeaf :is(a,button):not(:disabled):is(:hover,:focus-visible),#ymLeaf .ym-dark{background:var(--moss);color:#fff7e5;border-color:var(--moss)}
+#ymLeaf :focus-visible{outline:3px solid #bc692f;outline-offset:2px}
+#ymLeaf :disabled{opacity:.4;cursor:default}
+#ymLeaf .ym-head{min-height:0;position:relative;padding:1em 1.35em;display:flex;align-items:center;gap:1em;flex:0 0 auto;border-bottom:1px solid var(--line)}
+#ymLeaf .ym-seal{background:var(--cinnabar);flex:none;color:#fff7e8;display:grid;place-content:center;writing-mode:vertical-rl;font:1.46em/1 var(--fang);min-height:2.55em;padding:.25em .28em .17em;letter-spacing:.12em;border:3px double #f5e5cb;box-shadow:0 0 0 1px var(--cinnabar);transform:rotate(1deg)}
+#ymLeaf .ym-heading{min-width:0;flex:1}
+#ymLeaf .ym-kicker{font: .84em/1.6 "Microsoft YaHei",sans-serif;color:#8b432e;letter-spacing:.08em}
+#ymLeaf .ym-name{color:var(--moss);font:600 clamp(21px,1.65vw,29px)/1.43 var(--ming);margin:2px 0 0;white-space:normal;text-wrap:balance}
+#ymLeaf .ym-x{padding:0;width:42px;height:42px;line-height:1;border-color:transparent;background:transparent;font:34px/1 Georgia,serif;flex:none}
+#ymLeaf .ym-main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) clamp(330px,32%,423px)}
+#ymLeaf .ym-visual{display:flex;flex-direction:column;min-height:0;min-width:0;position:relative;background:#e3e0d4}
+#ymLeaf .ym-field{display:grid;place-items:center;position:relative;min-height:0;min-width:0;flex:1;overflow:hidden;touch-action:none;user-select:none}
+#ymLeaf .ym-field img{display:block;position:absolute;top:50%;left:50%;max-height:none;max-width:none;border:none;padding:0;transform-origin:0 0;image-rendering:auto;cursor:zoom-in;box-shadow:0 1px 9px #45372732;margin:0}
+#ymLeaf .ym-field[data-large="1"] img{cursor:grab}#ymLeaf .ym-field:active img{cursor:grabbing}
+#ymLeaf .ym-tools{padding:.6em .9em;display:flex;align-items:center;justify-content:center;gap:.46em;flex-wrap:wrap;line-height:1;border-top:1px solid #cec7b5;background:#f2eee2;font-size:.92em}
+#ymLeaf .ym-tools button{min-width:2.65em;min-height:2.45em;padding:.25em .68em;white-space:nowrap}
+#ymLeaf .ym-size{font: .96em/1.5 Georgia,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;padding:.16em .28em;min-width:4.8em;text-align:center;color:#456357}
+#ymLeaf .ym-text{min-height:0;min-width:0;overflow:auto;overscroll-behavior:contain;border-left:1px solid var(--line);padding:1.55em 1.55em 1.25em;scrollbar-width:thin;overflow-wrap:anywhere}
+#ymLeaf .ym-tag{font-size:.85em;color:var(--cinnabar);margin-bottom:.52em;letter-spacing:.08em}
+#ymLeaf .ym-topic{font:600 1.38em/1.5 var(--ming);color:#153c34;letter-spacing:.03em}
+#ymLeaf .ym-quote{margin:1em 0;border:0;border-left:2px solid var(--gold);padding:.22em .75em;font:1.45em/1.75 var(--fang);background:#f5efdf;color:#614322}
+#ymLeaf .ym-loc{padding-top:.4em;font-size:.94em;line-height:1.7;color:var(--muted)}
+#ymLeaf .ym-copy{margin:.65em 0 1em;font:1.08em/1.93 var(--ming);color:#273d33;text-align:justify}
+#ymLeaf .ym-detail{border-top:1px solid var(--line);padding:1.1em 0 0;margin:1.05em 0}
+#ymLeaf .ym-desc{font-size:1em;line-height:1.8;color:#304f45}
+#ymLeaf .ym-ref{font-size:.85em;color:var(--muted);line-height:1.85}
+#ymLeaf .ym-ref a,#ymLeaf .ym-txtlink{background:transparent;padding:0;text-align:left;color:#903b29;text-decoration:underline;text-underline-offset:.27em;border:0}
+#ymLeaf .ym-ref a:hover,#ymLeaf .ym-txtlink:hover{background:transparent;color:#144a40}
+#ymLeaf .ym-nav{margin:0 0 1.05em;display:flex;justify-content:space-between;gap:.4em;align-items:center;flex-wrap:wrap;font-size:.9em}
+#ymLeaf .ym-nav select{width:100%;text-overflow:ellipsis;overflow:hidden;text-align:left;margin-top:.35em}
+#ymLeaf .ym-poem{padding:2em 2.5em 2.3em;width:min(84%,610px);max-height:90%;overflow:auto;text-align:center;line-height:1.6;background:#faf7ec;box-shadow:0 4px 21px #292f2114;border:1px solid #c6b990;outline:1px solid #d9cfa9;outline-offset:-9px}
+#ymLeaf .ym-poem b{display:block;font:500 clamp(22px,2.05vw,34px)/1.85 var(--fang);text-wrap:pretty;white-space:pre-line}
+#ymLeaf .ym-poem small{color:#835536;font-size:.9em;line-height:2.8}
+#ymLeaf .ym-offline{color:#874231;text-align:center;background:var(--paper);padding:20px;max-width:90%}
+#ymLeaf .ym-hide-visually{opacity:0;position:absolute;pointer-events:none}
+#ymLeaf .ym-pages{display:flex;gap:.6em;align-items:center;margin-top:.65em;flex-wrap:wrap}
+#ymLeaf .ym-pages select{max-width:13em;text-align:left;min-width:5em}
+#ymLeaf .ym-action{display:flex;align-items:center;flex-wrap:wrap;gap:.5em;margin-top:1em}
+#ymLeaf .ym-action button,#ymLeaf .ym-action a{font-size:.9em}
+@media(min-width:2100px){#ymLeaf{font-size:clamp(18px,1.04vw,38px);width:min(89vw,2990px);height:min(86dvh,1800px)}
+#ymLeaf .ym-main{grid-template-columns:minmax(0,1fr) 31.8%}#ymLeaf .ym-name{font-size:1.6em}#ymLeaf .ym-x{height:1.4em;width:1.4em;font-size:2em}}
+@media(max-width:860px),(max-height:540px){
+ #ymLeaf{font-size:15px;width:97vw;height:95dvh;max-height:97dvh}#ymLeaf .ym-head{padding:.65em .72em;gap:.7em}#ymLeaf .ym-name{font-size:1.19em;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+ #ymLeaf .ym-seal{font-size:1.13em}#ymLeaf .ym-kicker{font-size:.79em}#ymLeaf .ym-text{padding:1em}
+ #ymLeaf .ym-main{grid-template-columns:minmax(0,1fr) minmax(266px,42%)}#ymLeaf .ym-tools{font-size:13px;padding:.48em .35em;gap:.3em}
+ #ymLeaf .ym-tools button{padding:.3em .56em}#ymLeaf .ym-size{min-width:3em;padding:.12em}
+}
+@media(max-width:690px) and (min-height:541px),(max-width:550px){
+ #ymLeaf .ym-main{display:grid;grid-template-columns:100%;grid-template-rows:minmax(0,52%) minmax(0,48%)}
+ #ymLeaf .ym-text{border-left:0;border-top:1px solid var(--line)}
+ #ymLeaf .ym-x{width:34px;height:34px}#ymLeaf .ym-visual{min-height:0}#ymLeaf .ym-ref{font-size:.93em}
+ #ymLeaf .ym-poem{width:93%;padding:1.3em}#ymLeaf .ym-poem b{font-size:20px}
+ #ymLeaf .ym-nav{margin-bottom:.7em}#ymLeaf .ym-topic{font-size:1.27em}#ymLeaf .ym-desc{font-size:1.03em}
+}

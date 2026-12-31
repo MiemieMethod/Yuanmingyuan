@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,60,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"60":[{"loc":"印74·右栏末段","note":"山高水长南面的十三所与宴会、烟火备办有关。书中没有把差事逐一分配到各院。"}]}});

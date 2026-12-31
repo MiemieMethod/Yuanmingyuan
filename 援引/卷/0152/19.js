@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,19,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"19":[{"loc":"印16·照片下左栏","note":"殿中铺毯，御座高出地面，座下三级台阶，四周有红漆木栏。地毯的边界未详。","keys":["filmG0027","objects27","filmG0029","objects29"]},{"loc":"印16·照片下右栏","note":"西墙的全园大观图几乎占满墙面，隔殿与东墙的御书相对。","keys":["filmG0030","objects30"]}]}});

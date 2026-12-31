@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,383,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"383":[{"loc":"旧照门额至转角","note":"门额花饰、卵形窗框与转角柱同框，石箍沿角柱折向侧面，可对照门窗上沿的高低。","img":["0571-383-dc961ceb9ed",1265,701,true]}]}});

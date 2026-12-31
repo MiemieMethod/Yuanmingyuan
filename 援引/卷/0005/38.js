@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,38,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"38":[{"loc":"图24西部","note":"勤政殿西侧小室的门口有一道短隔，内侧还留出转身的空地。","img":["0005-038-33a76c71919",335,342,true]}]}});

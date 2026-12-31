@@ -1,0 +1,1 @@
+window.GardenLeaf.load(150,45,{"meta":{"title":"圆明园大木作定例","creator":"清佚名编"},"kind":"book","pages":{"45":[{"loc":"右叶桥桩条","note":"桥桩按根计，左叶的桥板按块计。复原折桥要分清承重的桩和铺面的板，桩数还须看桥图。","img":["0150-045-6cae8dafef8",165,639,true]}]}});

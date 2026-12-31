@@ -1,0 +1,1 @@
+window.GardenLeaf.load(58,25,{"meta":{"title":"四十景图咏 · 绢本","creator":"清宫绘本 · 乾隆九年"},"kind":"art","pages":{"25":[{"loc":"设色绢本画心","img":["a0058-025",1218,1184,true],"plate":"画本/s08.webp","note":"早期跨水构筑不能直接沿用于咸丰年间。"}]}});

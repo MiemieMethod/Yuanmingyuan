@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,31,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"31":[{"loc":"图16东山面","note":"山面柱间透空，山花下的横枋与前檐相接，能看出殿侧廊步的进深。","img":["0005-031-236da30109c",423,457,true]}]}});

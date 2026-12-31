@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,162,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"162":[{"loc":"图140","note":"山脊上立着两根高幡，树丛沿坡向下延伸。这幅早画可辨山势，不能确定后来瀑口的位置。","img":["0005-162-ebb7de98c19",365,457,true]}]}});

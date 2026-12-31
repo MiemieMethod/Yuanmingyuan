@@ -1,0 +1,1 @@
+window.GardenLeaf.load(58,94,{"meta":{"title":"四十景图咏 · 绢本","creator":"清宫绘本 · 乾隆九年"},"kind":"art","pages":{"94":[{"loc":"设色绢本画心","img":["a0058-094",1218,1184,true],"plate":"画本/s31.webp","note":"水粉第65页题签倒置。东侧石桥及台亭与双峰插云相接。"}]}});

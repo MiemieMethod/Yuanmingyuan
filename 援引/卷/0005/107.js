@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,107,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"107":[{"loc":"图90","note":"复原平面画出侧面凸出的抱厦及室内分隔。由柱位可辨抱厦如何接入正屋。","img":["0005-107-4baa2a1d940",394,485,true]}]}});

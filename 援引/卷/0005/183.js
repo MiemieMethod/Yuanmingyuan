@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,183,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"183":[{"loc":"戏楼与扮戏楼段","note":"扮戏楼接着戏台。寿台后加设夹层仙楼，三层戏楼由此有四处表演空间，各设上下场门。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(6,67,{"meta":{"title":"名家眼中的圆明园","creator":"侯仁之等著","publisher":"文化艺术出版社","year":"2007"},"kind":"book","pages":{"67":[{"loc":"印页61右栏","note":"正大光明殿东壁陈《无逸》，西壁为《豳风图》。此处记录的是乾隆时的布置，后期陈设须另辨。"}]}});

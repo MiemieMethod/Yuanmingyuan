@@ -1,0 +1,1 @@
+window.GardenLeaf.load(28,0,{"meta":{"title":"绢本原幅 · 13.万方安和","creator":"清宫绘本 · 乾隆九年"},"kind":"art","pages":{"0":[{"loc":"绢本原幅局部","img":["a0028-000",2132,1616,true],"plate":"画本/s13.webp","note":"水粉题作萬芳安和。桥数与室内格局按后期证据取舍。"}]}});

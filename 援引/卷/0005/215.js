@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,215,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"215":[{"loc":"页首《影山楼》","note":"窗外峰影和水光同时入诗，提示从楼上既能近看水面，又能越过水面望山。"}]}});

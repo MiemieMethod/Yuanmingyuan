@@ -1,0 +1,1 @@
+window.GardenLeaf.load(6,94,{"meta":{"title":"名家眼中的圆明园","creator":"侯仁之等著","publisher":"文化艺术出版社","year":"2007"},"kind":"book","pages":{"94":[{"loc":"印页88右栏末段","note":"蕴真斋东墙外的长街每年正月开市三天，铺面沿街布置。此处可据东墙的走向辨认。"}]}});

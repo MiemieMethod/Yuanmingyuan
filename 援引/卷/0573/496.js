@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,496,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"496":[{"loc":"西门手绘下部","note":"中间圆券高，两旁方门低。手绘把四处墩脚并列画出，可对照哪一段承门框、哪一段向外展开。","img":["0573-496-b9b0f0ea1ab",1972,731,true]}]}});

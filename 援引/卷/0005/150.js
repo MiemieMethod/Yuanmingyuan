@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,150,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"150":[{"loc":"图127下方","note":"山门以内分路设院，南北向的墙把中路与东路隔开。各进配殿的朝向并不相同。"}]}});

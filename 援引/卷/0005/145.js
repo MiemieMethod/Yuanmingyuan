@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,145,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"145":[{"loc":"图122","note":"整理平面中，前殿东面的廊子沿池北折，通往后楼一带。山脚小楼另在西北。","img":["0005-145-fd8da3126d6",315,414,true]}]}});

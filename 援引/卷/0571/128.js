@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,128,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"128":[{"loc":"上幅拓片","note":"碑文纵行密排，书中分两幅刊出。记文追述命名缘起，题名时间与刻碑时间应分开看。","img":["0571-128-325e8792faa",853,507,true]}]}});

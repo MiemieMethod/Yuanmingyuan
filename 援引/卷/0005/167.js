@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,167,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"167":[{"loc":"图143","note":"从正殿向前伸出的月台有正阶和侧阶，中央踏道与殿门相对。","keys":["filmG0374","objects374"],"img":["0005-167-083bee97df3",404,357,true]},{"loc":"图143上方","note":"井亭、朝房分列在围墙以内。入安佑门后又有碑亭、华表，位置要按进门次序辨认。","keys":["objects380","objects391"]}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,48,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"48":[{"loc":"左上正面照","note":"昆仑石竖立，底下的波纹座向两侧宽出。照片摄于移置后，只参照石与座的比例。","img":["0571-048-a42b627b44a",799,390,true]}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,23,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"23":[{"loc":"印20·左栏中段","note":"殿外题勤政殿，殿内题勤政亲贤。两处匾额合看，才知道建筑和景区为何有两个称呼。"}]}});

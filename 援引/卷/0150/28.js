@@ -1,0 +1,1 @@
+window.GardenLeaf.load(150,28,{"meta":{"title":"圆明园大木作定例","creator":"清佚名编"},"kind":"book","pages":{"28":[{"loc":"左叶中部","note":"桁条随长度和直径分档，工料还包括两端做榫。接缝的位置要结合梁架判断。","img":["0150-028-5e503ba02dd",196,674,true]}]}});

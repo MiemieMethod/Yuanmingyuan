@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,271,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"271":[{"loc":"图241亭址","note":"亭址散石间可见弯曲的石边，为水道转向提供线索。照片中的标线不能直接换算为原槽宽度。","img":["0005-271-de19b98a0fe",433,315,true]}]}});

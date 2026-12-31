@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,134,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"134":[{"loc":"《天然图画》东半","note":"林间屋宇前横着一段开窗白墙，能辨出院落层次，后厅悬额的位置仍难辨。","img":["0573-134-6262ab0df5f",762,610,true]}]}});

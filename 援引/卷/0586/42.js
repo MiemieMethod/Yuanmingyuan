@@ -1,0 +1,1 @@
+window.GardenLeaf.load(586,42,{"meta":{"title":"圆明园格局详解","creator":"刘庭风、苗哺雨","publisher":"中国建材工业出版社","year":"2022"},"kind":"book","pages":{"42":[{"quote":"一如莫不如，园门西向开","loc":"续表·如园行","note":"诗句点明入口朝西。复原时据此辨别主门朝向，不据诗句推算开间。"}]}});

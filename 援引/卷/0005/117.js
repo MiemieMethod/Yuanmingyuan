@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,117,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"117":[{"loc":"题额考释段","note":"书中循室内行走次序推考各门题额。东连宇与东暖阁、西一路与西暖阁需要分开辨认。"}]}});

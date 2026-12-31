@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,243,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"243":[{"loc":"鉴园节中段","note":"鉴园沿东侧溪流南北展开。北端漱琼斋自成一院，出垂花门即见曲尺形池，楼、榭和堂分布在池南。"}]}});

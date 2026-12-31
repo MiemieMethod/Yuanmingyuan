@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,192,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"192":[{"loc":"图168","note":"纵剖面中，楼梯从后楼斜升至平台，前方舞台分层挑出，可比较两座楼的高差。","img":["0005-192-47428c9d7db",423,300,true]}]}});

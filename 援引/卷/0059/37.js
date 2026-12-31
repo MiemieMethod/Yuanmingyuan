@@ -1,0 +1,1 @@
+window.GardenLeaf.load(59,37,{"meta":{"title":"四十景画谱 · 水粉","creator":"水粉画本 · 清代"},"kind":"art","pages":{"37":[{"loc":"水粉本画心","img":["a0059-037",1770,1557,true],"plate":"画本/w33.webp","note":"所标点在接秀山房与观澜堂一带。"}]}});

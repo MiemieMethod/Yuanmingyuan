@@ -1,0 +1,1 @@
+window.GardenLeaf.load(569,51,{"meta":{"title":"数字再现圆明园","creator":"郭黛姮、贺艳 主编","publisher":"中西书局","year":"2012"},"kind":"book","pages":{"51":[{"quote":"富春楼东北接小跨院","loc":"页首三路院落介绍","note":"由中路向北到富春楼，再转向东北的小跨院，才到竹林清响。"}]}});

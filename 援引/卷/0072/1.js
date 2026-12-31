@@ -1,0 +1,1 @@
+window.GardenLeaf.load(72,1,{"meta":{"title":"四十景画谱 · 合册第13页","creator":"水粉画本 · 清代"},"kind":"art","pages":{"1":[{"loc":"水粉本画心 · 合册第 13 页","img":["a0059-013",1775,1557,true],"plate":"画本/w02.webp"}]}});

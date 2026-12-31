@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,174,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"174":[{"quote":"以平台游廊相接","loc":"上半页·勤政殿以东","note":"芳碧丛在前，保合太和殿居中，富春楼在后。殿楼之间有平台游廊，点石散布在庭中。"}]}});

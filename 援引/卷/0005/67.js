@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,67,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"67":[{"loc":"图50","note":"抱厦正中开门，两侧设槛窗，门前石阶与明间相对。","img":["0005-067-4e0f80c8ee3",453,257,true]}]}});

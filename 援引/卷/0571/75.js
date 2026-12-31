@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,75,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"75":[{"loc":"旧影右端","note":"侧墙顶端的石涡卷与下方圈出的石鱼高低分明。残断处不能据以推算墙的全高。","img":["0571-075-8ecb5593890",798,973,true]}]}});

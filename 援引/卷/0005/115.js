@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,115,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"115":[{"loc":"图96","note":"由接秀山房一侧越过湖面可见远山。近照只用来辨认西望的方向。","img":["0005-115-3988d10a7ca",600,229,true]}]}});

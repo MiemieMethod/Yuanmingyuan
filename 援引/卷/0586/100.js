@@ -1,0 +1,1 @@
+window.GardenLeaf.load(586,100,{"meta":{"title":"圆明园格局详解","creator":"刘庭风、苗哺雨","publisher":"中国建材工业出版社","year":"2022"},"kind":"book","pages":{"100":[{"loc":"表4-5续表·前两行","note":"澄心堂与湛清轩同列嘉庆十九年新建。三年后添修平台游廊的一条，只写到澄心堂。","keys":["objects887","objects890"]},{"loc":"表4-5续表·嘉庆二十三年","note":"云漪馆、凌虚亭在这年已修成。记录没有列出另一座方亭的位置。","keys":["objects897","objects910"]}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,46,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"46":[{"loc":"左图座部","note":"下座前沿有三处凹口，上座窄一层。东门狮座保留这两级宽度的变化。","img":["0571-046-d5beb34d299",991,817,true]}]}});

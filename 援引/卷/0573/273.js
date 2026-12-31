@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,273,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"273":[{"loc":"《濂溪乐处》山口","note":"朱栏小桥横在山口，桥脚下的水道沿山转弯。由此可辨小桥的两处落脚点。","img":["0573-273-bdf4ea4d1f9",1735,1195,true]}]}});

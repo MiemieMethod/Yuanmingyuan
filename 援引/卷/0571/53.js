@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,53,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"53":[{"loc":"右下洞额","note":"「翠潋」二字由右向左读。额石已嵌进别处的假山，只据题字辨认水关。","img":["0571-053-c09bee105d4",551,274,true]}]}});

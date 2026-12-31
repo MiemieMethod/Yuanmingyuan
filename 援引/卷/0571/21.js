@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,21,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"21":[{"loc":"正面照中上段","note":"龙头相向，云纹聚在两龙之间。浮雕外缘留有直边，与两侧踏步相接。","img":["0571-021-d04c7215094",1293,857,true]}]}});

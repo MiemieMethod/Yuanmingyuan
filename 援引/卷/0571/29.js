@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,29,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"29":[{"loc":"右下移存石件","note":"中间的大花向下垂，两侧各有小花簇。可与上排移置桥照比较，辨别两组桥石。","img":["0571-029-84ae2e44ed2",1019,468,true]}]}});

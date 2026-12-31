@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,110,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"110":[{"loc":"《长春仙馆》东半","note":"屋后至对岸亭子之间留有开阔水面。远近层次清楚，岸坡高度不宜直接从画中量取。","img":["0573-110-7e68abeecb7",861,586,true]}]}});

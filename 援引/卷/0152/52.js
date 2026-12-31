@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,52,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"52":[{"loc":"印62·右栏中段","note":"池内用太湖石围出较深的鱼窝。冬天水面结冰，鱼可以藏到深处。","keys":["objects193"]},{"loc":"印62·左栏下段","note":"敞榭位在池中，光风霁月题在外檐。由岸边望去，水面衬出敞开的厅面。","keys":["objects194"]}]}});

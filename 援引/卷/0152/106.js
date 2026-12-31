@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,106,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"106":[{"loc":"鱼跃鸢飞·左栏","note":"楼下四面开门，南面悬匾。室内除床铺外还设登楼梯，书中没有交代梯口朝向。"}]}});

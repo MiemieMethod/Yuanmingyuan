@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,315,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"315":[{"loc":"《映水兰香》山前","note":"屋檐从树石间露出，近处小山遮住墙脚。此景可参看院落层次，折廊的走向难从画中读全。","img":["0573-315-32abbac4dd1",2257,1662,true]}]}});

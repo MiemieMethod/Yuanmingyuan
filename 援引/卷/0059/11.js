@@ -1,0 +1,1 @@
+window.GardenLeaf.load(59,11,{"meta":{"title":"四十景画谱 · 水粉","creator":"水粉画本 · 清代"},"kind":"art","pages":{"11":[{"loc":"水粉本画心","img":["a0059-011",1779,1546,true],"plate":"画本/w03.webp","note":"九洲清晏西路按道光以后慎德堂校正。刻本书签作九州清晏。"}]}});

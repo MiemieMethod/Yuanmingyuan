@@ -1,0 +1,1 @@
+window.GardenLeaf.load(20,0,{"meta":{"title":"绢本原幅 · 05.天然图画","creator":"清宫绘本 · 乾隆九年"},"kind":"art","pages":{"0":[{"loc":"绢本原幅局部","img":["a0020-000",2132,1616,true],"plate":"画本/s05.webp","note":"诗册的电子书签在此处有误字，索引统一依绢本景名。"}]}});

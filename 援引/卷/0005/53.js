@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,53,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"53":[{"loc":"含经堂首段","note":"含经堂东、西各有五间配殿。由正殿望向两侧，可辨出庭院的开合。"}]}});

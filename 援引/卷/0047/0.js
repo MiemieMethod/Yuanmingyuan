@@ -1,0 +1,1 @@
+window.GardenLeaf.load(47,0,{"meta":{"title":"绢本原幅 · 32.蓬岛瑶台","creator":"清宫绘本 · 乾隆九年"},"kind":"art","pages":{"0":[{"loc":"绢本原幅局部","img":["a0047-000",2132,1616,true],"plate":"画本/s32.webp","note":"指福海三岛，外岛与陆岸不另架桥。"}]}});

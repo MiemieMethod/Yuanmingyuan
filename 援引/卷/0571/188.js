@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,188,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"188":[{"loc":"右下《勤政亲贤》","note":"门内院落层层升高，廊子沿院边转折。这是早期院容，晚期廊长另据地样。","img":["0571-188-0fc7265cca4",688,584,true]}]}});

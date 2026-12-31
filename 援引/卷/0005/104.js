@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,104,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"104":[{"loc":"西峰秀色段","note":"两组主屋之间穿插小建筑与花架。东院的抱厦向前伸出，东西厢房各两间，回廊相连。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,454,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"454":[{"loc":"正阶外横路","note":"两道弧栏在转折间留口，横向铺石错缝通过，正阶下仍有通路。","img":["0573-454-107eb657060",1694,1265,true]}]}});

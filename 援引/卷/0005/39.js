@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,39,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"39":[{"loc":"图25上方","note":"勤政亲贤西路各殿多向南开，各有前院。两侧的游廊把几进院子串在一起。","keys":["objects76","objects77"]},{"loc":"图25","note":"芳碧丛前的石块高低错落，树干从石间露出。照片只取庭石与树的位置关系。","keys":["objects82"],"img":["0005-039-c3153a178b4",570,328,true]}]}});

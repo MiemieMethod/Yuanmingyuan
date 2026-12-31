@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,172,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"172":[{"quote":"茶膳房、药房等生活辅助机构","loc":"图2-2B-2上方·宫廷区","note":"宫廷区南端兼设供膳和医药用房，文字能区分用途，单凭这段还不能分派各院。"}]}});

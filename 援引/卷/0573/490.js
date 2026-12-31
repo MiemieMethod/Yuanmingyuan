@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,490,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"490":[{"loc":"下图鱼首","note":"鱼眼凸起，口缘围成圆孔。可据开口方向表现出水，照片中陈列台的高度不作原池标高。","img":["0573-490-c7debc88be4",1693,1529,true]}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,181,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"181":[{"loc":"图2-2B-19·洞天深处","note":"从屋脊和墙线可以看出前后两组院落，适合与增建前后的地盘图对照。","img":["0004-181-5c1e14587c8",659,591,true]}]}});

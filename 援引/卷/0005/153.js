@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,153,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"153":[{"loc":"月地云居段","note":"钟鼓楼建为两层，前后殿之间另有穿堂。由门扇与抱厦两侧槛窗可辨进院方向。"}]}});

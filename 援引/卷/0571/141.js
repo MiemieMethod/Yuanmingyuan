@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,141,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"141":[{"loc":"右下铜帘坠","note":"这枚铜帘坠于一九八五年十月出土于接秀山房，提示帘具的使用，具体悬在哪一窗尚难确定。","img":["0571-141-692a9bc2fc4",689,701,true]}]}});

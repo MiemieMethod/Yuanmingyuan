@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,174,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"174":[{"loc":"茜园·右栏","note":"园内港湾上有廊桥、曲桥和三孔石平桥。东南角茜园门前另有石桥，两处桥不能合并。","keys":["objects620","objects1268"]},{"loc":"右栏中段","note":"港湾西岸的三间敞厅面向水面，南北都有游廊与其他房屋相连。","keys":["objects1901"]}]}});

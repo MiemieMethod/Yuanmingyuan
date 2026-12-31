@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,280,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"280":[{"loc":"左栏多稼如云景介","note":"前殿三间，悬「芰荷香」额。后面五间正殿有「多稼如云」铜字匾和宝座，两殿应分开辨认。"}]}});

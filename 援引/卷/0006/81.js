@@ -1,0 +1,1 @@
+window.GardenLeaf.load(6,81,{"meta":{"title":"名家眼中的圆明园","creator":"侯仁之等著","publisher":"文化艺术出版社","year":"2007"},"kind":"book","pages":{"81":[{"loc":"印页75图下","note":"文章从院落、池塘和登楼西望的视线讲天然图画，并把莲风竹露系于五福堂。题名归属另有说法。"}]}});

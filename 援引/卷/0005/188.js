@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,188,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"188":[{"loc":"页首福台段","note":"福台室内共有三处开口，两侧通梯，正中吊运道具。辘轳设在东、北、西三面，南面留给演员进出。"}]}});

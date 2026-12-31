@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,494,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"494":[{"loc":"中扇下部","note":"圆盾下方两管交叉，最下排是成堆的弹丸。可辨军器图案在屏心的层次。","img":["0573-494-1e31b19fbf9",1930,2064,true]}]}});

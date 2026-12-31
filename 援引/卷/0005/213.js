@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,213,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"213":[{"loc":"图183","note":"规月桥两侧扶手随桥坡抬起，廊下白墙与深色墙脚在桥头相接。","img":["0005-213-e6cde9925cc",472,342,true]}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(150,14,{"meta":{"title":"圆明园大木作定例","creator":"清佚名编"},"kind":"book","pages":{"14":[{"loc":"右叶左部","note":"抱头梁按长短核料，两端加工也算在内。柱头处须给梁端留出衔接位置。","img":["0150-014-7fd89ce4f2d",216,674,true]}]}});

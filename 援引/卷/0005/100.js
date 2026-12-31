@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,100,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"100":[{"loc":"耕云堂诗及下文","note":"堂靠近北墙，坐落在小土山上。从高处可以望到墙外的农田。","keys":["objects1017","objects1018","objects1020"]},{"loc":"中段引《日下旧闻考》","note":"旧记以北远山村为起点，向东北过石桥后再折西，交代了到轩前的走法。","keys":["objects1021","objects1022"]}]}});

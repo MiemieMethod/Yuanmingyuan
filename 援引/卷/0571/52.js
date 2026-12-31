@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,52,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"52":[{"loc":"右栏石匾第四项","note":"书中把嘉庆御题的汉白玉匾「翠潋」归在湛清轩北水关，须与清澄秋爽旧水门区分。"}]}});

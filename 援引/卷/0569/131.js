@@ -1,0 +1,1 @@
+window.GardenLeaf.load(569,131,{"meta":{"title":"数字再现圆明园","creator":"郭黛姮、贺艳 主编","publisher":"中西书局","year":"2012"},"kind":"book","pages":{"131":[{"loc":"图96样005-35","note":"中央台口朝向正堂，向南收窄后接较宽的扮戏房。西侧界线在台旁留出一条通行空间。","img":["0569-131-e0be3fdd63e",644,985,true]}]}});

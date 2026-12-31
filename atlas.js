@@ -108,8 +108,10 @@ function objectCard(){
  ${teaLink(q.parent)}
  ${D.mural&&(q.id===D.mural.obj||D.mural.anchors.some(k=>k.id===q.id))?muralLink(q.id):''}
  ${q.detached?'<div class="note">此处为独立岛岸或离岸建筑。游毕可用游戏内的「回主景」离开。</div>':''}
- <p class="lead">${safe(q.note)}</p>${figNote(q.id)}
- <details open><summary>原卷定位 <span class="num">${pad(q.refs.length,2)}</span></summary>${refList(q.refs)}</details>
+ <p class="lead">${safe(q.note)}</p>${figNote(q.id)} 
+ ${q.roof?'<div class="ym-roof"><b>屋面 · '+safe(q.roof[0])+'</b>　'+safe(q.roof[1])+' <a href="屋面.html#G'+pad(q.id,4)+'">对读 ↗</a></div>':''}
+
+ <details open><summary>原卷定位 <span class="num">${pad(q.refs.length,2)}</span></summary>${refList(q.refs,'objects'+q.id)}</details>
  ${geoLinks(q.parent,q.id)}
  <p class="minor">${q.place?labels[q.status]+message:''} 点书名可查卷页与出处，页码从文件首页起算。</p></div>`
 }
@@ -277,7 +279,7 @@ function openMural(id=0) {
    <p>道光十年拆清晖阁后，园景鸟瞰图移挂到正大光明殿西壁。样003-13 的转述记下了十八樘、红木边柏木心和一丈四尺通高。这里按九格做框，分樘的宽度取等分。</p>
    <p>画心用复建园林从南向北投影，画内北在上。Java 版以 108 幅地图连成一幅，离线查看的画心从存档按悬挂位置读回。屋顶和岸线来自本版模型，色彩、角度与取景均属推演。Archivox 中保留方块底画。</p>
    <div class="actionline">${cmd('/function ymy:daguan','复制观画指令','primary')}<button class="soft" data-object="30">查西壁地物</button></div>
-   <details><summary>查图框与园景依据</summary>${refList(G[m.obj].refs)}</details></div>
+   <details><summary>查图框与园景依据</summary>${refList(G[m.obj].refs,'objects'+m.obj)}</details></div>
  </section>`);
  const field=$('#wall-field'),glass=$('#wall-glass'),mark=$('#wall-mark'),detail=$('.wall-cut img'),pin=$('.wall-cut i'),picker=$('#wall-pick');
  const draw=()=>{
@@ -388,7 +390,7 @@ function copper(k=1){
  const a=D.copper[k-1];if(!a)return;
  const next=k===20?1:k+1,prev=k===1?20:k-1;
  const select=`<select id="copper-list" aria-label="选择铜版题面">${D.copper.map(q=>`<option value="${q.key}" ${q.key===k?'selected':''}>第 ${pad(q.key,2)} 幅　${safe(q.title)}</option>`).join('')}</select>`;
- const by=G[a.ids[0]],alternate=a.refs.map(r=>reference(...r)).join('');
+ const by=G[a.ids[0]],alternate=refList(a.refs,'copper'+a.no);
  dialog('西洋楼 · 二十幅铜版画',`<section class="copper-map">
  <div class="cu-turn"><button data-copper="${prev}" aria-label="上一幅">${icon('next','reverse')}</button>${select}<button data-copper="${next}" aria-label="下一幅">${icon('next')}</button></div>
  <div class="cu-mode" role="group" aria-label="对照方式"><button data-cu-mode="both">上下对读</button><button data-cu-mode="print">铜版</button><button data-cu-mode="world">三园存档</button></div>
@@ -492,13 +494,19 @@ async function copy(t){
  }else window.prompt('请复制这行文字',t);
 }
 const cmd=(t,title,cl='soft')=>`<button data-copy="${safe(t)}" class="${cl}" title="${safe(t)}">${icon('copy')}${safe(title)}</button>`;
-function reference(i,p,desc,full=false){
- const w=D.works[i],file=new URL(w.href+(p?"#page="+p:""),location.href).href;
- const link=w.href+(p?'#page='+p:'');
- return `<div class="ref"><div><a target="_blank" rel="noopener noreferrer" title="${safe(w.file)}" href="${safe(link)}">${safe(w.title)}${p?' · 第 '+p+' 页':''} ${icon('open')}</a>
- <small>${full?'文献 '+pad(i)+'　'+safe(w.kind)+(w.pages?'　'+w.pages+' 页':'')+'<br>'+safe(w.file):safe(desc)}${i===152?'　此文件第 227 页起损坏':''}</small></div>
+function reference(i,p,desc,full=false,key=''){
+ const w=D.works[i],publicURL=w.url||'',label=w.provider||'原站';
+ const note=w.href+(key?'&s='+key:'')+(p?'#page='+p:'');
+ const file=publicURL||new URL(note,location.href).href;
+ const kinds=window.GardenLeafIndex?.[i]?.[p];
+ const can=!full&&!publicURL&&!!kinds;
+ const tag=publicURL?label:can?(i===574?'时码':kinds===2?'图版':'释读'):'';
+ const jump=can?' data-ym-ref="'+i+'" data-ym-page="'+p+'" data-ym-key="'+safe(key)+'" data-ym-desc="'+safe(desc)+'" aria-haspopup="dialog"':'';
+ return `<div class="ref"><div><a target="_blank" rel="noopener noreferrer"${jump} title="${safe(w.file)}" href="${safe(publicURL||note)}">${safe(w.title)}${p?' · 第 '+p+' 页':''}${tag?'<span class="ym-stamp">'+safe(tag)+'</span>':''} ${icon('open')}</a>
+ <small>${full?'文献 '+pad(i)+'　'+safe(w.kind)+(w.pages?'　'+w.pages+' 页':'')+'<br>'+safe(w.file):safe(desc)}${i===152?'　此文件第 227 页起损坏':''}${publicURL?'　<a href="'+safe(note)+'" target="_blank" rel="noopener">卷页定位</a>':''}</small></div>
  <button data-copy="${safe(file)}" aria-label="复制文献链接" title="复制文献链接">${icon('copy')}</button></div>`
 }
+
 function constrain(){
  if(!height||!width)return;
  k=floor(k,fit,Math.max(fit*4,5.8));
@@ -677,7 +685,7 @@ function slideBy(delta){
  const y=card.scrollTop;$('#card>figure').outerHTML=slide();card.scrollTop=y;
  if(lightbox.open)$('#light').innerHTML=slide(true)
 }
-function refList(refs){return refs.map(t=>reference(...t)).join('')}
+function refList(refs,key=''){return refs.map(t=>reference(t[0],t[1],t[2],false,key)).join('')}
 function pictureCard(){
  const p=P[sel],v=p.variant;
  const extra=p.parent?P[p.parent]:null;
@@ -685,15 +693,15 @@ function pictureCard(){
  const design=p.choice?`<details open><summary>复原取舍 <span class="strength">依据${p.strength}</span></summary>
  <p>${safe(p.choice)}</p></details>
  <details><summary>原卷定位 <span class="num">${pad(p.refs.length,2)}</span></summary>
- <p class="minor">页码从文件首页起算。点书名看卷页和关联图像，右侧按钮复制文献链接。</p>
- ${refList(p.refs)}</details>`:'';
+ <p class="minor">页码从文件首页起算。点书名查本景所据图文，点馆方链接查原记录。右侧按钮可复制出处。</p>
+ ${refList(p.refs,'pts'+p.no)}</details>`:'';
  const cross=v?`<details ${mode==='forty'?'open':''}><summary>图咏对读　${pad(v.view,2)}　${safe(v.title)}</summary>
  ${v.remark?`<p>${safe(v.remark)}</p>`:''}
  <div class="two-albums">
  <a class="two-images" href="双本对读.html#${v.view}" title="并看画本和三园实景">
  <img loading="lazy" width="128" height="128" src="画本/s${pad(v.view,2)}.png" alt="绢本地图"><img loading="lazy" width="128" height="128" src="画本/w${pad(v.view,2)}.png" alt="水粉本地图"></a>
  <div class="actionline"><a class="open-book" href="双本对读.html#${v.view}">并看画本与实景 ↗</a>${cmd('/function ymy:album/n'+pad(v.view,2),'复制选画指令')}</div></div>
- <p class="minor">绢本、画谱和后印图咏可互相比读。图中早期建筑与焚前形制可能有别。</p>${refList(v.refs)}</details>`:'';
+ <p class="minor">绢本、画谱和后印图咏可互相比读。图中早期建筑与焚前形制可能有别。</p>${refList(v.refs,'pts'+p.no)}</details>`:'';
  const related=p.extras?.length?`<details open><summary>同区细看</summary><div class="extra-links">${p.extras.map(t=>`<button data-place="${t}">${safe(P[t].name)}</button>`).join('')}</div></details>`:'';
  card.innerHTML=slide()+`<div class="wrap">
  <div class="kicker"><span class="num">${pad(p.no)}</span> ${loc}</div>
@@ -865,7 +873,7 @@ function explain(){
  <div class="note">${['强','中','弱'].map((v,i)=>`<b>${v} · ${c.filter(p=>p.strength===v).length} 景</b>　${['可由详图、尺度或多项记录互核主要形制。','可核主要位置或轮廓，若干构件须推拟。','证据有限，主要供理解场所和空间关系。'][i]}`).join('<br>')}</div>
  <p>采用方块近似曲线、斗栱、彩画及雕饰。陈设、树木、水色、喷束、船只与照明有艺术补配。图册的 ${D.images} 张预览依同一模型的方块数据绘制。</p>
  <h3>资料位置</h3>
- <p>目录含 ${D.sources} 份文件，含同版合册和单页。各景文献采用从 1 起算的文件页序。链接保留卷页号、复原取舍与馆藏出处。公开版收录清代画本与铜版图的选景，不收录未获许可的近现代书影。第 152 号《圆明园的故事》第 227 页不全，后续至第 296 页缺失，缺损处未用作依据。</p>
+ <p>目录含 ${D.sources} 份文件，含同版合册和单页。各景文献采用从 1 起算的文件页序。链接保留卷页号、复原取舍与馆藏出处。点进具体景物的原卷定位，可查看所据局部图、节引和释读。故宫与圆明园遗址公园资料链接到馆方。第 152 号《圆明园的故事》第 227 页不全，后续至第 296 页缺失，缺损处未用作依据。</p>
  ${reference(151,0,'三园的坐标底图和主要景点编号')}${reference(0,187,'大墙丈尺及拟改方案的辨别')}</section>`)
 }
 const distinct=a=>[...new Set(a)];

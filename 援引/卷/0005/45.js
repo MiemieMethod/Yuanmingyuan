@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,45,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"45":[{"loc":"奉三无私宴诗段","note":"这里记述新正小宴诗与飞云轩的关系，可知诗篇曾悬挂，具体墙面仍待考。"}]}});

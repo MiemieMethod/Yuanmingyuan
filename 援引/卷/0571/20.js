@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,20,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"20":[{"loc":"安佑宫龙云丹陛台阶石条","note":"北大所存丹陛石长三百一十五厘米，雕区比石面窄三十厘米，可据此给龙纹两侧留边。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,33,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"33":[{"loc":"第二节长春园澹怀堂","note":"宫门前的牌楼、横墙与入门后两侧房列分开记述，可用来辨别门内外的层次。"}]}});

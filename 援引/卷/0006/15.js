@@ -1,0 +1,1 @@
+window.GardenLeaf.load(6,15,{"meta":{"title":"名家眼中的圆明园","creator":"侯仁之等著","publisher":"文化艺术出版社","year":"2007"},"kind":"book","pages":{"15":[{"loc":"印页9篇首","note":"《圆明园景物记略》先交代京西地势。辨认水闸门，需要把下文的园门名录和引水路线分开读。"}]}});

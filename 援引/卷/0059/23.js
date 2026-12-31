@@ -1,0 +1,1 @@
+window.GardenLeaf.load(59,23,{"meta":{"title":"四十景画谱 · 水粉","creator":"水粉画本 · 清代"},"kind":"art","pages":{"23":[{"loc":"水粉本画心","img":["a0059-023",1771,1557,true],"plate":"画本/w12.webp","note":"圆明园内的长春仙馆，另园长春园有独立的宫门与景区。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,205,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"205":[{"loc":"下图书页","note":"文源阁散本上的印记可与正文所记的两方藏书印对照，原在阁内哪一架则难以还原。","img":["0571-205-8de3349fff4",991,779,true]}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,96,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"96":[{"loc":"上半页西北院条","note":"曲廊和小殿围出三合院。书中把湛绿室放在这一院内，另有不同记法，院名仍须与位置分开看。","keys":["objects1128","objects1339","objects413"]},{"loc":"多稼如云段","note":"前廊近溪，后院偏西另有小屋。看稻田、赏荷的记述有助于分辨屋前屋后的景物。","keys":["objects1129","objects1222"]}]}});

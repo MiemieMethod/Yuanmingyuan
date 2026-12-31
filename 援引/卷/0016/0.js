@@ -1,0 +1,1 @@
+window.GardenLeaf.load(16,0,{"meta":{"title":"绢本原幅 · 01.正大光明","creator":"清宫绘本 · 乾隆九年"},"kind":"art","pages":{"0":[{"loc":"绢本原幅局部","img":["a0016-000",2131,1616,true],"plate":"画本/s01.webp","note":"题图用早期格局，咸丰时配殿与室内另据后期图档。"}]}});

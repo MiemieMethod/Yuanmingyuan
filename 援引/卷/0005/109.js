@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,109,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"109":[{"loc":"图91","note":"岗下的屋列与近处小院隔水相望。画的是较早的格局，乾隆十六年后这里又曾改建。","img":["0005-109-1e0a6ad84d2",492,300,true]}]}});

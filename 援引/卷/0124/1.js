@@ -1,0 +1,1 @@
+window.GardenLeaf.load(124,1,{"meta":{"title":"四十景画谱 · 合册第65页","creator":"水粉画本 · 清代"},"kind":"art","pages":{"1":[{"loc":"水粉本画心 · 合册第 65 页","img":["a0059-065",1762,1557,true],"plate":"画本/w31.webp","note":"水粉第65页题签倒置。东侧石桥及台亭与双峰插云相接。"}]}});

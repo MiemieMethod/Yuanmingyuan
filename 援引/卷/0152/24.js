@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,24,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"24":[{"quote":"南向五开间的敞厅","loc":"芳碧丛·左栏第二段","note":"芳碧丛在勤政殿东侧，向南敞开五间。盛夏厅前还会搭棚遮阳。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(58,40,{"meta":{"title":"四十景图咏 · 绢本","creator":"清宫绘本 · 乾隆九年"},"kind":"art","pages":{"40":[{"loc":"设色绢本画心","img":["a0058-040",1219,1184,true],"plate":"画本/s13.webp","note":"水粉题作萬芳安和。桥数与室内格局按后期证据取舍。"}]}});

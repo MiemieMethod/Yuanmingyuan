@@ -1,0 +1,1 @@
+window.GardenLeaf.load(6,70,{"meta":{"title":"名家眼中的圆明园","creator":"侯仁之等著","publisher":"文化艺术出版社","year":"2007"},"kind":"book","pages":{"70":[{"loc":"印页64注①","note":"长春仙馆列作外檐额，丽景轩、随安室等列作内檐额。末尾另有数处题名，没有逐一标明悬挂位置。"}]}});

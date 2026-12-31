@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,489,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"489":[{"loc":"石鱼照片左侧","note":"鳞片沿弯曲的鱼身排列，尾鳍向上翻起。鱼身已有缺损，取其转折方向来衔接首尾。","img":["0573-489-e6ede9e45c9",2034,1405,true]}]}});

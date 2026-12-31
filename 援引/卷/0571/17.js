@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,17,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"17":[{"loc":"上图中部","note":"华表立在低矮墙迹前，云板伸出柱身。旧照可对照柱与墙的前后位置。","img":["0571-017-380ca178664",1320,896,true]}]}});

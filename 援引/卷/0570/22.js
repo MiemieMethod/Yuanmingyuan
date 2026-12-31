@@ -1,0 +1,1 @@
+window.GardenLeaf.load(570,22,{"meta":{"title":"城市记忆·老图像：昔日的夏宫圆明园","creator":"刘阳著","publisher":"学苑出版社","year":"2005"},"kind":"book","pages":{"22":[{"loc":"勤政殿首段","note":"外檐题勤政殿，殿内题勤政亲贤。两块匾分别指向同一座殿的内外。","keys":["pts5","filmG0065","objects65"]},{"loc":"正文末两段","note":"东院大库存衣料和器物，西洋贡品另有专库。管事太监办公的司房在东南角吉祥所门外西侧。","keys":["objects81","objects1176"]}]}});

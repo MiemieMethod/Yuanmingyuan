@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,97,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"97":[{"loc":"映水兰香·右栏后段","note":"叠石之间有小溪穿过。水晶域是这一组建筑正殿的题额，不能移作静香屋的旧匾。","keys":["pts23","objects280","objects1056"]},{"loc":"映水兰香·两栏交接处","note":"多稼轩内画有农具，东南就是稻田。室内的耕作题材与窗外田景相应。","keys":["objects277"]}]}});

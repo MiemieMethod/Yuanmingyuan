@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,35,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"35":[{"loc":"图20遗址","note":"草地间的低矮基址是澹怀堂北侧众乐亭和廊子的遗迹。可用来辨别亭廊所在，照片中已不见上部木构。","img":["0005-035-358e9afb4cb",610,243,true]}]}});

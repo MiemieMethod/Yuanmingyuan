@@ -1,0 +1,1 @@
+window.GardenLeaf.load(4,377,{"meta":{"title":"中国皇家园林","creator":"贾珺","publisher":"清华大学出版社","year":"2013"},"kind":"book","pages":{"377":[{"loc":"图版出处表·图4-3-7","note":"海岳开襟两期平面由贾珺绘制，便于比较院落变化。图上所列柱位不能当作楼上实测。"}]}});

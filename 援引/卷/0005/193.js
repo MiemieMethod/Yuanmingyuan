@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,193,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"193":[{"loc":"孔子神龛段","note":"龛旁对联点明了皇子读书与修身的关系。传本用字有差异，不能仅凭这一页复刻原联。"}]}});

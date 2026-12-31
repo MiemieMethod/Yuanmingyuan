@@ -1,0 +1,1 @@
+window.GardenLeaf.load(58,37,{"meta":{"title":"四十景图咏 · 绢本","creator":"清宫绘本 · 乾隆九年"},"kind":"art","pages":{"37":[{"loc":"设色绢本画心","img":["a0058-037",1215,1184,true],"plate":"画本/s12.webp","note":"圆明园内的长春仙馆，另园长春园有独立的宫门与景区。"}]}});

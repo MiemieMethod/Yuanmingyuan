@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,290,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"290":[{"loc":"敷春堂条左栏下段","note":"嘉庆七、八年见于诗中的景名包括蔚藻堂，可据此核对名称出现的年代。"}]}});

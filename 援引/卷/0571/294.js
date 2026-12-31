@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,294,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"294":[{"quote":"其东室题额曰“养心”","loc":"右栏所引《养心室记》","note":"嘉庆把题名的位置指在保合太和殿东室。西次间的书格不宜沿用这个室名。"}]}});

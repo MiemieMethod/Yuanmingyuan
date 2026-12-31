@@ -1,0 +1,1 @@
+window.GardenLeaf.load(569,120,{"meta":{"title":"数字再现圆明园","creator":"郭黛姮、贺艳 主编","publisher":"中西书局","year":"2012"},"kind":"book","pages":{"120":[{"loc":"外檐装修段","note":"书中分别说明正面门扇与两侧支摘窗的分格。殿内大块玻璃的位置还须逐间辨认。"}]}});

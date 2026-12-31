@@ -1,0 +1,1 @@
+window.GardenLeaf.load(49,0,{"meta":{"title":"绢本原幅 · 34.别有洞天","creator":"清宫绘本 · 乾隆九年"},"kind":"art","pages":{"0":[{"loc":"绢本原幅局部","img":["a0049-000",2132,1616,true],"plate":"画本/s34.webp","note":"福海东南一景。绮春园另有别有洞天，见第93号。"}]}});

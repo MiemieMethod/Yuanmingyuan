@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,153,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"153":[{"loc":"图2·移存石刻","note":"石面上宽下收，底座两端有卷曲起伏的石纹。与移存前旧影合看，可比对石身和底座。","img":["0152-153-da37eb72d24",788,559,true]}]}});

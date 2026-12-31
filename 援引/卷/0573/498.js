@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,498,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"498":[{"loc":"右上折线示意","note":"亭基边线与下层山路之间隔着土坡。红线是编者标出的盘道转折，不代表三道围墙。","img":["0573-498-e986ed130bd",1456,1196,true]}]}});

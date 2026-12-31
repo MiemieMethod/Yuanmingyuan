@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,99,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"99":[{"loc":"图84","note":"画里山脚横出狭长的水田，田埂把近岸分开。这里借看初夏田景，不按画面划定村界。","img":["0005-099-2c4b6dcb5aa",453,271,true]}]}});

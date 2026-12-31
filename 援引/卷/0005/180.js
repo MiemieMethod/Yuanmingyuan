@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,180,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"180":[{"loc":"图159","note":"同乐园前排屋宇接着院墙，中央留有入口。画面只反映早期的前院样貌。","img":["0005-180-1a35d9a8ba3",482,271,true]}]}});

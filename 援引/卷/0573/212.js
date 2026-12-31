@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,212,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"212":[{"loc":"左栏观鱼一段","note":"池岸用花岗岩条石围成矩形，池底大部铺石板，间置太湖石。具体铺砌的分区还要对照遗址。"}]}});

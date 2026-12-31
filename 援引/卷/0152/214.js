@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,214,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"214":[{"loc":"养雀笼·左右两栏","note":"中间穿堂通行，南北两侧养鸟。朝东的一面设铁花门，门旁壁龛刻有瓶花，墙顶另有葫芦式石栏杆。","keys":["pts75","filmG0772","objects772"]},{"loc":"右栏末句","note":"西洋库房在养雀笼北边。这条方位记载不能直接用来给东墙外两排房屋定名。","keys":["objects773","objects774","objects775"]}]}});

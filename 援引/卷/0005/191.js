@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,191,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"191":[{"loc":"图167","note":"戏楼正面逐层收进。复原立面把两侧的开口画成上圆下方，与平面图的画法有别。","img":["0005-191-cd005248e9e",463,386,true]}]}});

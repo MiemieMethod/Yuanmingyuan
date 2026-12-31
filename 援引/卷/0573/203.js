@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,203,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"203":[{"loc":"《方壶胜境》西半","note":"朱廊沿高石台折向水边，接到蓝瓦重檐敞榭，下层石座另开小券。","img":["0573-203-2d5e06cab2a",1241,831,true]}]}});

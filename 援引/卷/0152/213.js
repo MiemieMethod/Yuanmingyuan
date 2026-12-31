@@ -1,0 +1,1 @@
+window.GardenLeaf.load(152,213,{"meta":{"title":"圆明园的故事","creator":"刘阳","publisher":"故宫出版社","year":"2017"},"kind":"book","pages":{"213":[{"loc":"图2·迷宫蓄水楼石狮","note":"石狮贴地而卧，背后可见带斜纹的矮墙。可看狮身姿态，墙面纹饰还要比对原图。","img":["0152-213-1d7cc648d84",766,571,true]}]}});

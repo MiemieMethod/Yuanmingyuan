@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,94,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"94":[{"loc":"勤政亲贤东侧","note":"白墙后可见几重屋脊，树木遮住了院角。这幅早景不够逐间清点后来吉祥所的房屋。","img":["0573-094-9bdb02592ff",676,676,true]}]}});

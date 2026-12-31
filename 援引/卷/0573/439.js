@@ -1,0 +1,1 @@
+window.GardenLeaf.load(573,439,{"meta":{"title":"大美圆明园","creator":"东方博观主编","publisher":"东方出版中心","year":"2025"},"kind":"book","pages":{"439":[{"loc":"页首蓄水楼说明","note":"西北楼先从低处提水，蓄在高处，观泉时才放水。取水与放水分两步，具体闸址还要看地样。"}]}});

@@ -1,0 +1,1 @@
+window.GardenLeaf.load(571,39,{"meta":{"title":"谁收藏了圆明园","creator":"刘阳编著","publisher":"金城出版社","year":"2013"},"kind":"book","pages":{"39":[{"loc":"左下石面","note":"题刻上缘有两处深色窝口，可见石面起伏，孔深难由照片量出。","img":["0571-039-28ed0c5ca41",854,740,true]}]}});

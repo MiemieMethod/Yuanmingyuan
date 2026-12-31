@@ -1,0 +1,1 @@
+window.GardenLeaf.load(5,181,{"meta":{"title":"乾隆御品圆明园","creator":"郭黛姮 编著","publisher":"浙江古籍出版社","year":"2007"},"kind":"book","pages":{"181":[{"loc":"同乐园平面布局段","note":"从西面买卖街进入戏院，向东通往永日堂。院内前后分进，看楼沿两侧转折。"}]}});
