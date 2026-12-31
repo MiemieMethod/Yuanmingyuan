@@ -1,4 +1,4 @@
-"""重建并核验圆明三园第 69 版的静态模型。输出在 model/tmp/stage79。"""
+"""重建并核验圆明三园第 70 版的静态模型。输出在 model/tmp/stage79。"""
 import argparse
 import hashlib
 import json
@@ -31,6 +31,8 @@ def main():
         env.pop('YMY_SHAPE', None)
         for step in (['stage.py', *ZONES], ['compose.py']):
             subprocess.run([sys.executable, '-X', 'utf8', *step], env=env, cwd=MODEL, check=True)
+        from apply70 import apply
+        apply(TARGET / 'grid')
     manifest = json.loads((BASE / 'catalog/静态网格.json').read_bytes())
     folder = TARGET / 'grid'
     refs = manifest['regions']

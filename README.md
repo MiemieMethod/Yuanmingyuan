@@ -6,20 +6,26 @@
 
 ## 怎样游览
 
-初次游览推荐 [下载第 69 版轻装存档](https://github.com/MiemieMethod/Yuanmingyuan/releases/download/v69/Yuanmingyuan_Java_1.20.1_v69_compact.zip)，使用 **Minecraft Java 版 1.20.1**。它保留整幅地形、建筑、展示实体、地图画和全部双向引导。分文件原版留作研究与复查，载入时需要更多内存。见[两版对照与实机测试](docs/轻装版.md)。
+初次游览推荐 [下载第 70 版轻装存档](https://github.com/MiemieMethod/Yuanmingyuan/releases/download/v70/Yuanmingyuan_Java_1.20.1_v70_compact.zip)，使用 **Minecraft Java 版 1.20.1**。它保留整幅地形、建筑、展示实体、地图画和全部双向引导。分文件原版留作研究与复查，载入时需要更多内存。见[两版对照与实机测试](docs/轻装版.md)。
 
-解压一次，把含有 `level.dat` 的 `Yuanmingyuan_1860_v69_compact` 文件夹放入当前实例的 `saves`。请保留 `datapacks/three_gardens.zip` 的压缩状态。请另存已有的同名世界，避免覆盖自己的修改。
+解压一次，把含有 `level.dat` 的 `Yuanmingyuan_1860_v70_compact` 文件夹放入当前实例的 `saves`。请保留 `datapacks/three_gardens.zip` 的压缩状态。请另存已有的同名世界，避免覆盖自己的修改。
 
 - `/function ymy:menu` 打开总目。
 - `/function ymy:geo/g0001` 到大宫门阶前，`/function ymy:geo/r0001` 查建造取舍。
-- `/function ymy:court69` 查看本版选线。输入 `/function ywalk:go/3925` 从明春门循夹道向北，或以 `/function ywalk:go/4695` 穿过绿油门、铁门。
+- `/function ymy:court69` 查看沿用的第 69 版选线。输入 `/function ywalk:go/3925` 从明春门循夹道向北，或以 `/function ywalk:go/4695` 穿过绿油门、铁门。
 - `/function ywalk:menu` 选择步行路线。途中输入 `/function ywalk:stop` 结束指引。
 
 指令需要游戏内的命令权限。总装文件供 [Archivox](https://github.com/ariamather/Archivox) 使用。两种文件各有用途，Java 存档含游戏内导览、地图画和展示实体，单独导入即可。
 
+## 第 70 版屋面
+
+站在大宫门侧面，可以看到瓦垄从前坡翻过卷顶。到慎德堂和如园延清堂，再比较三卷不同的高低和转折。安佑宫等有正脊的建筑保留脊饰。本轮只改屋面，步行路线和景点坐标保持不变。
+
+[三处同机位对照](docs/屋面.md)　·　[26 处屋面考订](catalog/屋面考订.csv)　·　[分型与筛选记录](catalog/屋面分型.csv)
+
 ## 版本和依据
 
-第 69 版共登记 2,396 项地物，2,360 项设有到访点。已建 724 项，概括 1,636 项，异期 36 项。收录 2,433 条双向步行路线。
+第 70 版共登记 2,396 项地物，2,360 项设有到访点。已建 724 项，概括 1,636 项，异期 36 项。收录 2,433 条双向步行路线。
 
 复原目标为 1860 年焚毁前的圆明园、长春园和绮春园。图档的年代和表现方法有差别。样式房绘图、清代图像、地形与遗址调查用于互证。图上隔墙相对的路口或水口会结合其他材料核查。相邻景物可能取自不同阶段，门扇、步级、墙厚、结构收头与陈设常需推拟。阅读时请把“表现”和“依据”分开看。前者指建造状态，后者记录史料支持程度。
 
@@ -32,7 +38,7 @@
 | 场景、地势及合成顺序 | [合成器](model/compose.py) · [分区](model/zones) · [地势](model/earth.py) |
 | 步行碰撞与引导 | [碰撞形状](model/walkshape.py) · [路线](model/walkroute.py) |
 | 发布数据和复查边界 | [复查说明](docs/复查.md) |
-| 本版地物、路线与推拟 | [456 项对照](catalog/本版地物改订.csv) · [132 条新增路线](catalog/一百三十二线.csv) · [原留白](catalog/原留白二十处.csv) |
+| 第 69 版地物、路线与推拟 | [456 项对照](catalog/本版地物改订.csv) · [132 条新增路线](catalog/一百三十二线.csv) · [原留白](catalog/原留白二十处.csv) |
 | 全园核验与静态模型 | [复核总表](catalog/全园复核摘要.csv) · [重建脚本](tools/rebuild.py) |
 
 ## 本地查阅

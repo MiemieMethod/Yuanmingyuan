@@ -1,4 +1,4 @@
-"""Build the compact v69 world from the published full v69 archive, without extracting private files."""
+"""Build the compact v70 world from the published full v70 archive, without extracting private files."""
 
 from pathlib import Path
 import argparse
@@ -15,11 +15,11 @@ from compactgen import generate, NS, WIDTH
 PACK = "datapacks/three_gardens/"
 PACK_ZIP = "datapacks/three_gardens.zip"
 REMOVED = (PREFIX + "find/", PREFIX + "p/")
-NAME = "Yuanmingyuan_Java_1.20.1_v69_compact.zip"
+NAME = "Yuanmingyuan_Java_1.20.1_v70_compact.zip"
 
 
 def emit(z, name, data, level=5):
-    info = zipfile.ZipInfo(name, date_time=(2026, 12, 30, 0, 0, 0))
+    info = zipfile.ZipInfo(name, date_time=(2026, 12, 31, 0, 0, 0))
     info.create_system = 0
     info.external_attr = 32
     z.writestr(
@@ -47,8 +47,8 @@ def level(data):
     change(text("vanilla"), "file/three_gardens", "file/three_gardens.zip")
     change(
         text("LevelName"),
-        "圆明园三园 · 第六十九版 · 圆明三园复原",
-        "圆明园三园 · 第六十九版 · 轻装",
+        "圆明园三园 · 第七十版 · 圆明三园复原",
+        "圆明园三园 · 第七十版 · 轻装",
     )
     head = b"\x0a\0\0\x0a\0\4Data"
     assert raw.startswith(head) and text("DragonFight") not in raw
@@ -178,12 +178,12 @@ def build_world(z, stream, packed, check=lambda: None):
 def main():
     if not __debug__:
         raise RuntimeError("Use Python without -O so that all checks run.")
-    cli = argparse.ArgumentParser(description="Rebuild v69 with compact vanilla navigation.")
+    cli = argparse.ArgumentParser(description="Rebuild v70 with compact vanilla navigation.")
     cli.add_argument("source", type=Path)
     cli.add_argument("--output", type=Path, default=Path(NAME))
     args = cli.parse_args()
     if not args.source.is_file() or sha(args.source) != SOURCE_SHA256:
-        raise SystemExit("Expected the unmodified v69 Java archive.")
+        raise SystemExit("Expected the unmodified v70 Java archive.")
     out = args.output
     partial = out.with_suffix(".partial")
     if out.exists() or partial.exists():

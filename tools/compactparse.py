@@ -1,12 +1,12 @@
-"""Extract v69's route instructions, preserving the actual conditions on every step."""
+"""Extract v70's route instructions, preserving the actual conditions on every step."""
 
 from collections import Counter
 from functools import lru_cache
 import hashlib, math, re
 
-WORLD = "Yuanmingyuan_1860_v69"
+WORLD = "Yuanmingyuan_1860_v70"
 PREFIX = "data/ywalk/functions/"
-SOURCE_SHA256 = "7e1a4735a259aa54b54768f2ccede6e758894563b5c5e53afd2014232b20a1fc"
+SOURCE_SHA256 = "2214223aeed02c3a0b2115c222606edc0599808995c5a7fc6fbc85d5490cee99"
 LONG = re.compile(
     r"^data/ymy/functions/((?:circuit|crossing|through)/[a-z_]+)/local/(\d+)\.mcfunction$"
 )
