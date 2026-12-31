@@ -22,7 +22,7 @@ footer{margin:24px auto 46px;font-size:13px;color:var(--quiet)}footer div{border
 @media print{nav,button,input,select,.scrub,.tail,.cmd button{display:none}.split{display:block}.pane{break-inside:avoid}.head{color:#173c38}.seal{display:none}.side{margin-top:20px}}
 </style></head>
 <body>
-<header><div class="head"><div class="seal" aria-hidden="true"><span>三</span><span>圓</span><span>園</span><span>明</span></div><div><h1>全园复核</h1><small>第六十九版复核　·　<a href="屋面.html">第七十版屋面 ↗</a></small></div><a id="back" class="tail" href="index.html">返回图册 ↗</a></div></header>
+<header><div class="head"><div class="seal" aria-hidden="true"><span>三</span><span>圓</span><span>園</span><span>明</span></div><div><h1>全园复核</h1><small>第六十九版复核　·　<a href="屋面.html">第七十版屋面 ↗</a>　·　<a href="岸线复核.html">岸线 ↗</a></small></div><a id="back" class="tail" href="index.html">返回图册 ↗</a></div></header>
 <div class="strip"><nav id="nav" aria-label="复核章节"></nav></div>
 <main id="main"></main>
 <footer><div><span>圆明三园复原　/　Minecraft Java 1.20.1</span><span id="foot"></span></div></footer>
@@ -197,7 +197,7 @@ $('main').innerHTML='<div class="top"><h2>复核总表</h2><div class="kicker">�
 const pages={water:['湖床',water],curve:['水法弧墙',curve],island:['鉴碧亭',island],tile:['瓦作',tile],passage:['西夹道',passage],canal:['水关',canal],gates:['对门',gates],notes:['补拟',notes],ledger:['总表',ledger]};
 $('nav').innerHTML=Object.entries(pages).map(([k,q],i)=>'<a id="nav-'+k+'" href="#'+k+'"><b>0'+(i+1)+'</b>'+q[0]+'</a>').join('');
 if(online){$('back').href='index.html';$('back').textContent='返回三园漫游 ↗'}
-$('foot').innerHTML=online?'<a href="index.html">三园漫游</a><a href="https://github.com/MiemieMethod/Yuanmingyuan">项目与下载 ↗</a>':'<a href="index.html">本版对照</a><a href="全园复核摘要.csv">复核摘要 ↗</a>';
+$('foot').innerHTML=online?'<a href="index.html">三园漫游</a><a href="https://github.com/MiemieMethod/Yuanmingyuan">项目与下载 ↗</a>':'<a href="index.html">本版对照</a><a href="岸线复核.html">第 70 版岸线 ↗</a>';
 function init(){let k=location.hash.substring(1);if(!Object.hasOwn(pages,k))k='water';document.querySelectorAll('nav a').forEach(a=>a.removeAttribute('aria-current'));let nav=$('nav-'+k);nav.setAttribute('aria-current','page');$('nav').scrollLeft=Math.max(0,nav.offsetLeft-90);pages[k][1]();document.title=pages[k][0]+' · 全园复核 · 圆明三园';scrollTo(0,0)}
 addEventListener('hashchange',init);init()
 </script></body></html>

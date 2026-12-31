@@ -37,7 +37,7 @@ aside{border-left:1px solid var(--line);display:flex;flex-direction:column;paddi
 @media(max-width:860px){.plates{grid-template-columns:1fr}.eyeBody{gap:10px}#plateText{font-size:14px}.plates{padding:20px 0}}
 </style></head>
 <body>
-<header><div class="brand"><span class="seal" aria-hidden="true">圓明<br>三園</span><div><h1>三园地势</h1><p id="headnote">沿山脊看高低，循河岸辨桥路</p></div></div><nav><a href="三园步行.html">步行图</a><a href="index.html">返回三园漫游 ↗</a></nav></header>
+<header><div class="brand"><span class="seal" aria-hidden="true">圓明<br>三園</span><div><h1>三园地势</h1><p id="headnote">沿山脊看高低，循河岸辨桥路</p></div></div><nav><a href="岸线复核.html">岸线对照</a><a href="三园步行.html">步行图</a><a href="index.html">返回三园漫游 ↗</a></nav></header>
 <main><div class="board">
 <section class="mapPane" aria-label="三园高程对照图">
 <div class="bar"><div class="tools" id="modes"><button data-view="now" aria-pressed="true">山水</button><button data-view="built" aria-pressed="false">总平面</button><button data-view="change" aria-pressed="false">升降</button><button data-view="swipe" aria-pressed="false">前后对照</button></div><div class="tools"><button class="small" id="less" aria-label="缩小">−</button><button id="whole">全园</button><button class="small" id="more" aria-label="放大">＋</button></div></div>
@@ -63,7 +63,7 @@ aside{border-left:1px solid var(--line);display:flex;flex-direction:column;paddi
  <p class="eyeSource">图像由本版方块模型渲染。指令可进入游戏游线或附近的地物站点。地物编号与导览索引对应。</p>
 </div></section>
 <section class="lower"><div><span class="eyebrow">沿线入园</span><h2>从图上走到园里</h2><p class="sectionintro">选择一条游线，在 Java 版存档中输入指令即可从起点跟随路标。“过桥”中有 19 段可直接启用同一路标。</p></div><div class="tours"><select id="tour" aria-label="选择入园路线"></select><p id="tourLine"></p><div class="code"><code id="tourCmd"></code><button id="copyTour">复制指令</button></div><p class="smalltext">游戏需允许命令。双向走法及全园路线见<a href="三园步行.html">三园步行</a>。</p></div></section>
-<section class="lower"><div><span class="eyebrow">读图说明</span><h2>地形是怎样推定的</h2><p class="sectionintro">山水图画的是放置建筑、叠石和花木之前的园地。总平面图按建成后的方块绘制，隐去树冠。剖面高度按方块上表面计算，水面取 Y 66。数字只表示游戏里的相对高低。</p></div>
+<section class="lower"><div><span class="eyebrow">读图说明</span><h2>地形是怎样推定的</h2><p class="sectionintro">山水图、六条剖面和整地统计记录放置建筑、叠石和花木之前的园地。选「总平面」可看第 70 版建成后的岸坡，图中隐去树冠。<a href="岸线复核.html">对照三段岸线</a>。剖面高度按方块上表面计算，水面取 Y 66。数字只表示游戏里的相对高低。</p></div>
 <div class="notes">
 <article><h3>全园与局部</h3><p>《圆明园格局详解》文件第 110 至 113 页的高程及水流图提供圆明园山势线索。先按水岸校对位置，再平缓过渡到门台、岸脚和园路。长春园和绮春园各按本园图文处理。山梁宽度、坡度和具体落点仍有推算。</p></article>
 <article><h3>先后两幅地形</h3><p id="terrainCounts"></p></article>
@@ -444,7 +444,7 @@ function scenes61(){
 }
 function init(){
   $('tour').replaceChildren(...tours.map((t,i)=>new Option(t.no+'　'+t.name,i)));$('tour').value=tours.findIndex(t=>t.no===900);tour()
-  set('terrainCounts','调整前后均取本版园界与水域。园内旱地有 '+num(summary.raised)+' 列抬高，'+num(summary.cut)+' 列降低。院基、已标出的通行线和水域在这一步保持原有标高。接路踏步另按脚面校核。')
+  set('terrainCounts','调整前后均按整地阶段的园界与水域统计。园内旱地有 '+num(summary.raised)+' 列抬高，'+num(summary.cut)+' 列降低。院基、已标出的通行线和水域在这一步保持原有标高。接路踏步另按脚面校核。')
   const img=new Image()
   img.onload=()=>{
     const cv=document.createElement('canvas');cv.width=q;cv.height=v
